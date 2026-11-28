@@ -10,6 +10,12 @@ Thumbs.db
 *.mrpack
 *.7z
 
+# Downloaded mod jars stay local; descriptors handle distribution.
+mods/*.jar
+mods/**/*.jar
+mods/*.jar.disabled
+mods/**/*.jar.disabled
+
 # Repository maintenance files.
 docs
 pack
