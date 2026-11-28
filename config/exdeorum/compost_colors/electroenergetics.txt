@@ -1,0 +1,27 @@
+// Compost colors for electroenergetics. You may add your own colors, change existing ones, or remove colors that aren't needed.
+commutator, #947268
+copper_wire, #b85b47
+copper_wire_spool, #ab6147
+creative_wire_spool, #845073
+duplex_wire_spool, #58433d
+electrum_wire, #ffcf82
+electrum_wire_spool, #e1ac65
+empty_spool, #75513d
+glass_insulator_segment, #c9e4d4
+glass_insulator_spool, #8a7c68
+hanging_glass_insulator, #c5e8d6
+heavily_insulated_wire, #544a3e
+heavily_insulated_wire_spool, #654737
+incomplete_miniature_circuit_breaker, #acacac
+insulated_wire, #664a3c
+iron_bus_spool, #7a665a
+iron_rail_spool, #7a6c5f
+iron_wire, #aeaeae
+iron_wire_spool, #7c6b5f
+iron_wire_strand, #7d807d
+miniature_circuit_breaker, #c8c8c8
+plant_oil_bucket, #cac6b4
+transformer_core_lamination, #8c8a86
+transformer_oil_bucket, #b4bea5
+wire_damper, #82827d
+wire_spool, #5a4739

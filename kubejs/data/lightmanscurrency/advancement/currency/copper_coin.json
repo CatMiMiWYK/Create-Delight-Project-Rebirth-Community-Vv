@@ -1,0 +1,38 @@
+{
+    "criteria":  {
+                     "copper_coin":  {
+                                         "trigger":  "minecraft:inventory_changed",
+                                         "conditions":  {
+                                                            "items":  [
+                                                                          {
+                                                                              "items":  [
+                                                                                            "createdelightcore:copper_coin"
+                                                                                        ]
+                                                                          }
+                                                                      ]
+                                                        }
+                                     }
+                 },
+    "parent":  "lightmanscurrency:currency/iron_coin",
+    "sends_telemetry_event":  true,
+    "display":  {
+                    "announce_to_chat":  true,
+                    "description":  {
+                                        "translate":  "advancements.lightmanscurrency.copper_coin.description"
+                                    },
+                    "icon":  {
+                                 "item":  "createdelightcore:copper_coin"
+                             },
+                    "show_toast":  true,
+                    "frame":  "task",
+                    "title":  {
+                                  "translate":  "advancements.lightmanscurrency.copper_coin.title"
+                              },
+                    "hidden":  false
+                },
+    "requirements":  [
+                         [
+                             "copper_coin"
+                         ]
+                     ]
+}

@@ -1,0 +1,19 @@
+{
+  "slots": ["mmt_heart_protecting_mirror/base"],
+  "materialSlotCount": 1,
+  "requirement": {
+    "type": "tetra:locked",
+    "key": "tetra:mmt_curios/mars_guard"
+  },
+  "displayType": "major",
+  "glyph": { "textureX": 176, "textureY": 48 },
+  "outcomes": [
+    {
+      "materials": ["tetra:metal/"],
+      "countFactor": 1,
+      "moduleKey": "mmt_heart_protecting_mirror/base/starter_base",
+      "moduleVariant": "starter_base/"
+    }
+  ],
+  "replace": true
+}

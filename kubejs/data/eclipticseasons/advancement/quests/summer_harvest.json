@@ -1,0 +1,52 @@
+{
+    "criteria":  {
+                     "parent_need":  {
+                                         "trigger":  "eclipticseasons:parent",
+                                         "conditions":  {
+                                                            "parent":  "eclipticseasons:quests/summer_start"
+                                                        }
+                                     },
+                     "core_require":  {
+                                          "trigger":  "minecraft:inventory_changed",
+                                          "conditions":  {
+                                                             "items":  [
+                                                                           {
+                                                                               "items":  [
+                                                                                             "minecraft:melon"
+                                                                                         ]
+                                                                           }
+                                                                       ]
+                                                         }
+                                      }
+                 },
+    "parent":  "eclipticseasons:quests/summer_start",
+    "rewards":  {
+                    "loot":  [
+                                 "eclipticseasons:gifts/summer_greenhouse_essence"
+                             ]
+                },
+    "display":  {
+                    "announce_to_chat":  true,
+                    "description":  {
+                                        "translate":  "advancement.eclipticseasons.summer_harvest.desc"
+                                    },
+                    "icon":  {
+                                 "item":  "minecraft:melon"
+                             },
+                    "show_toast":  false,
+                    "frame":  "task",
+                    "title":  {
+                                  "translate":  "advancement.eclipticseasons.summer_harvest"
+                              },
+                    "hidden":  false
+                },
+    "requirements":  [
+                         [
+                             "parent_need"
+                         ],
+                         [
+                             "core_require"
+                         ]
+                     ],
+    "sends_telemetry_event":  true
+}

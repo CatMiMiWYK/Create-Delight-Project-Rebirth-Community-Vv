@@ -1,0 +1,38 @@
+{
+    "criteria":  {
+                     "emerald_coin":  {
+                                          "trigger":  "minecraft:inventory_changed",
+                                          "conditions":  {
+                                                             "items":  [
+                                                                           {
+                                                                               "items":  [
+                                                                                             "createdelightcore:emerald_coin"
+                                                                                         ]
+                                                                           }
+                                                                       ]
+                                                         }
+                                      }
+                 },
+    "parent":  "lightmanscurrency:currency/gold_coin",
+    "sends_telemetry_event":  true,
+    "display":  {
+                    "announce_to_chat":  true,
+                    "description":  {
+                                        "translate":  "advancements.lightmanscurrency.emerald_coin.description"
+                                    },
+                    "icon":  {
+                                 "item":  "createdelightcore:emerald_coin"
+                             },
+                    "show_toast":  true,
+                    "frame":  "task",
+                    "title":  {
+                                  "translate":  "advancements.lightmanscurrency.emerald_coin.title"
+                              },
+                    "hidden":  false
+                },
+    "requirements":  [
+                         [
+                             "emerald_coin"
+                         ]
+                     ]
+}

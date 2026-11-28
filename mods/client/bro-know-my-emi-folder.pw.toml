@@ -1,0 +1,13 @@
+name = "Bro Know My EMI Folder"
+filename = "bro-know-my-emi-folder-0.0.4+1.21.1.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "e900952b5f58c59e9bbf0a684885231dac11b468"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8862736
+project-id = 1564728

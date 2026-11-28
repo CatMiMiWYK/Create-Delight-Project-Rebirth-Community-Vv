@@ -1,0 +1,35 @@
+{
+    "criteria":  {
+                     "derelict":  {
+                                      "trigger":  "minecraft:location",
+                                      "conditions":  {
+                                                         "player":  {
+                                                                        "location":  {
+                                                                                         "structure":  "totw_modded:derelict"
+                                                                                     }
+                                                                    }
+                                                     }
+                                  }
+                 },
+    "parent":  "totw_modded:root",
+    "display":  {
+                    "announce_to_chat":  true,
+                    "description":  {
+                                        "translate":  "totw_modded.advancement.derelict_tower.description"
+                                    },
+                    "icon":  {
+                                 "item":  "minecraft:cracked_deepslate_bricks"
+                             },
+                    "show_toast":  true,
+                    "frame":  "task",
+                    "hidden":  false,
+                    "title":  {
+                                  "translate":  "totw_modded.advancement.derelict_tower.title"
+                              }
+                },
+    "requirements":  [
+                         [
+                             "derelict"
+                         ]
+                     ]
+}

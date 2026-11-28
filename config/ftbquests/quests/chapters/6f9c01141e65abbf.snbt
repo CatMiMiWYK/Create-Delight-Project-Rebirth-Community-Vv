@@ -1,0 +1,1351 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "6f9c01141e65abbf"
+	group: "7A00000000000001"
+	icon: {
+		id: "chromeware:blood_pump"
+	}
+	id: "0A1C7D545B404622"
+	images: [ ]
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "chromeware:blood_pump"
+			}
+			id: "4FB8F3D14431E8D7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4A71165CA76A8112"
+				item: {
+					count: 1
+					id: "universalscroll:cyber_shades"
+				}
+				type: "item"
+			}]
+			size: 2.5d
+			tasks: [{
+				id: "2469DF1575D2BFB5"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4FB8F3D14431E8D7"]
+			id: "5A1E8D70559BC384"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "23B25D902E418241"
+				item: {
+					count: 1
+					id: "chromeware:standard_grade_immunosuppressant"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "212393777E4DBF44"
+				item: { count: 1, id: "chromeware:surgery_chair" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A1E8D70559BC384"]
+			icon: {
+				id: "createdeco:decal_electrical"
+			}
+			id: "2E638FDA3126966F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5682D7B18E5EC357"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "7723AD893C539CDA"
+					item: { count: 1, id: "chromeware:cyber_torso" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "10CE1451047AE2A6"
+					item: { count: 1, id: "chromeware:cyber_arm" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4C274FEB246AD676"
+					item: { count: 1, id: "chromeware:cyber_leg" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E638FDA3126966F"]
+			hide_until_deps_complete: false
+			icon: {
+				id: "chromeware:standard_grade_immunosuppressant"
+			}
+			id: "09DDDF091DA8AB83"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5FD8DD7E061932AC"
+				item: {
+					count: 1
+					id: "chromeware:standard_grade_immunosuppressant"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "55ABAFC4DC28BB05"
+					item: { count: 1, id: "minecraft:golden_apple" }
+					type: "item"
+				}
+				{
+					id: "6E3832444F243354"
+					item: { components: { "ftbquests:missing_item": "immersiveengineering:potion_bucket" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E638FDA3126966F"]
+			icon: {
+				id: "chromeware:empty_syringe"
+			}
+			id: "6986ED1D97A24CB9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "434BE2C8D64B0D12"
+				item: { count: 1, id: "chromeware:empty_syringe" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2E638FDA3126966F"]
+			icon: {
+				id: "chromeware:military_grade_immunosuppressant"
+			}
+			id: "39C0EF89F78BA85A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6CF9512ADFC2BD34"
+				item: {
+					count: 1
+					id: "chromeware:military_grade_immunosuppressant"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "1C2F065E0B0F9211"
+					item: { count: 1, id: "minecraft:enchanted_golden_apple" }
+					type: "item"
+				}
+				{
+					id: "307EFC8D526B22FD"
+					item: { components: { "ftbquests:missing_item": "immersiveengineering:potion_bucket" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5A1E8D70559BC384"]
+			icon: {
+				id: "create:cogwheel"
+			}
+			id: "61E42B98AF45DA50"
+			quest_enhance_disable_scroll_paging: false
+			x: 8.0d
+			y: -5.0d
+		}
+		{
+			id: "6AD879796DC2A762"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "600A384CF8CFE919"
+				item: { count: 1, id: "chromeware:axolotl" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -5.0d
+		}
+		{
+			id: "0B3B33C6B20F0636"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "71C58C66DFBDC8FA"
+				item: { count: 1, id: "chromeware:quantum_tuner" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -5.0d
+		}
+		{
+			id: "1178357034F4F6E4"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "730DBDA84969FF81"
+				item: { count: 1, id: "chromeware:bioconductor" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: -5.0d
+		}
+		{
+			id: "0F709E51325F7332"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1D6E7F53F904EF64"
+				item: { count: 1, id: "chromeware:newton_module" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: -5.0d
+		}
+		{
+			id: "1E7632530E64B08F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0F9B5C4E1F74317B"
+				item: { count: 1, id: "chromeware:ex_disk" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: -5.0d
+		}
+		{
+			id: "3E4AD549A8C4D878"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "07C65E3747C92743"
+				item: { count: 1, id: "chromeware:self_ice" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: -5.0d
+		}
+		{
+			id: "26979BCC51550B80"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "236B03E3D9CB9B0C"
+				item: { count: 1, id: "chromeware:ram_upgrade" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: -5.0d
+		}
+		{
+			id: "63484A8E594D1735"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "091C1214269245CA"
+				item: { count: 1, id: "chromeware:ram_reallocator" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: -5.0d
+		}
+		{
+			id: "72B1A2EBE2D343A9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "410E6298ABE3050F"
+				item: { count: 1, id: "chromeware:memory_boost" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: -5.0d
+		}
+		{
+			id: "3AD55B7AAC485957"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7A9F5791251495CE"
+				item: { count: 1, id: "chromeware:mechatronic_core" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: -5.0d
+		}
+		{
+			id: "402B1B0C23AB50CB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "05AD586EE77029E5"
+				item: { count: 1, id: "chromeware:cox_2_cybersomatic_optimizer" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["5A1E8D70559BC384"]
+			icon: {
+				id: "create:cogwheel"
+			}
+			id: "2425723CA257BA2B"
+			quest_enhance_disable_scroll_paging: false
+			x: 8.0d
+			y: -4.0d
+		}
+		{
+			id: "4989F6F2DDF9BABC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "604DA67011501FD3"
+				item: { count: 1, id: "chromeware:cyberdeck" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -4.0d
+		}
+		{
+			id: "207CEB457FAEDD44"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0FFD5D720823E64B"
+				item: { count: 1, id: "chromeware:sandevistan" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -4.0d
+		}
+		{
+			id: "5172E5470A81C493"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4424C8C00CEC5594"
+				item: { count: 1, id: "chromeware:chrome_compressor" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: -4.0d
+		}
+		{
+			id: "13A703CBCF7BB9CC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "38BBCBA5B3CF8EB8"
+				item: { count: 1, id: "chromeware:zetatech_berserk" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5A1E8D70559BC384"]
+			icon: {
+				id: "create:cogwheel"
+			}
+			id: "290DA6BF243BE937"
+			quest_enhance_disable_scroll_paging: false
+			x: 8.0d
+			y: -3.0d
+		}
+		{
+			id: "64C29CDDF65C0793"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0B8B665591A892FA"
+				item: { count: 1, id: "chromeware:gorilla_arms" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -3.0d
+		}
+		{
+			id: "0F741FAAC526929E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "589007C27189FAFC"
+				item: { count: 1, id: "chromeware:monowire" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -3.0d
+		}
+		{
+			id: "674723D29F9048EA"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "732883B3F5F90BE2"
+				item: { count: 1, id: "chromeware:projectile_launch_system" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: -3.0d
+		}
+		{
+			id: "4314ADB4D5D4FD6B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7E5E3607403BDB3F"
+				item: { count: 1, id: "chromeware:mantis_blades" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: -3.0d
+		}
+		{
+			id: "4FE2A209DF543877"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5D47FFC791D3D86C"
+				item: { count: 1, id: "create:extendo_grip" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5A1E8D70559BC384"]
+			hide_until_deps_complete: false
+			icon: {
+				id: "create:cogwheel"
+			}
+			id: "3A0415CD42FE0A82"
+			quest_enhance_disable_scroll_paging: false
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "48AC99DF1ACE7C2B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2C6629708C208528"
+				item: { count: 1, id: "chromeware:stalker" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -2.0d
+		}
+		{
+			id: "5FF80639956953B3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "164783CB27CA7B64"
+				item: { count: 1, id: "chromeware:sentry" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -2.0d
+		}
+		{
+			id: "5F1A55D8BC71BD3C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "28547D25420A61BA"
+				item: { count: 1, id: "chromeware:the_oracle" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: -2.0d
+		}
+		{
+			id: "7D94DCFB565A3C01"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "69F4023D2417F4F7"
+				item: { count: 1, id: "chromeware:clairvoyant" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: -2.0d
+		}
+		{
+			id: "1CB821B6CB0F114A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6A75624E22749E78"
+				item: { count: 1, id: "chromeware:cockatrice" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: -2.0d
+		}
+		{
+			id: "326471554705DE28"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0657692BA298D0CA"
+				item: { count: 1, id: "chromeware:doomsayer" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: -2.0d
+		}
+		{
+			id: "55D87D23E9273F6D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7B9F011235961431"
+				item: { count: 1, id: "chromeware:kiroshi_optics" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5A1E8D70559BC384"]
+			hide_until_deps_complete: false
+			icon: {
+				id: "create:cogwheel"
+			}
+			id: "4CDEA914545CDAA4"
+			quest_enhance_disable_scroll_paging: false
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			id: "07E3091C856E553F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7B4476912726044F"
+				item: { count: 1, id: "chromeware:dense_marrow" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -1.0d
+		}
+		{
+			id: "54FE86A5195732C7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "231C0BC363A3F994"
+				item: { count: 1, id: "chromeware:rara_avis" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -1.0d
+		}
+		{
+			id: "23C14E702DE6F740"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1025381BEEA2B726"
+				item: { count: 1, id: "chromeware:bionic_joints" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: -1.0d
+		}
+		{
+			id: "426D432DDFC2A805"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2684F2E2CDEDC8D4"
+				item: { count: 1, id: "chromeware:scarab" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: -1.0d
+		}
+		{
+			id: "1C0044A7C27F7FCB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4C8872C71E3C48D7"
+				item: { count: 1, id: "chromeware:ram_recoup" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: -1.0d
+		}
+		{
+			id: "380B0D72A9FDC1A6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5E007988F18FA51A"
+				item: { count: 1, id: "chromeware:epimorphic_skeleton" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: -1.0d
+		}
+		{
+			id: "0D19E36A6D73DEE7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0186B2F875F3CFB9"
+				item: { count: 1, id: "chromeware:ram_recoup" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: -1.0d
+		}
+		{
+			id: "7F5656D5D7F2BE51"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "17F96B41FA1FFA7A"
+				item: { count: 1, id: "chromeware:feen_x" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: -1.0d
+		}
+		{
+			id: "66AB69F10085F39C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "687AA597F4E5F0EC"
+				item: { count: 1, id: "chromeware:titanium_bones" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: -1.0d
+		}
+		{
+			id: "6C5CCEB716E5D5E7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3043EAA7B15B2259"
+				item: { count: 1, id: "chromeware:universal_booster" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: -1.0d
+		}
+		{
+			id: "7EA6A2B009FDDC9F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "052F4599BE5F0EC3"
+				item: { count: 1, id: "chromeware:scar_coalescer" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: -1.0d
+		}
+		{
+			id: "2CEC3C898DF64751"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2CFDE2A802DCBBB4"
+				item: { count: 1, id: "chromeware:kinetic_frame" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: -1.0d
+		}
+		{
+			id: "41F145DE4735C147"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4A12238112607EA4"
+				item: { count: 1, id: "chromeware:para_bellum" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: -1.0d
+		}
+		{
+			id: "729611EE22B78AB6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3DE0C2A156850056"
+				item: { count: 1, id: "chromeware:spring_joints" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5A1E8D70559BC384"]
+			icon: {
+				id: "create:cogwheel"
+			}
+			id: "411B941645EE7CB5"
+			quest_enhance_disable_scroll_paging: false
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "404D12C9428BCAE1"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "432BD883E75108C5"
+				item: { count: 1, id: "chromeware:handle_wrap" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A1E8D70559BC384"]
+			icon: {
+				id: "create:cogwheel"
+			}
+			id: "319A116345DF4C12"
+			quest_enhance_disable_scroll_paging: false
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			id: "0731AC9388962EAE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "657423152106EB85"
+				item: { count: 1, id: "chromeware:adrenaline_converter" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 1.0d
+		}
+		{
+			id: "10452C62390ED781"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5237194FF878CDDC"
+				item: { count: 1, id: "chromeware:adreno_trigger" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 1.0d
+		}
+		{
+			id: "1D9488A68AE70172"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2FC786053A3D74AF"
+				item: { count: 1, id: "chromeware:stabber" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 1.0d
+		}
+		{
+			id: "2076256DB3EAB16B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0EB433DA6CFD0387"
+				item: { count: 1, id: "chromeware:neofiber" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 1.0d
+		}
+		{
+			id: "31C451F406DFF4FE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0BA4595BF466312F"
+				item: { count: 1, id: "chromeware:visual_cortex_support" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 1.0d
+		}
+		{
+			id: "5C024095334A6997"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "43883E35640E6213"
+				item: { count: 1, id: "chromeware:deep_field_visual_interface" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 1.0d
+		}
+		{
+			id: "17FEF3596CDE5E53"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2AE1CE197D095936"
+				item: { count: 1, id: "chromeware:reflex_tuner" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 1.0d
+		}
+		{
+			id: "42C773C2DF190036"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "30FCC6478DAB2DD8"
+				item: { count: 1, id: "chromeware:revulsor" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 1.0d
+		}
+		{
+			id: "57407E56E12AB41A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0A13647FDF0404E9"
+				item: { count: 1, id: "chromeware:tyrosine_injector" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 1.0d
+		}
+		{
+			id: "424FB6B4710579F0"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "588D8A0CDBF8F48D"
+				item: { count: 1, id: "chromeware:atomic_sensors" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5A1E8D70559BC384"]
+			icon: {
+				id: "create:cogwheel"
+			}
+			id: "209E9A1F3759D99C"
+			quest_enhance_disable_scroll_paging: false
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			id: "5FDC4C05B4D91373"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "382483CA445B0417"
+				item: { count: 1, id: "chromeware:blood_pump" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 2.0d
+		}
+		{
+			id: "23A3551694760830"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3C5FC1E6E3BA4D8D"
+				item: { count: 1, id: "chromeware:adrenaline_booster" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 2.0d
+		}
+		{
+			id: "152D01A2A1BA19A4"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6A2DEF58A559AC37"
+				item: { count: 1, id: "chromeware:biomonitor" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 2.0d
+		}
+		{
+			id: "26DAB0259491700B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0324AA7A74C5F4E5"
+				item: { count: 1, id: "chromeware:black_mamba" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 2.0d
+		}
+		{
+			id: "790194BAAE069C15"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6DDCF53FC2A7B148"
+				item: { count: 1, id: "chromeware:heal_on_kill" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 2.0d
+		}
+		{
+			id: "3D0487536AF85219"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "351436DF7BB807BC"
+				item: { count: 1, id: "chromeware:isometric_stabilizer" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 2.0d
+		}
+		{
+			id: "1B25DB385753BA72"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6499FD25ECB2BAC1"
+				item: { count: 1, id: "chromeware:microrotors" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 2.0d
+		}
+		{
+			id: "46ECC1943FC57485"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "36583A9B08240EAC"
+				item: { count: 1, id: "chromeware:second_heart" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 2.0d
+		}
+		{
+			id: "1EA17F4E1E2EAC08"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7D204F47C38DD8ED"
+				item: { count: 1, id: "chromeware:threat_evac" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 2.0d
+		}
+		{
+			id: "3DD7BE556F543BEA"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "46C37A7763C09EDB"
+				item: { count: 1, id: "chromeware:clutch_padding" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 2.0d
+		}
+		{
+			id: "7C4ACB4C7554E748"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "710AF46F62041EF0"
+				item: { count: 1, id: "chromeware:feedback_circuit" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 2.0d
+		}
+		{
+			id: "0CC55B00CDAE10AB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1AD997E09989AF14"
+				item: { count: 1, id: "chromeware:electromag_recycler" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5A1E8D70559BC384"]
+			icon: {
+				id: "create:cogwheel"
+			}
+			id: "075CBCBA9BB37E61"
+			quest_enhance_disable_scroll_paging: false
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			id: "59E187A58BAF1EF7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "20E8257ED9251D0C"
+				item: { count: 1, id: "chromeware:carapace" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 3.0d
+		}
+		{
+			id: "785FB813C176852F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5D91ED41E2C329A7"
+				item: { count: 1, id: "chromeware:countershell" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 3.0d
+		}
+		{
+			id: "2046FB40A95E6E7A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3FBE29A7CE9DE0D1"
+				item: { count: 1, id: "chromeware:pain_editor" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 3.0d
+		}
+		{
+			id: "56631A3825BE1624"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0FB5D1B3E906F95F"
+				item: { count: 1, id: "chromeware:painducer" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 3.0d
+		}
+		{
+			id: "3EC71AF02744AC2A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "24A0A284C7695B32"
+				item: { count: 1, id: "chromeware:peripheral_inverse" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 3.0d
+		}
+		{
+			id: "605C35C83DBDF25D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4FACF3E433CE8105"
+				item: { count: 1, id: "chromeware:proxishield" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 3.0d
+		}
+		{
+			id: "7647CEEA602964E2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0440628111DDB19F"
+				item: { count: 1, id: "chromeware:optical_camo" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 3.0d
+		}
+		{
+			id: "3C70AD02C0DA160C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "450CCDC6A6B2FE45"
+				item: { count: 1, id: "chromeware:chitin" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 3.0d
+		}
+		{
+			id: "06CCDC9A03F6825B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "20471DD8699530F1"
+				item: { count: 1, id: "chromeware:cogito_lattice" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 3.0d
+		}
+		{
+			id: "7968793218110153"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "15AF6CC238221243"
+				item: { count: 1, id: "chromeware:subdermal_armor" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 3.0d
+		}
+		{
+			id: "24F55AA7A64F840A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "54D07B3D80C9187C"
+				item: { count: 1, id: "chromeware:shock_n_awe" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 3.0d
+		}
+		{
+			id: "496B7360D1A2B11D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0A0814CF13D63DCA"
+				item: { count: 1, id: "chromeware:rangeguard" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5A1E8D70559BC384"]
+			icon: {
+				id: "create:cogwheel"
+			}
+			id: "736E088E021BF19C"
+			quest_enhance_disable_scroll_paging: false
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			id: "386A554F059D26BA"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "762DD2A4D8449F81"
+				item: { count: 1, id: "chromeware:jenkins_tendons" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 4.0d
+		}
+		{
+			id: "77BD4DA014E3A20B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "391282EE636FC5A3"
+				item: { count: 1, id: "chromeware:leeroy_ligament_system" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 4.0d
+		}
+		{
+			id: "5D6BBAB681B66DA5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5DD3B4461D756E23"
+				item: { count: 1, id: "chromeware:lynx_paws" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 4.0d
+		}
+		{
+			id: "6E5C277582CAD7EE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "377AD69CF30DE47E"
+				item: { count: 1, id: "chromeware:fortified_ankles" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 4.0d
+		}
+		{
+			id: "7BA7DCD0018FBC21"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7271E7EE7224B765"
+				item: { count: 1, id: "chromeware:reinforced_tendons" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5A1E8D70559BC384"]
+			icon: {
+				id: "create:cogwheel"
+			}
+			id: "3AFBDEE899CAF4D4"
+			quest_enhance_disable_scroll_paging: false
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			id: "7BE5EAF53B05300C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "069EAD36E544A4FE"
+				item: { count: 1, id: "chromeware:quickhack_overheat" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 5.0d
+		}
+		{
+			id: "6457AC18DA60AAE6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "585B4AF88D09895B"
+				item: { count: 1, id: "chromeware:quickhack_short_circuit" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: 5.0d
+		}
+		{
+			id: "628B45E7EF0AC3C8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0BF060FCA876A7E4"
+				item: { count: 1, id: "chromeware:quickhack_contagion" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 5.0d
+		}
+		{
+			id: "3747832927F7FBDA"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "09B02AAFCD153209"
+				item: { count: 1, id: "chromeware:quickhack_synapse_burnout" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 5.0d
+		}
+		{
+			id: "1771ACDE6DDA1BB4"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2A9A83490FC6DD26"
+				item: { count: 1, id: "chromeware:quickhack_reboot_optics" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: 5.0d
+		}
+		{
+			id: "29C8B27EA8F890A8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5DD06D96DB2BA0D8"
+				item: { count: 1, id: "chromeware:quickhack_weapon_glitch" }
+				type: "item"
+			}]
+			x: 14.5d
+			y: 5.0d
+		}
+		{
+			id: "5CFA649063054D62"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "26E280B6A18C27D8"
+				item: { count: 1, id: "chromeware:quickhack_cripple_movement" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 5.0d
+		}
+		{
+			id: "7FCECE4BBFD75D7E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "343DA821AE8D4001"
+				item: { count: 1, id: "chromeware:quickhack_cyberware_malfunction" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 5.0d
+		}
+		{
+			id: "6B001C4428A7ADE7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "44236BD04ADF9922"
+				item: { count: 1, id: "chromeware:quickhack_bait" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: 5.0d
+		}
+		{
+			id: "780196F835F8095A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3164964F563A035C"
+				item: { count: 1, id: "chromeware:quickhack_request_backup" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 5.0d
+		}
+		{
+			id: "535F705D7E79B6AD"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5FFBA42D35C72C62"
+				item: { count: 1, id: "chromeware:quickhack_memory_wipe" }
+				type: "item"
+			}]
+			x: 19.5d
+			y: 5.0d
+		}
+		{
+			id: "2AF48889E54C8B3F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "04ABC112DB697B02"
+				item: { count: 1, id: "chromeware:quickhack_system_collapse" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: 5.0d
+		}
+		{
+			id: "767587FB520F73BF"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "366F2BED199D710A"
+				item: { count: 1, id: "chromeware:quickhack_cyberpsychosis" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: 5.0d
+		}
+		{
+			id: "0F0086394BF58B40"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "741C51DBEF7FDAF3"
+				item: { count: 1, id: "chromeware:quickhack_detonate_grenade" }
+				type: "item"
+			}]
+			x: 22.5d
+			y: 5.0d
+		}
+		{
+			id: "3ED4CCE68C713150"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2707D17E54AD9A55"
+				item: { count: 1, id: "chromeware:quickhack_suicide" }
+				type: "item"
+			}]
+			x: 23.5d
+			y: 5.0d
+		}
+		{
+			id: "5E883B80AB9A7594"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7C5DE0FF6DE595F9"
+				item: { count: 1, id: "chromeware:quickhack_blackwall_gateway" }
+				type: "item"
+			}]
+			x: 24.5d
+			y: 5.0d
+		}
+	]
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "time": "2026-11-18T15:43:16.442927600Z",
+  "operation": "compatibility-ui",
+  "phase": "source",
+  "outcome": "read-only",
+  "message": "JEI 展示没有公开的原生配方来源；当前可查看材料与展示参数",
+  "recipeIds": [],
+  "serializers": [],
+  "generations": {
+    "before": 0,
+    "after": 0
+  },
+  "kubeJsErrors": [],
+  "compensation": {
+    "attempted": false,
+    "tagsSent": false,
+    "recipesSent": false,
+    "players": 0,
+    "error": ""
+  },
+  "verification": {
+    "passed": false,
+    "detail": ""
+  },
+  "promoted": false,
+  "backup": "",
+  "notes": [
+    "jeed:effect_info / net.mehvahdjukaar.jeed.plugin.jei.display.EffectInfoRecipe"
+  ],
+  "timings": {},
+  "elapsedMs": 0
+}

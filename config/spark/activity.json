@@ -1,0 +1,119 @@
+[
+  {
+    "user": {
+      "type": "player",
+      "name": "White_LXB",
+      "uniqueId": "d1ad994c-c513-4fe5-9524-3ef9a6b41f9c"
+    },
+    "time": 1795846273015,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/PWBtortbaP"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "White_LXB",
+      "uniqueId": "d1ad994c-c513-4fe5-9524-3ef9a6b41f9c"
+    },
+    "time": 1795846114106,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/peoUwOD1Zz"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "White_LXB",
+      "uniqueId": "d1ad994c-c513-4fe5-9524-3ef9a6b41f9c"
+    },
+    "time": 1795845986267,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/KGV2KP7djI"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "White_LXB",
+      "uniqueId": "d1ad994c-c513-4fe5-9524-3ef9a6b41f9c"
+    },
+    "time": 1795832254169,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/Zhe1j4gr3C"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "White_LXB",
+      "uniqueId": "d1ad994c-c513-4fe5-9524-3ef9a6b41f9c"
+    },
+    "time": 1795831536211,
+    "type": "Health report",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/D7juzuOMM7"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "White_LXB",
+      "uniqueId": "d1ad994c-c513-4fe5-9524-3ef9a6b41f9c"
+    },
+    "time": 1795831061595,
+    "type": "Health report",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/LbzRVj0kkX"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "White_LXB",
+      "uniqueId": "d1ad994c-c513-4fe5-9524-3ef9a6b41f9c"
+    },
+    "time": 1794821044386,
+    "type": "Profiler",
+    "data": {
+      "type": "file",
+      "value": "E:\\整合包任务书\\启动器文件\\versions\\齿轮盛宴\\config\\spark\\profile-2026-11-16_17.24.04.sparkprofile"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "White_LXB",
+      "uniqueId": "d1ad994c-c513-4fe5-9524-3ef9a6b41f9c"
+    },
+    "time": 1794757190473,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/FkcrgCR7y4"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "White_LXB",
+      "uniqueId": "d1ad994c-c513-4fe5-9524-3ef9a6b41f9c"
+    },
+    "time": 1794739473565,
+    "type": "Profiler",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/bIdNLjzruY"
+    }
+  }
+]

@@ -1,0 +1,13 @@
+name = "[NeoForge 1.21-1.21.8] v0.1.0"
+filename = "[MC百科搜索] searchonmcmod-neoforge-1.21-1.21.8-0.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e81eb6a6c1db508e5d81387294762583ad52947f"
+url = "https://cdn.modrinth.com/data/cPF7RWdR/versions/jXd42NMd/searchonmcmod-neoforge-1.21-1.21.8-0.1.0.jar"
+
+[update]
+[update.modrinth]
+mod-id = "cPF7RWdR"
+version = "jXd42NMd"

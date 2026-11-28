@@ -1,0 +1,32 @@
+{
+    "criteria":  {
+                     "tick":  {
+                                  "trigger":  "minecraft:tick",
+                                  "conditions":  {
+
+                                                 }
+                              }
+                 },
+    "sends_telemetry_event":  true,
+    "display":  {
+                    "announce_to_chat":  false,
+                    "description":  {
+                                        "translate":  "advancements.kaleidoscope_doll.doll.root.description"
+                                    },
+                    "icon":  {
+                                 "item":  "kaleidoscope_doll:doll_52"
+                             },
+                    "show_toast":  false,
+                    "frame":  "task",
+                    "background":  "kaleidoscope_doll:textures/advancement/background.png",
+                    "title":  {
+                                  "translate":  "advancements.kaleidoscope_doll.doll.root.title"
+                              },
+                    "hidden":  false
+                },
+    "requirements":  [
+                         [
+                             "tick"
+                         ]
+                     ]
+}

@@ -1,0 +1,22 @@
+#天幕片源设置
+[skyscreen]
+	#本地片源目录。相对路径以游戏目录为基准，也可以写绝对路径。
+	video_dir = "config/universalscroll/skyscreen"
+	#远程片源直链（TSS2 格式），例如 https://example.com/film.tss2
+	#下载后会缓存到片源目录下的 cache/，之后离线可播；演出期间不产生任何流量。
+	remote_sources = []
+	#ffmpeg 可执行文件路径，供 /skyscreen convert 把任意视频转成 TSS2 片源。
+	#没装 ffmpeg 时留空即可，只是无法使用 convert 子命令。
+	ffmpeg_path = "ffmpeg"
+	#单个远程片源的最大下载体积（MB）。
+	# Default: 128
+	# Range: 8 ~ 2048
+	max_download_mb = 128
+	#单个本地片源包的最大体积（MB）。
+	# Default: 512
+	# Range: 16 ~ 4096
+	max_pack_mb = 512
+	#单次 ffmpeg 转码的超时时间（秒）。
+	# Default: 2700
+	# Range: 60 ~ 7200
+	convert_timeout_seconds = 2700

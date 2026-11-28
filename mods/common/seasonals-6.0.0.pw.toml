@@ -1,0 +1,13 @@
+name = "Seasonals Ported 6.0.0"
+filename = "seasonals-6.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7a58dbbbac3de292d8b3df17cf556a4e629b0d52"
+url = "https://cdn.modrinth.com/data/lWlBcEy7/versions/JqirP6w7/seasonals-6.0.0.jar"
+
+[update]
+[update.modrinth]
+mod-id = "lWlBcEy7"
+version = "JqirP6w7"

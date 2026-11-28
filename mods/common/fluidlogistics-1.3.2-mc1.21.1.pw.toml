@@ -1,0 +1,13 @@
+name = "Create: FluidLogistic 1.3.2"
+filename = "fluidlogistics-1.3.2-mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "61e26886381404a443c5b7bcc5b0b293f3d434ac"
+url = "https://cdn.modrinth.com/data/g4AWLVIr/versions/HiLD5edv/fluidlogistics-1.3.2-mc1.21.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "g4AWLVIr"
+version = "HiLD5edv"

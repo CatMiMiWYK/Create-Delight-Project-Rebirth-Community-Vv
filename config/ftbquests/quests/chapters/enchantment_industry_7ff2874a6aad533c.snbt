@@ -1,0 +1,457 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "enchantment_industry_7ff2874a6aad533c"
+	group: "7A00000000000001"
+	icon: {
+		id: "create_enchantment_industry:blaze_enchanter"
+	}
+	id: "7FF2874A6AAD533C"
+	images: [ ]
+	order_index: 3
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["54F157D3C8CB7557"]
+			id: "391FA9B8D6B130A7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "18902446D2103CAD"
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "457D2F37AAFCF801"
+					type: "loot"
+				}
+				{
+					count: 3
+					id: "595E9CCDA0BC7189"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0EE8EA1E48FE76D7"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "65B00A2193F63833"
+				item: { count: 1, id: "create:experience_nugget" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["391FA9B8D6B130A7"]
+			id: "00F10FDD120BC630"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "712A4CB3C50EDE2B"
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "70822031349ABAAB"
+					type: "random"
+				}
+				{
+					id: "0EA3884F88FEE5FE"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "433586A520BD51DC"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [
+				{
+					id: "4772EE8819F6F6A2"
+					item: { count: 1, id: "create_enchantment_industry:mechanical_grindstone" }
+					type: "item"
+				}
+				{
+					id: "4CA6853F48D86D10"
+					item: { count: 1, id: "create:item_drain" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["391FA9B8D6B130A7"]
+			id: "13D833C11A71B131"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "525BC7EC90640466"
+					type: "random"
+				}
+				{
+					count: 3
+					id: "69D3D4D8E5FB899B"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "07378114A8574ADE"
+					type: "xp"
+					xp: 13
+				}
+			]
+			tasks: [{
+				id: "3E40ADA4A3071A3E"
+				item: { count: 1, id: "create:experience_block" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["13D833C11A71B131"]
+			id: "66FCECE2CEA842D9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4D9D676827338224"
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "122E444C0CCAB2DC"
+					type: "loot"
+				}
+				{
+					id: "43B3683C3FA84D72"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7B49534309A04EB4"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "7DEB6DED68D94803"
+				item: { count: 1, id: "create_enchantment_industry:experience_hatch" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["13D833C11A71B131"]
+			id: "4566D7BB620B517A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "23311C4238B4CB8D"
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "51BBC977CF1966AF"
+					type: "loot"
+				}
+				{
+					id: "590363CDDE7B4E28"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2958618038229C34"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "210F9AC71C9B2890"
+				item: { count: 1, id: "create_enchantment_industry:experience_lantern" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["13D833C11A71B131"]
+			id: "2A5D792CD3695430"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7B8EF05F45D4DF66"
+					type: "random"
+				}
+				{
+					id: "72BF9E203BF66C7B"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5ABC2C763AC2472D"
+					type: "xp"
+					xp: 8
+				}
+			]
+			tasks: [{
+				id: "17019C41FA9C1742"
+				item: { count: 1, id: "minecraft:lightning_rod" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2A5D792CD3695430"]
+			id: "68AC478385F4DE6C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0FCE34446495FB45"
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "77B169631EE8C709"
+					type: "random"
+				}
+				{
+					id: "524E305D8866D39D"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "04BCD2CD93A143BD"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "28ADB117100DD1BA"
+				item: { count: 1, id: "create_enchantment_industry:super_experience_block" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["01AAA5D33720CE80"]
+			id: "5A576D629B37BEAF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5BDB338E70991900"
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3B5903D4E32BE9A4"
+					type: "loot"
+				}
+				{
+					id: "5382C34712DDA21B"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "26E089C8981F412C"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "2E7D6D8D3721A41F"
+				item: { count: 1, id: "create_enchantment_industry:experience_cake" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["13D833C11A71B131"]
+			id: "01AAA5D33720CE80"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0495B4E812237E6F"
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4568BFA0FFB7B57C"
+					type: "loot"
+				}
+				{
+					id: "7AC43126F1AD4DA8"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "59D000C5D7014BBF"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [
+				{
+					id: "174D24944BA7DEAD"
+					item: { count: 1, id: "create_enchantment_industry:blaze_forger" }
+					type: "item"
+				}
+				{
+					id: "76A1FD4994A3C076"
+					item: { count: 1, id: "create_enchantment_industry:blaze_enchanter" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["391FA9B8D6B130A7"]
+			id: "72C5E74B15EFB67A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "50A9F13F4B6747C3"
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "36E0BDEE70315D23"
+					type: "random"
+				}
+				{
+					id: "515597A31C86F273"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7874E627E9F4A15E"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "0DC0CD2D423C969F"
+				item: { count: 1, id: "create_enchantment_industry:printer" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -0.5d
+		}
+		{
+			id: "54F157D3C8CB7557"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "698D0965A5146472"
+					type: "xp"
+					xp: 5
+				}
+				{
+					count: 5
+					id: "064E30913BD012B4"
+					item: {
+						components: {
+							"someassemblyrequired:sandwich_contents": [
+								{
+									count: 1
+									id: "someassemblyrequired:bread_slice"
+								}
+								{
+									count: 1
+									id: "someassemblyrequired:tomato_slices"
+								}
+								{
+									count: 1
+									id: "farmersdelight:cabbage_leaf"
+								}
+								{
+									count: 1
+									id: "farmersdelight:cooked_bacon"
+								}
+								{
+									count: 1
+									id: "someassemblyrequired:bread_slice"
+								}
+							]
+						}
+						count: 1
+						id: "someassemblyrequired:sandwich"
+					}
+					type: "item"
+				}
+				{
+					id: "57104DBEB6D337CE"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0582A50A32544CE2"
+					type: "xp"
+					xp: 5
+				}
+			]
+			size: 1.5d
+			tasks: [{
+				id: "6C6F7E8DF3ABBCDF"
+				type: "checkmark"
+			}]
+			x: -0.5d
+			y: 1.5d
+		}
+	]
+}

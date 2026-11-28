@@ -1,0 +1,13 @@
+name = "jeed-1.21-2.3.6-neoforge"
+filename = "jeed-1.21-2.3.6-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a5a6e195cc71db8ebf8c5f29deef35e050edff88"
+url = "https://cdn.modrinth.com/data/EO27GKs1/versions/v3C29Jz9/jeed-1.21-2.3.6-neoforge.jar"
+
+[update]
+[update.modrinth]
+mod-id = "EO27GKs1"
+version = "v3C29Jz9"

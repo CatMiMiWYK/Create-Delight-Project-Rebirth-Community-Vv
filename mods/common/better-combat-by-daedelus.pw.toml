@@ -1,0 +1,15 @@
+name = "Better Combat [Fabric & Forge]"
+filename = "bettercombat-neoforge-2.0.4+1.21.1.jar"
+side = "both"
+
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "dd655e113886fe5a066ac6142b76a8804b9c3f2e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5981024
+project-id = 639842

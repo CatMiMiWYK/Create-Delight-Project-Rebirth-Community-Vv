@@ -1,0 +1,13 @@
+name = "Advanced Core Info 1.21.1-1.5.0"
+filename = "AdvancedCoreInfo-neoforge-1.21.1-1.5.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "81974fbd6bb03193be8310b31b6879d0fe4169e4"
+url = "https://cdn.modrinth.com/data/BaR4ijFC/versions/xaWwatoU/AdvancedCoreInfo-neoforge-1.21.1-1.5.0.jar"
+
+[update]
+[update.modrinth]
+mod-id = "BaR4ijFC"
+version = "xaWwatoU"

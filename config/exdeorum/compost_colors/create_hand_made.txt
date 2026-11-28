@@ -1,0 +1,9 @@
+// Compost colors for create_hand_made. You may add your own colors, change existing ones, or remove colors that aren't needed.
+bellows, #da8755
+crusher_mortar, #419b93
+hand_saw, #a19480
+infusion_gun, #dc8373
+mortar, #666c69
+pointer, #a07c4e
+press_hammer, #9b9180
+stirring_staff, #988e79

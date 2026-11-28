@@ -1,0 +1,216 @@
+{
+  "filters": {
+    "erosion": {
+      "dropletVelocity": 0.7,
+      "erosionRate": 0.5,
+      "depositeRate": 0.5,
+      "dropletsPerChunk": 135,
+      "dropletLifetime": 12,
+      "dropletVolume": 0.7
+    },
+    "smoothing": {
+      "iterations": 1,
+      "smoothingRadius": 1.8,
+      "smoothingRate": 0.9
+    }
+  },
+  "structures": {
+    "structures": {
+      "creat:b_zhan_xvliya_zibaominbing": {
+        "spacing": 100,
+        "separation": 6,
+        "salt": 516059355,
+        "disabled": false
+      }
+    }
+  },
+  "miscellaneous": {
+    "vanillaLavaLakes": true,
+    "vanillaLavaSprings": true,
+    "mountainBiomeUsage": 0.4,
+    "volcanoBiomeUsage": 0.4,
+    "naturalSnowDecorator": true,
+    "customBiomeFeatures": true,
+    "vanillaSprings": true,
+    "oreCompatibleStoneOnly": true,
+    "erosionDecorator": true,
+    "plainStoneErosion": false,
+    "smoothLayerDecorator": true,
+    "strataRegionSize": 600,
+    "strataDecorator": true
+  },
+  "terrain": {
+    "torridonian": {
+      "weight": 0.43706295,
+      "baseScale": 0.951049,
+      "verticalScale": 0.9440559,
+      "horizontalScale": 0.9003497
+    },
+    "mountains": {
+      "weight": 0.0,
+      "baseScale": 1.1153846,
+      "verticalScale": 2.6486013,
+      "horizontalScale": 2.2027972
+    },
+    "volcano": {
+      "weight": 1.1013986,
+      "baseScale": 0.993007,
+      "verticalScale": 1.6787009,
+      "horizontalScale": 1.3175943
+    },
+    "plateau": {
+      "weight": 0.30594406,
+      "baseScale": 1.0,
+      "verticalScale": 1.0,
+      "horizontalScale": 1.1276224
+    },
+    "badlands": {
+      "weight": 0.21853147,
+      "baseScale": 0.9423077,
+      "verticalScale": 1.0,
+      "horizontalScale": 1.0
+    },
+    "plains": {
+      "weight": 7.875874,
+      "baseScale": 1.0,
+      "verticalScale": 1.0,
+      "horizontalScale": 1.25
+    },
+    "hills": {
+      "weight": 0.7255245,
+      "baseScale": 0.9632867,
+      "verticalScale": 1.2325175,
+      "horizontalScale": 1.2918009
+    },
+    "dales": {
+      "weight": 0.743007,
+      "baseScale": 1.0,
+      "verticalScale": 1.0,
+      "horizontalScale": 1.0314685
+    },
+    "general": {
+      "globalHorizontalScale": 1.4843181,
+      "fancyMountains": false,
+      "terrainSeedOffset": 0,
+      "terrainRegionSize": 1200,
+      "globalVerticalScale": 0.98
+    },
+    "steppe": {
+      "weight": 1.451049,
+      "baseScale": 1.0,
+      "verticalScale": 1.0,
+      "horizontalScale": 1.0252699
+    }
+  },
+  "rivers": {
+    "branchRivers": {
+      "bankWidth": 60,
+      "bedWidth": 24,
+      "fade": 0.8,
+      "bedDepth": 4,
+      "minBankHeight": 1,
+      "maxBankHeight": 4
+    },
+    "lakes": {
+      "sizeMin": 56,
+      "sizeMax": 500,
+      "minBankHeight": 1,
+      "maxBankHeight": 9,
+      "chance": 0.37412587,
+      "minStartDistance": 0.0,
+      "maxStartDistance": 0.03,
+      "depth": 14
+    },
+    "wetlands": {
+      "chance": 0.60549694,
+      "sizeMin": 161,
+      "sizeMax": 244
+    },
+    "seedOffset": 0,
+    "riverCount": 6,
+    "mainRivers": {
+      "bankWidth": 120,
+      "bedWidth": 48,
+      "fade": 0.6,
+      "bedDepth": 8,
+      "minBankHeight": 2,
+      "maxBankHeight": 8
+    }
+  },
+  "world": {
+    "continent": {
+      "continentSkipping": 0.40292096,
+      "continentType": "MULTI_IMPROVED",
+      "continentShape": "NATURAL",
+      "continentScale": 10000,
+      "continentJitter": 0.76417524
+    },
+    "controlPoints": {
+      "shallowOcean": 0.21907216,
+      "beach": 0.327,
+      "coast": 0.448,
+      "inland": 0.448,
+      "deepOcean": 0.1
+    },
+    "properties": {
+      "seaLevel": 63,
+      "spawnType": "WORLD_ORIGIN",
+      "worldHeight": 1024
+    }
+  },
+  "surface": {
+    "erosion": {
+      "dirtMin": 128,
+      "rockSteepness": 0.38554215,
+      "dirtSteepness": 0.28915662,
+      "screeSteepness": 0.31325302,
+      "rockVariance": 40,
+      "rockMin": 150,
+      "dirtVariance": 40
+    }
+  },
+  "caves": {
+    "ravineCarverProbability": 0.005244755,
+    "largeOreVeins": true,
+    "legacyCarverDistribution": false,
+    "caveCarverProbability": 0.005244755,
+    "deepCaveCarverProbability": 0.005244755,
+    "cheeseCaveProbability": 0.7167832,
+    "spaghettiCaveProbability": 0.7167832,
+    "noodleCaveProbability": 0.7167832,
+    "entranceCaveProbability": 0.002008032,
+    "cheeseCaveDepthOffset": 1.5625
+  },
+  "climate": {
+    "temperature": {
+      "min": 0.0,
+      "max": 1.0,
+      "bias": 0.0979021,
+      "seedOffset": 0,
+      "scale": 7,
+      "falloff": 3
+    },
+    "moisture": {
+      "min": 0.1451049,
+      "max": 0.40034965,
+      "bias": -0.4965035,
+      "seedOffset": 0,
+      "scale": 5,
+      "falloff": 4
+    },
+    "biomeShape": {
+      "biomeSize": 315,
+      "macroNoiseSize": 7,
+      "biomeWarpScale": 115,
+      "biomeWarpStrength": 105
+    },
+    "biomeEdgeShape": {
+      "gain": 0.5,
+      "lacunarity": 2.65,
+      "strength": 14,
+      "type": "BILLOW",
+      "scale": 24,
+      "octaves": 2
+    }
+  }
+}

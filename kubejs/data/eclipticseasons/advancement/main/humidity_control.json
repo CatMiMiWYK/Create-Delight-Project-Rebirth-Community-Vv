@@ -1,0 +1,53 @@
+{
+    "criteria":  {
+                     "sprinkler":  {
+                                       "trigger":  "minecraft:inventory_changed",
+                                       "conditions":  {
+                                                          "items":  [
+                                                                        {
+                                                                            "items":  [
+                                                                                          "createdelightcore:sprinkler"
+                                                                                      ]
+                                                                        }
+                                                                    ]
+                                                      }
+                                   },
+                     "dryer":  {
+                                   "trigger":  "minecraft:inventory_changed",
+                                   "conditions":  {
+                                                      "items":  [
+                                                                    {
+                                                                        "items":  [
+                                                                                      "createdelightcore:dryer"
+                                                                                  ]
+                                                                    }
+                                                                ]
+                                                  }
+                               }
+                 },
+    "parent":  "eclipticseasons:main/green_house",
+    "sends_telemetry_event":  true,
+    "display":  {
+                    "announce_to_chat":  true,
+                    "description":  {
+                                        "translate":  "advancement.eclipticseasons.humidity_control.desc"
+                                    },
+                    "icon":  {
+                                 "item":  "createdelightcore:sprinkler"
+                             },
+                    "show_toast":  false,
+                    "frame":  "task",
+                    "title":  {
+                                  "translate":  "advancement.eclipticseasons.humidity_control"
+                              },
+                    "hidden":  false
+                },
+    "requirements":  [
+                         [
+                             "dryer"
+                         ],
+                         [
+                             "sprinkler"
+                         ]
+                     ]
+}

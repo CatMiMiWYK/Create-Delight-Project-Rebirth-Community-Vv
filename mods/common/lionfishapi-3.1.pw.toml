@@ -1,0 +1,13 @@
+name = "Lionfish-API 3.1"
+filename = "lionfishapi-3.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "353ca00ed118eb67cf11085abbbd699884722326"
+url = "https://cdn.modrinth.com/data/FoVacERa/versions/fTRMVgyZ/lionfishapi-3.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "FoVacERa"
+version = "fTRMVgyZ"

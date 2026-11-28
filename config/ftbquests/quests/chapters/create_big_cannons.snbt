@@ -1,0 +1,1531 @@
+{
+	autofocus_id: "1D07E682757EE3EF"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create_big_cannons"
+	group: "7A00000000000001"
+	icon: {
+		id: "createbigcannons:solid_shot"
+	}
+	id: "77B2D3017F9DB340"
+	images: [ ]
+	order_index: 9
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3D410A0C549DF290"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 5
+					id: "74D258B8511D4683"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7D377A9930D920C6"
+					type: "xp"
+					xp: 13
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "24021DB4272D2070"
+				item: { count: 1, id: "createbigcannons:casting_sand" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7C8B60D396CDAC80"]
+			id: "7FD597DDE9411231"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7711B6B51E26112B"
+					type: "random"
+				}
+				{
+					id: "3012E243BF9CBF1A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1C5B495DC0B94EF8"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2073DF793F0145CF"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "015748D5F3DD7150"
+				item: { count: 1, id: "createbigcannons:very_small_cast_mould" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -0.75d
+		}
+		{
+			dependencies: ["7C8B60D396CDAC80"]
+			id: "010A21729FEFBC2B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1557630D5E2AF55C"
+					type: "random"
+				}
+				{
+					id: "08F8A37E8C43C0CE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "181325D0E081D793"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "1A237416DB6F460F"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "0B58CAD1303A82E4"
+				item: { count: 1, id: "createbigcannons:small_cast_mould" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -0.75d
+		}
+		{
+			dependencies: ["7C8B60D396CDAC80"]
+			id: "01A9B85AD1F7E29C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "687C9B2A596E9AE7"
+					type: "random"
+				}
+				{
+					id: "080CACB935A326A5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6C9042B7752F085F"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6066FFB551929905"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "191CFBC5E83BAB85"
+				item: { count: 1, id: "createbigcannons:medium_cast_mould" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 0.75d
+		}
+		{
+			dependencies: ["7C8B60D396CDAC80"]
+			id: "67D3FF9DA4A4EFBF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "746DEC0B90ABB716"
+					type: "random"
+				}
+				{
+					id: "4C9E04434A22B1A0"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "086B9943D2ED1D3D"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "1CFD975AD43047B7"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "249782ED51DF08A6"
+				item: { count: 1, id: "createbigcannons:large_cast_mould" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7C8B60D396CDAC80"]
+			id: "517D5A64295924DB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "611071DD7DA0CDB5"
+					type: "random"
+				}
+				{
+					id: "75A89940B45A81B7"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "434203515A535B88"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "65B02D3170691B68"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "0D0BFA9244497AE1"
+				item: { count: 1, id: "createbigcannons:very_large_cast_mould" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.75d
+		}
+		{
+			dependencies: ["1A8C05A7097D795F"]
+			id: "500842FB9595BBF2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "19F0723695FB139A"
+					type: "random"
+				}
+				{
+					id: "31BADD521A5F21C4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "0805BE00744F42D4"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7A1D56FE85EC4951"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "52F8AF7CC461AD50"
+				item: { count: 1, id: "createbigcannons:cannon_end_cast_mould" }
+				type: "item"
+			}]
+			x: 7.125d
+			y: -3.5d
+		}
+		{
+			dependencies: ["1A8C05A7097D795F"]
+			id: "52220152E4380288"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6469E0E2077DBFC8"
+					type: "random"
+				}
+				{
+					id: "5703BDC6F07E7116"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "378FE372F3AB489B"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4EA9AB72FD5B431C"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "27C2A5945D40E5E6"
+				item: { count: 1, id: "createbigcannons:sliding_breech_cast_mould" }
+				type: "item"
+			}]
+			x: 7.125d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1A8C05A7097D795F"]
+			id: "1472CD31A689D536"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2C1922B2FC72BA7D"
+					type: "random"
+				}
+				{
+					id: "67D3147973DB0994"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "66DADED83C1749AC"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "44FBC990F38B476E"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "3FF94280AD6C19F9"
+				item: { count: 1, id: "createbigcannons:screw_breech_cast_mould" }
+				type: "item"
+			}]
+			x: 5.75d
+			y: -2.75d
+		}
+		{
+			dependencies: ["49B29D1A00C27684"]
+			id: "3FABA7C4ABBD3813"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1326AF416B2DD5D4"
+					type: "random"
+				}
+				{
+					id: "062DCC2E3A3EF962"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7EFD27E0274E4C7F"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7AB1C2F99CEB4126"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "460C33D581206155"
+				item: { count: 1, id: "createbigcannons:autocannon_breech_cast_mould" }
+				type: "item"
+			}]
+			x: 5.75d
+			y: 2.75d
+		}
+		{
+			dependencies: ["49B29D1A00C27684"]
+			id: "0E757BA14AA0070B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "726B400E8F8BAFB7"
+					type: "random"
+				}
+				{
+					id: "09F774A8D2B74F3E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "37D65E2529124414"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "68CB215019194284"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "31DBE8884E62BE35"
+				item: { count: 1, id: "createbigcannons:autocannon_recoil_spring_cast_mould" }
+				type: "item"
+			}]
+			x: 7.125d
+			y: 2.0d
+		}
+		{
+			dependencies: ["49B29D1A00C27684"]
+			id: "6E7E7A56247242E1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6322223E7C74C122"
+					type: "random"
+				}
+				{
+					id: "0D2DCED6C34FAC83"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "32B7147A2BDA4892"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "54BB2A48181F8746"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "7E1E2175CAC6EA0F"
+				item: { count: 1, id: "createbigcannons:autocannon_barrel_cast_mould" }
+				type: "item"
+			}]
+			x: 7.125d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3D410A0C549DF290"]
+			id: "49B29D1A00C27684"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "35977A6717F1D14B"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3C205B780005800D"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "3EDED7B084FAADCC"
+				type: "checkmark"
+			}]
+			x: 6.625d
+			y: 2.75d
+		}
+		{
+			dependencies: ["3D410A0C549DF290"]
+			id: "7C8B60D396CDAC80"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 5
+					id: "0E2C2E1EF1618026"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3E514A7DC3A04534"
+					type: "xp"
+					xp: 13
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "00441F698C2E9A69"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3D410A0C549DF290"]
+			id: "1A8C05A7097D795F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "1F52475BD907A219"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7AF952F8E1E446E1"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "68AE83D1A5B1E9EA"
+				type: "checkmark"
+			}]
+			x: 6.625d
+			y: -2.75d
+		}
+		{
+			icon: {
+				id: "createbigcannons:solid_shot"
+			}
+			id: "1C33870BEE8D21BA"
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "0E63D18EB89D8D81"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1C33870BEE8D21BA"]
+			id: "45770072CFE9C70F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 5
+					id: "27DEE8F1C6884316"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2EA2DFD1D7533F4D"
+					type: "xp"
+					xp: 13
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "1EA530D4E6FF2851"
+				type: "checkmark"
+			}]
+			x: -7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1C33870BEE8D21BA"]
+			id: "187FE6A1129EFDC9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "3261B505B1604D1C"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "22D6D82D39FE4E96"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "3071B8ABFDC87296"
+				type: "checkmark"
+			}]
+			x: -4.75d
+			y: -3.25d
+		}
+		{
+			dependencies: ["1C33870BEE8D21BA"]
+			id: "3EDE6A8D45B59544"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "6FA4BCFA3A6C0AA9"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2E0EAACFC793D001"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "25F9D51A05A86A38"
+				type: "checkmark"
+			}]
+			x: -4.75d
+			y: 3.25d
+		}
+		{
+			dependencies: ["3EDE6A8D45B59544"]
+			id: "125732B45E19EB2D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "10B569DFB9FE4750"
+					type: "random"
+				}
+				{
+					id: "3D647CDB949C1D12"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "33FCD9EAD7044A01"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "765D430DB34BEA6D"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "2EEEA9B4366389D0"
+				item: { count: 1, id: "createbigcannons:filled_autocannon_cartridge" }
+				type: "item"
+			}]
+			x: -3.875d
+			y: 3.25d
+		}
+		{
+			dependencies: ["3EDE6A8D45B59544"]
+			id: "684C694DD8EAF8AC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3B6AB34D785BC726"
+					type: "random"
+				}
+				{
+					id: "67FD7078D26AFD44"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6D3D56C696A2044B"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5879EFDAE6AD688B"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "23AC815DB31F49EE"
+				item: { count: 1, id: "createbigcannons:autocannon_ammo_container" }
+				type: "item"
+			}]
+			x: -5.25d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3EDE6A8D45B59544"]
+			id: "44194CEF6E737561"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0C8A3357980CB4E0"
+					type: "random"
+				}
+				{
+					id: "1C5B958DBC10C5C1"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "7294BB4EB4A0464B"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "30971F9684DF4F3B"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "33FE9029B569D513"
+				item: { count: 1, id: "createbigcannons:machine_gun_round" }
+				type: "item"
+			}]
+			x: -5.25d
+			y: 2.5d
+		}
+		{
+			dependencies: ["187FE6A1129EFDC9"]
+			id: "57ADFF6921FF43DF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7395CC5CB56DBF10"
+					type: "random"
+				}
+				{
+					id: "631117E281E94659"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "04F550C2AD7042D7"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "05FB706D75EC850E"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "74DAE0F8E9E02D59"
+				item: { count: 1, id: "createbigcannons:drop_mortar_shell" }
+				type: "item"
+			}]
+			x: -5.625d
+			y: -3.25d
+		}
+		{
+			dependencies: ["187FE6A1129EFDC9"]
+			id: "01B852D1F40D9E4B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "277E46262985ED06"
+					type: "random"
+				}
+				{
+					id: "75CA933DFBE69A29"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "4069DDC64BAD42D8"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "33CA1003EA6F4C50"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "17C55448BA81F2FA"
+				item: { count: 1, id: "createbigcannons:mortar_stone" }
+				type: "item"
+			}]
+			x: -3.875d
+			y: -3.25d
+		}
+		{
+			dependencies: ["45770072CFE9C70F"]
+			id: "4B004B3ADE6EC396"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "30CD5E6191013A1C"
+					type: "random"
+				}
+				{
+					id: "473383E1C1E6A28C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "6C83044577A1409D"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "60309274C8010AF4"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "75D4247826B0EDD7"
+				item: { count: 1, id: "createbigcannons:powder_charge" }
+				type: "item"
+			}]
+			x: -6.084d
+			y: -1.029d
+		}
+		{
+			dependencies: ["45770072CFE9C70F"]
+			id: "1C8376900AE4279D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0B5BC77CE080D219"
+					type: "random"
+				}
+				{
+					id: "675BB83ABB31C44C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "622DC988446C42D5"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0440CC42A700431F"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "73DFF8560291374B"
+				item: { count: 1, id: "createbigcannons:big_cartridge" }
+				type: "item"
+			}]
+			x: -6.084d
+			y: 1.029d
+		}
+		{
+			dependencies: ["45770072CFE9C70F"]
+			id: "31A1CDC3BF093F32"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "212719B69BDDE662"
+					type: "random"
+				}
+				{
+					id: "70992A1DC5B7D8E6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "0C5ED34C39102478"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "318A6AEB64904A23"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "22C7B46BF1CB8EF3"
+				item: { count: 1, id: "createbigcannons:solid_shot" }
+				type: "item"
+			}]
+			x: -5.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["45770072CFE9C70F"]
+			id: "6776BB1D1EB11A55"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "73E11C089B7B3724"
+					type: "random"
+				}
+				{
+					id: "28BA6D6C0E09DEB0"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1149DF303098BDE6"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "583DECEE619246C5"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "6A8942BAF9C43B3A"
+				item: { count: 1, id: "createbigcannons:ap_shot" }
+				type: "item"
+			}]
+			x: -6.96d
+			y: 1.66d
+		}
+		{
+			dependencies: ["45770072CFE9C70F"]
+			id: "12BF4CFDA0975809"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7BB7713726357C3B"
+					type: "random"
+				}
+				{
+					id: "11BB96460FED3FCB"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "50AA537D094BE38E"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "047A9017CBB14A00"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "2B2E2E1995B9E2BC"
+				item: { count: 1, id: "createbigcannons:bag_of_grapeshot" }
+				type: "item"
+			}]
+			x: -8.041d
+			y: 1.66d
+		}
+		{
+			dependencies: ["45770072CFE9C70F"]
+			id: "7B7A7C225846EDB9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5B2878AB65F963E7"
+					type: "random"
+				}
+				{
+					id: "617C4A21228BB31B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "1F770A21C57841D6"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6AAC57BDAA8B4299"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "33B567E70EC7C236"
+				item: { count: 1, id: "createbigcannons:he_shell" }
+				type: "item"
+			}]
+			x: -8.92d
+			y: 1.029d
+		}
+		{
+			dependencies: ["45770072CFE9C70F"]
+			id: "5000936ADB685DC2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6D355134B83A13EF"
+					type: "random"
+				}
+				{
+					id: "542640C0B9849E48"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "3AD6A9213F1F4E7A"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "358F0C824B6241A4"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "5E8477D848C0DCA1"
+				item: { count: 1, id: "createbigcannons:ap_shell" }
+				type: "item"
+			}]
+			x: -8.92d
+			y: -1.029d
+		}
+		{
+			dependencies: ["45770072CFE9C70F"]
+			id: "765605C142A9FBF2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "478CB64D9C98AE52"
+					type: "random"
+				}
+				{
+					id: "0B768F48E6225C99"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "51091F3F141FF2E1"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2BF2DD9731EE46E9"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "510E59BCAD2CCE44"
+				item: { count: 1, id: "createbigcannons:shrapnel_shell" }
+				type: "item"
+			}]
+			x: -9.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["45770072CFE9C70F"]
+			id: "2BF4ACDD447D38EB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "017D4CDD557EDF81"
+					type: "random"
+				}
+				{
+					id: "09AA360054F5D87E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "2F29999B388B4D12"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "18487DA681B841B5"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "28B99F611C1E2A22"
+				item: { count: 1, id: "createbigcannons:fluid_shell" }
+				type: "item"
+			}]
+			x: -8.041d
+			y: -1.66d
+		}
+		{
+			dependencies: ["45770072CFE9C70F"]
+			id: "47BA74691C21D851"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "43A2C8DF99E0E592"
+					type: "random"
+				}
+				{
+					id: "10740ECB2396C1A8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					id: "681CE39353174898"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "58CDC13E3D654341"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "0FA712ACED9E7FD0"
+				item: { count: 1, id: "createbigcannons:smoke_shell" }
+				type: "item"
+			}]
+			x: -6.96d
+			y: -1.66d
+		}
+		{
+			dependencies: [
+				"3A526F4EAF77091F"
+				"652442BDE0602E91"
+			]
+			id: "7DF6FD2B69C8F93F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "48BA1A682881889A"
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7BC9EE53CBEB24C6"
+					type: "random"
+				}
+				{
+					count: 3
+					id: "2A463F604DEC936C"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4AFEBE7ECF9F4C52"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "28FD908EA149F40A"
+				item: { count: 1, id: "createbigcannons:cannon_mount" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7DF6FD2B69C8F93F"]
+			id: "5F1C2F3DBFBB9EBC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "15BC01291875A24A"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3798476F63128071"
+					type: "random"
+				}
+				{
+					id: "2CB7CDBD7A834C0A"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "414AC25F4A5A4431"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "2FA99ACA453E199B"
+				item: { count: 1, id: "createbigcannons:cannon_mount_extension" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7DF6FD2B69C8F93F"]
+			id: "50FFC7D78C99DB36"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5B6FF2A8C8194672"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3F3F0D0AEE2D8419"
+					type: "random"
+				}
+				{
+					id: "2F34FCFC7E2A451A"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2D3CF1A5D7A94166"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "25F1F697D6282076"
+				item: { count: 1, id: "createbigcannons:fixed_cannon_mount" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["3D410A0C549DF290"]
+			id: "652442BDE0602E91"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "51D7B4107BA973E2"
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "245FF8F093A0B2A9"
+					type: "random"
+				}
+				{
+					id: "5AE6BAEB3CE54B2C"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "47790F187831AA2F"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "359B9F8C2F4EABEA"
+				item: { count: 1, id: "createbigcannons:cannon_drill" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1C33870BEE8D21BA"]
+			id: "3A526F4EAF77091F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "123C04A472AD4E7F"
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "29542854C8DE1CE0"
+					type: "random"
+				}
+				{
+					count: 3
+					id: "33D9A37C9C924E44"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "590F7CB4A7FF4A97"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "3E05075C6000280A"
+				item: { count: 1, id: "createbigcannons:cannon_loader" }
+				type: "item"
+			}]
+			x: -1.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["652442BDE0602E91"]
+			id: "2B134F2CA0768C11"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "57FA917BA5CEEED1"
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0FE90014F516F091"
+					type: "random"
+				}
+				{
+					id: "4AD50D3B1F77E36C"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "42157C7764475389"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "4A95EE5F66FBD968"
+				item: { count: 1, id: "createbigcannons:cannon_builder" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A526F4EAF77091F"]
+			id: "14A078132DF017D5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "57363A70463E8E26"
+					type: "random"
+				}
+				{
+					id: "4C06C330D790481E"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2B6A06EC767946E5"
+					type: "xp"
+					xp: 8
+				}
+			]
+			tasks: [{
+				id: "51176A9215B39BD1"
+				item: { count: 1, id: "createbigcannons:worm_head" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -0.75d
+		}
+		{
+			dependencies: ["3A526F4EAF77091F"]
+			id: "1D07E682757EE3EF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5E3D229BDE5CB41C"
+					type: "random"
+				}
+				{
+					id: "54314A29E58C163F"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3F1AC0E97DBF438F"
+					type: "xp"
+					xp: 8
+				}
+			]
+			tasks: [{
+				id: "4D6F87455088B018"
+				item: { count: 1, id: "createbigcannons:ram_head" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.75d
+		}
+		{
+			dependencies: ["3D410A0C549DF290"]
+			id: "48D6A12A1FBD6D16"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "43242433BDA24188"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "057FC42725C9E0AB"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "04F8E22A5BA578A0"
+				item: { count: 1, id: "createbigcannons:basin_foundry_lid" }
+				type: "item"
+			}]
+			x: 2.75d
+			y: -1.25d
+		}
+	]
+	require_sequential_tasks: true
+}

@@ -1,0 +1,4 @@
+[config]
+	displayFeedbackButtonOnPauseScreen = true
+	displayFeedbackButtonOnInventoryScreen = true
+	displayFeedbackButtonOnDeathScreen = true

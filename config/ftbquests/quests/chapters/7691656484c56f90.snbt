@@ -1,0 +1,130 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "7691656484c56f90"
+	group: "7A00000000000008"
+	icon: {
+		id: "create_mobile_packages:portable_stock_ticker"
+	}
+	id: "7691656484C56F90"
+	images: [{
+		height: 3.3986928104575163d
+		id: "3714CE65EFED0BF8"
+		image: "quest_enhance:textures/ftb/clipboard_1795103343335.png"
+		quest_enhance_exclude_from_box_selection: 0b
+		rotation: 0.0d
+		width: 8.0d
+		x: 0.0d
+		y: -2.5d
+	}]
+	order_index: 2
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "2A2DE5167D1DB853"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "005BA7567B1C8EB6"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "66F1F932EA3194BD"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "5A1EC84CAC5369B1"
+				item: { count: 1, id: "create_mobile_packages:bee_port" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "79D8881D112C1A3B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "0A496E1B50ED463D"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "74DE67239BB44B51"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "3E2644E4EC07BA1B"
+				item: { count: 1, id: "create_mobile_packages:portable_stock_ticker" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			id: "75C4CE218D0F3450"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "47379BE090AA4F5F"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "180988DC909BC6FE"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "2B5B993DAAF0D57B"
+				item: { count: 1, id: "create_mobile_packages:robo_bee" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			id: "52A51B158A3907C8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "0F6A9180927A44CF"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "24F51D18FE25C070"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "450A26162EE74786"
+				item: { count: 1, id: "create_mobile_packages:mobile_packager" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+	]
+}

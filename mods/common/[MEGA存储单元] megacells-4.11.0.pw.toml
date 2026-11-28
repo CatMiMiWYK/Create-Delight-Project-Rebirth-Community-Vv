@@ -1,0 +1,13 @@
+name = "4.11.0 (NeoForge 1.21.1)"
+filename = "[MEGA存储单元] megacells-4.11.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ba6fe208a9172df1c68815fac7b0145f8052853b"
+url = "https://cdn.modrinth.com/data/jjuIRIVr/versions/RPG4EriK/megacells-4.11.0.jar"
+
+[update]
+[update.modrinth]
+mod-id = "jjuIRIVr"
+version = "RPG4EriK"

@@ -1,0 +1,7 @@
+[master_provider]
+	#Maximum number of active sequenced assembly jobs retained by one master provider.
+	#Lowering this value does not delete existing jobs; a master above the new limit
+	#simply refuses new jobs until enough existing jobs finish.
+	# Default: 16
+	# Range: 1 ~ 64
+	max_active_jobs = 16

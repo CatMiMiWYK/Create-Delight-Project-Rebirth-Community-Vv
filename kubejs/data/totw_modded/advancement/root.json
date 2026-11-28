@@ -1,0 +1,35 @@
+{
+    "criteria":  {
+                     "sample_trigger":  {
+                                            "trigger":  "minecraft:inventory_changed",
+                                            "conditions":  {
+                                                               "items":  [
+                                                                             {
+                                                                                 "item":  "minecraft:crafting_table"
+                                                                             }
+                                                                         ]
+                                                           }
+                                        }
+                 },
+    "display":  {
+                    "announce_to_chat":  false,
+                    "description":  {
+                                        "translate":  "totw_modded.advancement.root.description"
+                                    },
+                    "icon":  {
+                                 "item":  "waystones:mossy_waystone"
+                             },
+                    "show_toast":  false,
+                    "frame":  "task",
+                    "hidden":  false,
+                    "background":  "minecraft:textures/gui/advancements/backgrounds/adventure.png",
+                    "title":  {
+                                  "translate":  "totw_modded.advancement.root.title"
+                              }
+                },
+    "requirements":  [
+                         [
+                             "sample_trigger"
+                         ]
+                     ]
+}

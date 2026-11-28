@@ -1,0 +1,19 @@
+{
+  "slots": ["mmt_necklace/pendant"],
+  "materialSlotCount": 1,
+  "requirement": {
+    "type": "tetra:locked",
+    "key": "tetra:mmt_curios/path_emblems"
+  },
+  "displayType": "major",
+  "glyph": { "textureX": 176, "textureY": 48 },
+  "outcomes": [
+    {
+      "materials": ["tetra:bone/"],
+      "countFactor": 1,
+      "moduleKey": "mmt_necklace/pendant/fang",
+      "moduleVariant": "fang/"
+    }
+  ],
+  "replace": true
+}

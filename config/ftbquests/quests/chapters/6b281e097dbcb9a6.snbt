@@ -1,0 +1,269 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "6b281e097dbcb9a6"
+	group: "459D0EF8429F2D55"
+	icon: {
+		components: {
+			"ftbquests:missing_item": "loconautics:red_analog_controller"
+		}
+		id: "ftbquests:missing_item"
+	}
+	id: "6B281E097DBCB9A6"
+	images: [{
+		height: 0.7441860465116279d
+		id: "67611D65B4F5F214"
+		image: "quest_enhance:textures/ftb/clipboard_1795176408783.png"
+		quest_enhance_exclude_from_box_selection: 0b
+		rotation: 0.0d
+		width: 8.0d
+		x: 0.0d
+		y: -3.0d
+	}]
+	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "7040D43A097446A3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6E863D1DB16AF898"
+				item: { components: { "ftbquests:missing_item": "loconautics:red_analog_controller" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7040D43A097446A3"]
+			id: "4645E201C0C4F1DF"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "212BD2F2D9838A95"
+				item: { components: { "ftbquests:missing_item": "loconautics:gauge_lever" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7040D43A097446A3"]
+			id: "169F0CD39E02C0D1"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4B553D477A508EAD"
+				item: { components: { "ftbquests:missing_item": "loconautics:gauge_button" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7040D43A097446A3"]
+			id: "36F97DCEF244F497"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "39A0A24C0396748E"
+				item: { components: { "ftbquests:missing_item": "loconautics:gauge_switch" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7040D43A097446A3"]
+			id: "69981B7B10197B1D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "73999B4837C2DD05"
+				item: { components: { "ftbquests:missing_item": "loconautics:locomotive_gauge" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"104D8D8F7FCD9F7B"
+				"7040D43A097446A3"
+			]
+			id: "65BD316C9DFA1C01"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "797FE997D7D944B1"
+				item: { components: { "ftbquests:missing_item": "loconautics:locomotive_valve" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7040D43A097446A3"]
+			id: "6CCBE49FEBB5AB4A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1455F7F6E47325F9"
+				item: { components: { "ftbquests:missing_item": "loconautics:red_conductors_hat" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7040D43A097446A3"]
+			id: "4C9974D31F00137F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "238053FFC2B439C1"
+				item: { components: { "ftbquests:missing_item": "loconautics:red_conductors_goggles" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7040D43A097446A3"]
+			id: "1FC02564DC3E550A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "78BE4BF08B9F2255"
+					item: { count: 1, id: "create:track_station" }
+					type: "item"
+				}
+				{
+					id: "214A69AEF66EB8E7"
+					item: { count: 1, id: "create:track_observer" }
+					type: "item"
+				}
+			]
+			x: -3.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7040D43A097446A3"]
+			id: "1F21834F63D951D1"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1599E737D35A5F4F"
+				item: { components: { "ftbquests:missing_item": "loconautics:transmission" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7040D43A097446A3"]
+			id: "1EC663ED3D0A2426"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0E48099E6B96B208"
+				item: { components: { "ftbquests:missing_item": "loconautics:bearing_axle" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7040D43A097446A3"]
+			id: "098404A40EDC6254"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "18BB755D4B6A8D11"
+				item: { components: { "ftbquests:missing_item": "loconautics:red_dashboard" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7040D43A097446A3"]
+			id: "1FCA41FE66B2A843"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6B2EE43C6D485E26"
+				item: { components: { "ftbquests:missing_item": "loconautics:knuckle" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7040D43A097446A3"]
+			id: "7B2B9F4A202D0B6B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2BC5256C3E1BC735"
+				item: { components: { "ftbquests:missing_item": "loconautics:red_buffer" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7040D43A097446A3"]
+			id: "4100D35BAA8CEEDA"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "643E69CA20869AA5"
+				item: { components: { "ftbquests:missing_item": "loconautics:copycat_headstock" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7040D43A097446A3"]
+			id: "44CEE506B6168C04"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0B70878C58F14D60"
+				item: { components: { "ftbquests:missing_item": "loconautics:hose_winch" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"104D8D8F7FCD9F7B"
+				"7040D43A097446A3"
+			]
+			id: "3EF1135B405EBC4E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "197DB8FCA39C5925"
+				item: { components: { "ftbquests:missing_item": "loconautics:hose" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7040D43A097446A3"]
+			id: "495F859EFB504F59"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "49C9C895D422928A"
+				item: { components: { "ftbquests:missing_item": "loconautics:hose_nozzle" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7040D43A097446A3"]
+			id: "477F7F0D489CFA0E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "60F557E5FF5B2117"
+				item: { components: { "ftbquests:missing_item": "loconautics:hose_connector" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 4.0d
+		}
+	]
+}

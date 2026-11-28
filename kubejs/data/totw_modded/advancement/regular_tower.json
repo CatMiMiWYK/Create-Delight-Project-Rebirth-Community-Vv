@@ -1,0 +1,35 @@
+{
+    "criteria":  {
+                     "regular":  {
+                                     "trigger":  "minecraft:location",
+                                     "conditions":  {
+                                                        "player":  {
+                                                                       "location":  {
+                                                                                        "structure":  "totw_modded:regular"
+                                                                                    }
+                                                                   }
+                                                    }
+                                 }
+                 },
+    "parent":  "totw_modded:root",
+    "display":  {
+                    "announce_to_chat":  true,
+                    "description":  {
+                                        "translate":  "totw_modded.advancement.regular_tower.description"
+                                    },
+                    "icon":  {
+                                 "item":  "minecraft:diamond_sword"
+                             },
+                    "show_toast":  true,
+                    "frame":  "task",
+                    "hidden":  false,
+                    "title":  {
+                                  "translate":  "totw_modded.advancement.regular_tower.title"
+                              }
+                },
+    "requirements":  [
+                         [
+                             "regular"
+                         ]
+                     ]
+}

@@ -1,0 +1,38 @@
+{
+    "criteria":  {
+                     "netherite_coin":  {
+                                            "trigger":  "minecraft:inventory_changed",
+                                            "conditions":  {
+                                                               "items":  [
+                                                                             {
+                                                                                 "items":  [
+                                                                                               "createdelightcore:netherite_coin"
+                                                                                           ]
+                                                                             }
+                                                                         ]
+                                                           }
+                                        }
+                 },
+    "parent":  "lightmanscurrency:currency/emerald_coin",
+    "sends_telemetry_event":  true,
+    "display":  {
+                    "announce_to_chat":  true,
+                    "description":  {
+                                        "translate":  "advancements.lightmanscurrency.netherite_coin.description"
+                                    },
+                    "icon":  {
+                                 "item":  "createdelightcore:netherite_coin"
+                             },
+                    "show_toast":  true,
+                    "frame":  "task",
+                    "title":  {
+                                  "translate":  "advancements.lightmanscurrency.netherite_coin.title"
+                              },
+                    "hidden":  false
+                },
+    "requirements":  [
+                         [
+                             "netherite_coin"
+                         ]
+                     ]
+}

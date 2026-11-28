@@ -1,0 +1,9 @@
+name = "tetrawear"
+filename = "tetrawear-1.21-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://logistics.aisaveworld.tech/d/share/maven/tetrawear-1.21-1.21.1-1.0.0.jar"
+hash-format = "sha256"
+hash = "e89233382a4230c7f088d5fce912af216693696f4ff9a5cba7686af484ebb347"
+mode = "url"

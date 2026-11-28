@@ -1,0 +1,8 @@
+name = "Create-Delight-Project-Rebirth-Community-Vv"
+author = "CatMiMiWYK"
+version = "v0.5.1.0"
+pack-format = "packwiz:1.1.0"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.266"

@@ -1,0 +1,43 @@
+{
+    "criteria":  {
+                     "in_cabin_village":  {
+                                              "trigger":  "minecraft:location",
+                                              "conditions":  {
+                                                                 "player":  [
+                                                                                {
+                                                                                    "condition":  "minecraft:entity_properties",
+                                                                                    "entity":  "this",
+                                                                                    "predicate":  {
+                                                                                                      "location":  {
+                                                                                                                       "structure":  "integrated_villages:cabin_village"
+                                                                                                                   }
+                                                                                                  }
+                                                                                }
+                                                                            ]
+                                                             }
+                                          }
+                 },
+    "parent":  "integrated_villages:integrated_villages_root",
+    "display":  {
+                    "announce_to_chat":  true,
+                    "description":  {
+                                        "translate":  "integrated_villages.advancements.cabin_village.description"
+                                    },
+                    "show_toast":  true,
+                    "icon":  {
+                                 "item":  "minecraft:oak_log"
+                             },
+                    "hidden":  false,
+                    "title":  {
+                                  "translate":  "integrated_villages.advancements.cabin_village.title"
+                              }
+                },
+    "requirements":  [
+                         [
+                             "in_cabin_village"
+                         ]
+                     ],
+    "rewards":  {
+                    "experience":  100
+                }
+}

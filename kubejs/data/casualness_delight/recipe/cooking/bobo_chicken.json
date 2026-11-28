@@ -1,0 +1,33 @@
+{
+    "experience":  0,
+    "container":  {
+                      "id":  "farmersdelight:tomato_sauce",
+                      "count":  1
+                  },
+    "type":  "farmersdelight:cooking",
+    "cookingtime":  200,
+    "ingredients":  [
+                        {
+                            "item":  "casualness_delight:raw_cabbage_bobo_chicken"
+                        },
+                        {
+                            "item":  "casualness_delight:raw_cabbage_bobo_chicken"
+                        },
+                        {
+                            "item":  "casualness_delight:raw_potato_bobo_chicken"
+                        },
+                        {
+                            "item":  "casualness_delight:raw_potato_bobo_chicken"
+                        },
+                        {
+                            "item":  "casualness_delight:raw_chicken_bobo_chicken"
+                        },
+                        {
+                            "item":  "casualness_delight:raw_chicken_bobo_chicken"
+                        }
+                    ],
+    "result":  {
+                   "id":  "casualness_delight:bobo_chicken",
+                   "count":  1
+               }
+}

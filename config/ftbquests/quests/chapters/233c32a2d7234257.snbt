@@ -1,0 +1,982 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "233c32a2d7234257"
+	group: "7A00000000000008"
+	icon: {
+		components: {
+			"ftbquests:missing_item": "rocketnautics:sputnik"
+		}
+		id: "ftbquests:missing_item"
+	}
+	id: "233C32A2D7234257"
+	images: [ ]
+	order_index: 5
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6FC1530B394868CC"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "19402EA1A7D7443F"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "61E6A00333E3BB3D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "0633A4A3BAFC4719"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "75FF28A9484E473E"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [
+				{
+					id: "3259FC6376D80FEC"
+					item: { components: { "ftbquests:missing_item": "rocketnautics:titanium_ore" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "3CE26E7C8EA94909"
+					item: { components: { "ftbquests:missing_item": "rocketnautics:deepslate_titanium_ore" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: 6.5d
+		}
+		{
+			id: "17970062808B41D5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "2188670FC145D91B"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "53773294002A4658"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [
+				{
+					id: "1A169045CD7F4E1F"
+					item: { components: { "ftbquests:missing_item": "rocketnautics:raw_titanium" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "6D21B48D538C549D"
+					item: { components: { "ftbquests:missing_item": "rocketnautics:crushed_raw_titanium" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["17970062808B41D5"]
+			id: "74DCC70C0F4E4FC9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "30A9379B50B74F53"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2669E5C6347545DD"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [
+				{
+					id: "239877D24AF145CB"
+					item: { components: { "ftbquests:missing_item": "rocketnautics:titanium_ingot" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "58D98F239DD44539"
+					item: { components: { "ftbquests:missing_item": "rocketnautics:titanium_nugget" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+			]
+			x: -10.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["74DCC70C0F4E4FC9"]
+			id: "04FD203C70CA4173"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "5D7BC5A46A894EC6"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "10F3D9D12CE5E892"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "3DDC4E39236BF5ED"
+				item: { components: { "ftbquests:missing_item": "rocketnautics:titanium_sheet" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -13.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["04FD203C70CA4173"]
+			id: "5413032D260D4F3E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "4385868645334FE1"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "75E9AEF3E33BE657"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "7540F872CCC5F7ED"
+					item: { components: { "ftbquests:missing_item": "rocketnautics:titanium_alloy" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "116D175ADE7045F3"
+					item: { components: { "ftbquests:missing_item": "rocketnautics:titanium_alloy_sheet" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "44008CCAA90DDACC"
+					item: { components: { "ftbquests:missing_item": "rocketnautics:titanium_alloy_nugget" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+			]
+			x: -15.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5413032D260D4F3E"]
+			id: "0E358DDD16C43862"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "49DA787348D03BA4"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "759ED69D6D1090F8"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "088B06D323D549E8"
+				item: { components: { "ftbquests:missing_item": "rocketnautics:titanium_casing" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -15.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5413032D260D4F3E"]
+			id: "2B503240531C4E51"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "26981D8E9622C3FE"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3C5602EB0BE34E5D"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "7CA77CEB2A25465A"
+				item: { components: { "ftbquests:missing_item": "rocketnautics:engine_nozzle" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -13.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2B503240531C4E51"]
+			id: "7A8127DD66EA4D9F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "76BF3E0EEE5A47CB"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3BA2694D377F42A2"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "74007EBD73F7FE99"
+				item: { components: { "ftbquests:missing_item": "rocketnautics:engine_pipes" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7A8127DD66EA4D9F"]
+			id: "538FCD0E5BC57AF7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "48F99E552597488A"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "768C701E0C974E36"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "1875A5D9B02E4FA3"
+				item: { components: { "ftbquests:missing_item": "rocketnautics:thruster_mount" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["7A8127DD66EA4D9F"]
+			id: "502D815937D44029"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "7D637B51072F4F59"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4E5B0D7E7D7E7D7A"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "1A01A05949A9448B"
+				item: { components: { "ftbquests:missing_item": "rocketnautics:rocket_thruster" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7A8127DD66EA4D9F"]
+			id: "1F255C353ADD4FC1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "096070EFB73FEC2B"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2341C2F2B1A2ADA5"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "5CFBD303A409BD67"
+				item: { components: { "ftbquests:missing_item": "rocketnautics:hose_anchor" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -12.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1F255C353ADD4FC1"]
+			id: "0783EA0E13F744AE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "63F98E8DA94C62C9"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "480DFCFB23F84BC6"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "18CDD7211BFF4C55"
+				item: { components: { "ftbquests:missing_item": "rocketnautics:fluid_hose" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -15.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["502D815937D44029"]
+			id: "3475012A634570B3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "2AF15AE19A7A0B95"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "64403B38A05F21A7"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "1B17D5AEBED245E1"
+				item: { components: { "ftbquests:missing_item": "rocketnautics:vector_thruster" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["502D815937D44029"]
+			id: "14736C757A3868E1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "4ED8FC5B2FEB9615"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "414CC96C0AB4488B"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "62AA14C758234FC6"
+				item: { components: { "ftbquests:missing_item": "rocketnautics:booster_thruster" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["502D815937D44029"]
+			id: "5AA28C9138944359"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "6F5FD7BAB51C97A2"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3EE92DEC74DA4B55"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "0D2F4EB2D3D54142"
+				item: { components: { "ftbquests:missing_item": "rocketnautics:rcs_thruster" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 7.0d
+		}
+		{
+			id: "6D7A2C1FE90A95E8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "613BC20A72E24AE3"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2BE4232A3573B580"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "0DA0C3F9EDB44632"
+				item: { components: { "ftbquests:missing_item": "rocketnautics:creative_thruster" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["502D815937D44029"]
+			id: "3E96B9D3D755DB54"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "471E88BD8C9A8F54"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0A33343EB33BFF39"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "6A75C54D8045D31D"
+				item: { components: { "ftbquests:missing_item": "rocketnautics:separator" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 7.0d
+		}
+		{
+			id: "3470DE65B25AF1AA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "351B101A371D85BD"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "060C100300481202"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "42D71965317D4670"
+				item: { components: { "ftbquests:missing_item": "rocketnautics:separator_charge" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 10.5d
+		}
+		{
+			id: "6FD3CA7161DF4FE3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "0FD538CDCC2748F5"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "605FC1CF682C1E2C"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "105533E0BE25477D"
+				item: { components: { "ftbquests:missing_item": "rocketnautics:separator_shaft" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 10.5d
+		}
+		{
+			id: "65908CEA708A43D5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "3EC009C0FDC14D3A"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4F4AB266706EF915"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "0D19CF6A9AF34D06"
+				item: { components: { "ftbquests:missing_item": "rocketnautics:sputnik" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["65908CEA708A43D5"]
+			id: "33306D2B92164152"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "73AE9720514F62E1"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "127AB435E830491F"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "137699D976384584"
+				item: { components: { "ftbquests:missing_item": "rocketnautics:gyroscope" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -1.0d
+		}
+		{
+			id: "3FBF315187B74596"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "66692D90210C4ED7"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "302733D0E2FE3722"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "70E5CE29C3734544"
+				item: { components: { "ftbquests:missing_item": "rocketnautics:magnetic_stabilizer" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3FBF315187B74596"]
+			id: "2D61B207B9A92C21"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "125F1D69BFAFA699"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "385F033972494149"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "528A1556DF6A391C"
+				item: { components: { "ftbquests:missing_item": "rocketnautics:hologram_block" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["65908CEA708A43D5"]
+			id: "751C44A9030544A4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "6DF66EF9824E5BCE"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4925C7A1E9CC4531"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "01141CD2B13F40B9"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			id: "01ABABD961FF7E60"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "385D1464756E4D5A"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "10B5E15FDCE95134"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "15F85635DF50B169"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			id: "3BACE57CD0CEB449"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "7D2B6F3D0A949FB9"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "02EE79DD3068413D"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "084BA321D3B6492A"
+				item: { components: { "ftbquests:missing_item": "rocketnautics:space_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			id: "682A363E786C45C4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "17992AFC04794F29"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "381286DED758AD5C"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "619A59C1A487C65B"
+				item: { components: { "ftbquests:missing_item": "rocketnautics:jetpack" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["682A363E786C45C4"]
+			id: "622411AFCE2737FE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "511A71A0D2FDE0C7"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "01C1ADDAB4554A2A"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "01ADAA93D71242F7"
+				item: { components: { "ftbquests:missing_item": "rocketnautics:copper_leg_thrusters" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			id: "714D6FD49708F349"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "04B2D68C5C98C42D"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "36F23A5BDA9641D0"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "6EF30983929E253B"
+				item: { components: { "ftbquests:missing_item": "rocketnautics:copper_anchor_boots" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.5d
+		}
+		{
+			id: "307B807E76274713"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "4FD24E7EFF4A10BC"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "1874DA250A3F4682"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "11746D8F842F4BC1"
+					item: { components: { "ftbquests:missing_item": "rocketnautics:lunar_regolith" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "4B46E9AEDBE04001"
+					item: { components: { "ftbquests:missing_item": "rocketnautics:lunar_rock" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "62542AD24E5FF9CF"
+					item: { components: { "ftbquests:missing_item": "rocketnautics:lunar_fragmented_rock" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["307B807E76274713"]
+			id: "2E3471AE60F249D5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "504F83A48F0F4059"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7513AFFE014B4431"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "30249664D0F6C227"
+					item: { components: { "ftbquests:missing_item": "rocketnautics:lunar_regolith_brick" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "5EB58CF4FB504066"
+					item: { components: { "ftbquests:missing_item": "rocketnautics:lunar_regolith_brick_stairs" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "2F738FCF91837D97"
+					item: { components: { "ftbquests:missing_item": "rocketnautics:lunar_regolith_brick_slab" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["2E3471AE60F249D5"]
+			id: "61493BB59F92C1D5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "70F271F5748F4088"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4AE90469CE624E28"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "13348C89FA6D46C9"
+					item: { components: { "ftbquests:missing_item": "rocketnautics:lunar_moss_short" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "0030965DC12286D1"
+					item: { components: { "ftbquests:missing_item": "rocketnautics:lunar_moss_stiff" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "0F258579F9264ABF"
+					item: { components: { "ftbquests:missing_item": "rocketnautics:lunar_moss_scraggly" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+			]
+			x: 11.0d
+			y: 10.5d
+		}
+	]
+}

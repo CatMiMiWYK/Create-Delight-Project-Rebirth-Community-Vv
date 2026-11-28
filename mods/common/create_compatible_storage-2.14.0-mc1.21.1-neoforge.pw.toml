@@ -1,0 +1,13 @@
+name = "2.14.0-mc1.21.1-neoforge"
+filename = "create_compatible_storage-2.14.0-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4aa94440483551781f24ddf54bb6fcee963e191c"
+url = "https://cdn.modrinth.com/data/5ofroZ5W/versions/EJPTNOry/create_compatible_storage-2.14.0-mc1.21.1-neoforge.jar"
+
+[update]
+[update.modrinth]
+mod-id = "5ofroZ5W"
+version = "EJPTNOry"

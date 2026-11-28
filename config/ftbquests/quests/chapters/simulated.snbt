@@ -1,0 +1,238 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "simulated"
+	group: "56B941EBCF3F6991"
+	icon: {
+		components: {
+			"ftbquests:missing_item": "aeronautics:aviators_goggles"
+		}
+		id: "ftbquests:missing_item"
+	}
+	id: "152F54C7B0F0D2C7"
+	images: [ ]
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3818EB499F403FA8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "20C10D648E99217E"
+				item: { components: { "ftbfiltersystem:filter": "or(item(simulated:light_gray_portable_engine)item(simulated:cyan_portable_engine)item(simulated:purple_portable_engine)item(simulated:blue_portable_engine)item(simulated:brown_portable_engine)item(simulated:green_portable_engine)item(simulated:red_portable_engine)item(simulated:black_portable_engine)item(simulated:white_portable_engine)item(simulated:orange_portable_engine)item(simulated:magenta_portable_engine)item(simulated:light_blue_portable_engine)item(simulated:yellow_portable_engine)item(simulated:lime_portable_engine)item(simulated:pink_portable_engine)item(simulated:gray_portable_engine))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3818EB499F403FA8"]
+			id: "6C245DCEBE84CE87"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3B371CBB53D2A7F6"
+				type: "random"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "05BB0DFBB338C653"
+				item: { components: { "ftbquests:missing_item": "aeronautics:aviators_goggles" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6C245DCEBE84CE87"]
+			id: "780A879F4443A4CB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "700F808AB8E53D13"
+				item: { components: { "ftbquests:missing_item": "aeronautics:steam_vent" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6C245DCEBE84CE87"]
+			id: "065C2D96BBE38CDA"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "12594E8F527C7494"
+				item: { components: { "ftbquests:missing_item": "aeronautics:propeller_bearing" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6C245DCEBE84CE87"]
+			id: "165425268B6ACA68"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "18FF52DEEAF44317"
+				item: { components: { "ftbquests:missing_item": "aeronautics:adjustable_burner" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6C245DCEBE84CE87"]
+			id: "05D857DA97037F44"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "04AC5FCF9B159392"
+				item: { components: { "ftbquests:missing_item": "aeronautics:gyroscopic_propeller_bearing" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6C245DCEBE84CE87"]
+			id: "5BF11665C276A2D3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0DB10DD92E5E3540"
+				item: { components: { "ftbquests:missing_item": "aeronautics:smart_propeller" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6C245DCEBE84CE87"]
+			id: "5A0C72C5F72C2F8B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "709EA3A992A16B9F"
+					item: { components: { "ftbquests:missing_item": "aeronautics:andesite_propeller" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "776966E902C010B6"
+					item: { components: { "ftbquests:missing_item": "aeronautics:wooden_propeller" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6C245DCEBE84CE87"]
+			id: "0EEE978F2F9AF166"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0982B83F15E88939"
+				item: { components: { "ftbquests:missing_item": "aeronautics:mounted_potato_cannon" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["165425268B6ACA68"]
+			id: "3EA1C43D4B13A920"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4EEAEDE4E487409C"
+				item: { components: { "ftbquests:missing_item": "aeronautics:white_envelope" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["3818EB499F403FA8"]
+			id: "11FBDE84AE2BC237"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4E03AAEF45BD2634"
+				item: { components: { "ftbquests:missing_item": "aeronautics:end_stone_powder" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["11FBDE84AE2BC237"]
+			id: "3E63C35CB1D0A43B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4B326CF31C379A9A"
+				type: "loot"
+			}]
+			tasks: [{
+				id: "19DFA2C0C6430C5F"
+				item: { components: { "ftbquests:missing_item": "aeronautics:levitite_blend_bucket" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3E63C35CB1D0A43B"]
+			id: "6359770A96F1E4AC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2010427E084DA0D3"
+				type: "loot"
+			}]
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:missing_item": "aeronautics:levitite"
+					}
+					id: "ftbquests:missing_item"
+				}
+				id: "4BBBFC72F41B940D"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "aeronautics:levitite"
+				type: "observation"
+			}]
+			x: -4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3818EB499F403FA8"]
+			id: "2B96A8FC10A19983"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "52A9FB3F1DDE30C0"
+					type: "loot"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "43CBC6B2754744E9"
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5560FB7E4F493B0F"
+					type: "loot"
+				}
+			]
+			tasks: [{
+				id: "745F563560947E9D"
+				item: { components: { "ftbquests:missing_item": "aeronautics:music_disc_cloud_skipper" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+	]
+}

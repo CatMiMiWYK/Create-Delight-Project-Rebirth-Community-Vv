@@ -1,0 +1,15 @@
+#Reuse density graph conversions within one NoiseChunk initialization.
+#Restart the server after changing this setting.
+enabled = true
+#Also reuse the second final-density conversion through recognized vanilla, C2ME DFC or ByePregen entries.
+#Unknown redirects or changed injection points keep their original conversion.
+#Set false to retain only the first-pass optimization. Restart after changing.
+reuseFinalDensity = true
+#Maximum remembered source nodes per traversal.
+#When full, additional nodes use the original conversion path.
+# Default: 8192
+# Range: 64 ~ 65536
+maxNodesPerTraversal = 8192
+#Count conversion cache hits for /terraingraph stats.
+#Leave disabled for normal use to avoid counter overhead.
+collectMetrics = false

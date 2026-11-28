@@ -1,0 +1,9 @@
+name = "More Mod Tetra"
+filename = "more_mod_tetra-1.21-1.21.1-2.4.22.jar"
+side = "both"
+
+[download]
+url = "https://logistics.aisaveworld.tech/d/share/maven/more_mod_tetra-1.21-1.21.1-2.4.22.jar"
+hash-format = "sha256"
+hash = "25e4ff3bf3cfd22efce85038926b4d6bf6e643462bc88fd45f37da262e7acd93"
+mode = "url"

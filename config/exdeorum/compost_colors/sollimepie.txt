@@ -1,0 +1,5 @@
+// Compost colors for sollimepie. You may add your own colors, change existing ones, or remove colors that aren't needed.
+food_book, #907546
+golden_lunchbox, #5a544d
+lunchbag, #ab835b
+lunchbox, #585454

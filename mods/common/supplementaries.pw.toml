@@ -1,0 +1,15 @@
+name = "Supplementaries"
+filename = "supplementaries-1.21.1-4.0.2-neoforge.jar"
+side = "both"
+
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "af25cb08a82c72b3fb67508071ce627714bd2b57"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8355309
+project-id = 412082

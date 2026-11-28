@@ -1,0 +1,13 @@
+name = "ExtendedAE-Plus 1.6.4.1 [NeoForge 1.21.1]"
+filename = "extendedae_plus-1.6.4.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3785279a93d7cc9dd1ef76ae47bd3d4320e71ca9"
+url = "https://cdn.modrinth.com/data/xr109llC/versions/rfBfT1Uq/extendedae_plus-1.6.4.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "xr109llC"
+version = "rfBfT1Uq"

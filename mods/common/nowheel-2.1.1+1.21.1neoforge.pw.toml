@@ -1,0 +1,13 @@
+name = "Nowheel 2.1.1 for neoforge 1.21.1"
+filename = "nowheel-2.1.1+1.21.1neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "83c6885a3e980ffbd458e89b6e5bcceb410e6840"
+url = "https://cdn.modrinth.com/data/c47YxuuI/versions/3NKOvEei/nowheel-2.1.1%2B1.21.1neoforge.jar"
+
+[update]
+[update.modrinth]
+mod-id = "c47YxuuI"
+version = "3NKOvEei"

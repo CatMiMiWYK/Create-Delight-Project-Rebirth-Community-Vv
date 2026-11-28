@@ -1,0 +1,13 @@
+name = "Sable Photomancy 1.0.1"
+filename = "sable-photomancy-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4f33a1ce8f4c241afe0963d7c96e2d612cc62ee1"
+url = "https://cdn.modrinth.com/data/hNGBYvQN/versions/hwxjOCxE/sable-photomancy-1.0.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "hNGBYvQN"
+version = "hwxjOCxE"

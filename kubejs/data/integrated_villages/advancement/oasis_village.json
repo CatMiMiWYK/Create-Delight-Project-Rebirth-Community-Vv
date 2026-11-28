@@ -1,0 +1,43 @@
+{
+    "criteria":  {
+                     "in_oasis_village":  {
+                                              "trigger":  "minecraft:location",
+                                              "conditions":  {
+                                                                 "player":  [
+                                                                                {
+                                                                                    "condition":  "minecraft:entity_properties",
+                                                                                    "entity":  "this",
+                                                                                    "predicate":  {
+                                                                                                      "location":  {
+                                                                                                                       "structure":  "integrated_villages:oasis_village"
+                                                                                                                   }
+                                                                                                  }
+                                                                                }
+                                                                            ]
+                                                             }
+                                          }
+                 },
+    "parent":  "integrated_villages:integrated_villages_root",
+    "display":  {
+                    "announce_to_chat":  true,
+                    "description":  {
+                                        "translate":  "integrated_villages.advancements.oasis_village.description"
+                                    },
+                    "show_toast":  true,
+                    "icon":  {
+                                 "item":  "minecraft:cactus"
+                             },
+                    "hidden":  false,
+                    "title":  {
+                                  "translate":  "integrated_villages.advancements.oasis_village.title"
+                              }
+                },
+    "requirements":  [
+                         [
+                             "in_oasis_village"
+                         ]
+                     ],
+    "rewards":  {
+                    "experience":  100
+                }
+}

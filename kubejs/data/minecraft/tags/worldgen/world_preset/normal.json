@@ -1,0 +1,15 @@
+{
+  "replace": true,
+  "values": [
+    "minecraft:normal",
+    "minecraft:flat",
+    "minecraft:large_biomes",
+    "minecraft:amplified",
+    "minecraft:single_biome_surface",
+    "bits_n_bobs:ponderous_planes",
+    "loconautics:locomotive_ready",
+    "terrain_selector:tectonic_only",
+    "terrain_selector:terralith_only",
+    "terrain_selector:terratonic"
+  ]
+}

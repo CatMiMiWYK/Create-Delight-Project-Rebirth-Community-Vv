@@ -1,0 +1,20 @@
+{
+    "fluid":  {
+                  "amount":  125,
+                  "id":  "fruitsdelight:blueberry_jam",
+                  "nbt":  {
+
+                          }
+              },
+    "result":  {
+                   "id":  "fruitsdelight:blueberry_jelly",
+                   "count":  1
+               },
+    "neoforge:conditions":  [
+                                {
+                                    "modid":  "fruitsdelight",
+                                    "type":  "neoforge:mod_loaded"
+                                }
+                            ],
+    "type":  "someassemblyrequired:sandwich_spouting"
+}

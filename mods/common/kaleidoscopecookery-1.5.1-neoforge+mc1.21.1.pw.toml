@@ -1,0 +1,13 @@
+name = "Kaleidoscope Cookery 1.5.1-neoforge+mc1.21.1"
+filename = "kaleidoscopecookery-1.5.1-neoforge+mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2d5aca874bd5920d5c716da4f1d500b3f4ab6d56"
+url = "https://cdn.modrinth.com/data/v17FatAc/versions/7vH6mhde/kaleidoscopecookery-1.5.1-neoforge%2Bmc1.21.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "v17FatAc"
+version = "7vH6mhde"

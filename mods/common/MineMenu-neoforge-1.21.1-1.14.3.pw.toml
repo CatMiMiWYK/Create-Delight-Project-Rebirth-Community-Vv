@@ -1,0 +1,13 @@
+name = "Mine Menu 1.14.3"
+filename = "MineMenu-neoforge-1.21.1-1.14.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0e2b616e20dba83d73ca724774117202ead69d27"
+url = "https://cdn.modrinth.com/data/6HtC1GYa/versions/RlkPlfMj/MineMenu-neoforge-1.21.1-1.14.3.jar"
+
+[update]
+[update.modrinth]
+mod-id = "6HtC1GYa"
+version = "RlkPlfMj"

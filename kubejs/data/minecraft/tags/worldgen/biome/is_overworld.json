@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "remove": [
+    "alexscavesup:magnetic_caves",
+    "alexscavesup:primordial_caves",
+    "alexscavesup:toxic_caves",
+    "alexscavesup:abyssal_chasm",
+    "alexscavesup:forlorn_hollows",
+    "alexscavesup:candy_cavity"
+  ],
+  "values": []
+}

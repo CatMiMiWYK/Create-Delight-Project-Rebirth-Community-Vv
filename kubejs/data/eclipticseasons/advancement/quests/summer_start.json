@@ -1,0 +1,47 @@
+{
+    "criteria":  {
+                     "core_require":  {
+                                          "trigger":  "minecraft:item_used_on_block",
+                                          "conditions":  {
+                                                             "location":  [
+                                                                              {
+                                                                                  "condition":  "minecraft:location_check",
+                                                                                  "predicate":  {
+
+                                                                                                }
+                                                                              },
+                                                                              {
+                                                                                  "condition":  "minecraft:match_tool",
+                                                                                  "predicate":  {
+                                                                                                    "items":  [
+                                                                                                                  "minecraft:melon_seeds"
+                                                                                                              ]
+                                                                                                }
+                                                                              }
+                                                                          ]
+                                                         }
+                                      }
+                 },
+    "parent":  "eclipticseasons:main/quest",
+    "sends_telemetry_event":  true,
+    "display":  {
+                    "announce_to_chat":  true,
+                    "description":  {
+                                        "translate":  "advancement.eclipticseasons.summer_start.desc"
+                                    },
+                    "icon":  {
+                                 "item":  "minecraft:melon_seeds"
+                             },
+                    "show_toast":  false,
+                    "frame":  "task",
+                    "title":  {
+                                  "translate":  "advancement.eclipticseasons.summer_start"
+                              },
+                    "hidden":  false
+                },
+    "requirements":  [
+                         [
+                             "core_require"
+                         ]
+                     ]
+}

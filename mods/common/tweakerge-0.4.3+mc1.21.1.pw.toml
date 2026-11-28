@@ -1,0 +1,13 @@
+name = "0.4.3+mc1.21.1"
+filename = "tweakerge-0.4.3+mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "73900f60c434ae33c1af9267b09d2551029e0486"
+url = "https://cdn.modrinth.com/data/yke6wdGF/versions/701i2Xre/tweakerge-0.4.3%2Bmc1.21.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "yke6wdGF"
+version = "701i2Xre"

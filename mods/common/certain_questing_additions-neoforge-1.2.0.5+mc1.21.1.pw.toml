@@ -1,0 +1,13 @@
+name = "1.2.0.5 for Neoforge 1.21.1"
+filename = "certain_questing_additions-neoforge-1.2.0.5+mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4f21b0b6ecdcac7ed2e870a86f37def5dbd75873"
+url = "https://cdn.modrinth.com/data/5BPpCYUe/versions/SLI6Cs7Q/certain_questing_additions-neoforge-1.2.0.5%2Bmc1.21.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "5BPpCYUe"
+version = "SLI6Cs7Q"

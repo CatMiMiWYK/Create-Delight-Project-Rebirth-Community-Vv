@@ -1,0 +1,19 @@
+{
+  "slots": ["mmt_ring/inlay"],
+  "materialSlotCount": 1,
+  "requirement": {
+    "type": "tetra:locked",
+    "key": "tetra:mmt_curios/lunar_arcane"
+  },
+  "displayType": "major",
+  "glyph": { "textureX": 176, "textureY": 48 },
+  "outcomes": [
+    {
+      "materials": ["tetra:gem/"],
+      "countFactor": 1,
+      "moduleKey": "mmt_ring/inlay/cast_time_gem",
+      "moduleVariant": "cast_time_gem/"
+    }
+  ],
+  "replace": true
+}

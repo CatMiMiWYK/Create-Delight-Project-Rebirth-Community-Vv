@@ -1,0 +1,38 @@
+{
+    "criteria":  {
+                     "iron_coin":  {
+                                       "trigger":  "minecraft:inventory_changed",
+                                       "conditions":  {
+                                                          "items":  [
+                                                                        {
+                                                                            "items":  [
+                                                                                          "createdelightcore:iron_coin"
+                                                                                      ]
+                                                                        }
+                                                                    ]
+                                                      }
+                                   }
+                 },
+    "parent":  "lightmanscurrency:currency/myfirstpenny",
+    "sends_telemetry_event":  true,
+    "display":  {
+                    "announce_to_chat":  true,
+                    "description":  {
+                                        "translate":  "advancements.lightmanscurrency.iron_coin.description"
+                                    },
+                    "icon":  {
+                                 "item":  "createdelightcore:iron_coin"
+                             },
+                    "show_toast":  true,
+                    "frame":  "task",
+                    "title":  {
+                                  "translate":  "advancements.lightmanscurrency.iron_coin.title"
+                              },
+                    "hidden":  false
+                },
+    "requirements":  [
+                         [
+                             "iron_coin"
+                         ]
+                     ]
+}

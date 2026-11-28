@@ -1,0 +1,19 @@
+{
+  "slots": ["mmt_bracelet/base_bracelet"],
+  "materialSlotCount": 1,
+  "requirement": {
+    "type": "tetra:locked",
+    "key": "tetra:mmt_curios/hive_guard"
+  },
+  "displayType": "major",
+  "glyph": { "textureX": 176, "textureY": 48 },
+  "outcomes": [
+    {
+      "materials": ["tetra:bone/", "tetra:metal/", "tetra:stone/", "tetra:wood/", "tetra:gem/"],
+      "countFactor": 1,
+      "moduleKey": "mmt_bracelet/base_bracelet/critical_strike_bracelet",
+      "moduleVariant": "critical_strike_bracelet/"
+    }
+  ],
+  "replace": true
+}

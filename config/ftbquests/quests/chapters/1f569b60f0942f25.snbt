@@ -1,0 +1,178 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "1f569b60f0942f25"
+	group: "7A00000000000008"
+	icon: {
+		components: {
+			"ftbquests:missing_item": "aeroengineering:engine_fan"
+		}
+		id: "ftbquests:missing_item"
+	}
+	id: "1F569B60F0942F25"
+	images: [{
+		height: 4.5d
+		id: "2FFF68A132FAE054"
+		image: "quest_enhance:textures/ftb/clipboard_1795156210681.png"
+		quest_enhance_exclude_from_box_selection: 0b
+		rotation: 0.0d
+		width: 8.0d
+		x: 2.0d
+		y: -2.5d
+	}]
+	order_index: 3
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1F534D6CFF2B592C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "1D51EB43B0FE4DCB"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "627948AC6A527997"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [
+				{
+					id: "4B774E0FB871F882"
+					item: { components: { "ftbquests:missing_item": "aeroengineering:large_engine_fan" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "0B96ABB2249A1C01"
+					item: { components: { "ftbquests:missing_item": "aeroengineering:engine_fan" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "65C2BFE89E5877FA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "12FD15C0D24DF1AE"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "17E67A79E3C43A22"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "650ABFE2EAB50A54"
+				item: { components: { "ftbquests:missing_item": "aeroengineering:engine_turbine" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "3D63897A3D52183D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "14EECF4AF25943FD"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "182707C83FB44B24"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "25B63743000A5AA4"
+				item: { components: { "ftbquests:missing_item": "aeroengineering:engine_combustor" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "2D36024EC50F8B7B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "23B09FCCEACB9A4E"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "1035D8BD22881757"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "34F2EC29BF4566FB"
+				item: { components: { "ftbquests:missing_item": "aeroengineering:engine_compressor" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			id: "5A361B3885418313"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "1EDE8325ED4F400B"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3823E7C9D65F1785"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [
+				{
+					id: "725D915BBE99716D"
+					item: { components: { "ftbquests:missing_item": "aeroengineering:engine_exhaust_nozzle" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "6DD87F0B9116EC1F"
+					item: { components: { "ftbquests:missing_item": "aeroengineering:airflow_nozzle" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "553A994043A70410"
+					item: { components: { "ftbquests:missing_item": "aeroengineering:airflow_engine_afterburner" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+	]
+}

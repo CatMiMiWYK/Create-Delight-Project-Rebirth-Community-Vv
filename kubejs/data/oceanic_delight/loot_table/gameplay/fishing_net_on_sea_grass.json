@@ -1,0 +1,41 @@
+{
+    "pools":  [
+                  {
+                      "entries":  [
+                                      {
+                                          "weight":  2,
+                                          "name":  "minecraft:air",
+                                          "type":  "minecraft:item"
+                                      },
+                                      {
+                                          "weight":  3,
+                                          "name":  "crabbersdelight:shrimp",
+                                          "type":  "minecraft:item"
+                                      },
+                                      {
+                                          "weight":  2,
+                                          "name":  "oceanic_delight:salmon_eggs",
+                                          "type":  "minecraft:item"
+                                      },
+                                      {
+                                          "weight":  5,
+                                          "name":  "minecraft:clay_ball",
+                                          "type":  "minecraft:item"
+                                      },
+                                      {
+                                          "conditions":  [
+                                                             {
+                                                                 "condition":  "minecraft:random_chance",
+                                                                 "chance":  0.1
+                                                             }
+                                                         ],
+                                          "weight":  1,
+                                          "name":  "minecraft:scute",
+                                          "type":  "minecraft:item"
+                                      }
+                                  ],
+                      "rolls":  1
+                  }
+              ],
+    "type":  "minecraft:generic"
+}

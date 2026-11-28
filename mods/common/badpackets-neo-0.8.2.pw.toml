@@ -1,0 +1,13 @@
+name = "0.8.2"
+filename = "badpackets-neo-0.8.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6a29963a30afd7fa8993b97e4f870460b3f51323"
+url = "https://cdn.modrinth.com/data/ftdbN0KK/versions/RNyYl9M3/badpackets-neo-0.8.2.jar"
+
+[update]
+[update.modrinth]
+mod-id = "ftdbN0KK"
+version = "RNyYl9M3"

@@ -1,0 +1,13 @@
+name = "tenshilib-1.21.1-2.3.1-neoforge.jar"
+filename = "tenshilib-1.21.1-2.3.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9bc9f81bbc344899bf23d9dcb3bcd2ee31031e0d"
+url = "https://cdn.modrinth.com/data/P2rffivS/versions/fcNC0Ok0/tenshilib-1.21.1-2.3.1-neoforge.jar"
+
+[update]
+[update.modrinth]
+mod-id = "P2rffivS"
+version = "fcNC0Ok0"

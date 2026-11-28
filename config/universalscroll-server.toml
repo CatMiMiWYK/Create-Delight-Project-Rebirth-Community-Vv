@@ -1,0 +1,80 @@
+#露天影院之夜：到点投票选片，全场统一开演，散场发一张纪念票
+[cinema]
+	#总开关。关闭后 /cinema 命令与自动开演都不再生效。
+	enabled = true
+	#是否每天到点自动开启投票。
+	auto_start = false
+	#自动开启投票的世界时刻（0..24000，13000 约为入夜）。
+	# Default: 13000
+	# Range: 0 ~ 23999
+	auto_time = 13000
+	#投票窗时长（现实秒）。
+	# Default: 90
+	# Range: 10 ~ 600
+	vote_seconds = 90
+	#候选片单，格式 片源id:时长秒，例如 builtin:31。
+	#片源 id 必须是客户端本地存在的 TSS2 片源名。服务端不知道片长，所以时长要写在这里。
+	films = ["builtin:31"]
+	#放映所在地维度。
+	dimension = "minecraft:overworld"
+	#幕布中心 X。
+	# Default: 0.0
+	# Range: -3.0E7 ~ 3.0E7
+	x = 0.0
+	#幕布中心 Y。
+	# Default: 80.0
+	# Range: -2048.0 ~ 8192.0
+	y = 80.0
+	#幕布中心 Z。
+	# Default: 0.0
+	# Range: -3.0E7 ~ 3.0E7
+	z = 0.0
+	#观众朝向（度，0=南，90=西，180=北，-90=东），幕布立在观众正前方。
+	# Default: 0.0
+	# Range: -180.0 ~ 180.0
+	facing_yaw = 0.0
+	#幕布尺寸倍率（1.0 = 120 格宽）。
+	# Default: 1.0
+	# Range: 0.4 ~ 3.0
+	scale = 1.0
+	#散场时判定「在场」的半径（格），用于发纪念票。
+	# Default: 128
+	# Range: 16 ~ 512
+	audience_radius = 128
+	#散场是否给在场玩家发纪念票。
+	souvenir = true
+
+#午夜彩蛋：世界时间到午夜、且玩家独处时，单独给这名玩家一次环境音；
+#弹窗（标题/副标题）与镜头摇晃默认关闭，需要时再在下面单独打开
+[midnight]
+	#总开关。
+	enabled = true
+	#「独处」判定半径（格）：这个范围内没有其他玩家才会触发。
+	# Default: 64
+	# Range: 8 ~ 256
+	alone_radius = 64
+	#标题与镜头旋转的持续时间（tick，20 = 1 秒）；两项都关闭时无效。
+	# Default: 160
+	# Range: 40 ~ 1200
+	duration_ticks = 160
+	#同一玩家的触发冷却（现实分钟）。
+	# Default: 20
+	# Range: 1 ~ 1440
+	cooldown_minutes = 20
+	#是否弹出「午夜」标题与副标题。默认关闭。
+	title = false
+	#是否触发镜头旋转（复用眩晕效果）。默认关闭。
+	shake = false
+
+#鸭鸭军团：同服同时戴小黄鸭头饰的人达到阈值时，来一段合唱版 Sakura
+[ducks]
+	#总开关。
+	enabled = true
+	#触发所需的最少人数（同服统计，跨维度）。
+	# Default: 3
+	# Range: 2 ~ 32
+	threshold = 3
+	#两次合唱之间的冷却（现实秒）。
+	# Default: 300
+	# Range: 10 ~ 86400
+	cooldown_seconds = 300

@@ -1,0 +1,20 @@
+{
+    "fluid":  {
+                  "amount":  125,
+                  "id":  "createdelightcore:lush_confiture_jelly",
+                  "nbt":  {
+
+                          }
+              },
+    "result":  {
+                   "id":  "createdelightcore:lush_confiture_jelly_bottle",
+                   "count":  1
+               },
+    "neoforge:conditions":  [
+                                {
+                                    "modid":  "createdelightcore",
+                                    "type":  "neoforge:mod_loaded"
+                                }
+                            ],
+    "type":  "someassemblyrequired:sandwich_spouting"
+}

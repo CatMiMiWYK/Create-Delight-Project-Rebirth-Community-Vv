@@ -1,0 +1,13 @@
+{
+    "experience":  0.0,
+    "type":  "youkaishomecoming:drying_rack",
+    "ingredient":  {
+                       "item":  "farmersrespite:green_tea_leaves"
+                   },
+    "category":  "misc",
+    "cookingtime":  200,
+    "result":  {
+                   "id":  "youkaishomecoming:white_tea_leaves",
+                   "count":  1
+               }
+}

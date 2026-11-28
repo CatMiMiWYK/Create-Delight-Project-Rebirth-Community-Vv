@@ -1,0 +1,34 @@
+{
+    "materials":  [
+                      {
+                          "count":  3,
+                          "ingredient":  {
+                                             "tag":  "minecraft:planks"
+                                         }
+                      },
+                      {
+                          "count":  8,
+                          "ingredient":  {
+                                             "item":  "farmersdelight:straw"
+                                         }
+                      },
+                      {
+                          "count":  1,
+                          "ingredient":  {
+                                             "item":  "minecraft:white_wool"
+                                         }
+                      },
+                      {
+                          "count":  1,
+                          "ingredient":  {
+                                             "item":  "minecraft:blue_dye"
+                                         }
+                      }
+                  ],
+    "result":  {
+                   "count":  2,
+                   "id":  "refurbished_furniture:blue_stool"
+               },
+    "type":  "refurbished_furniture:workbench_constructing",
+    "show_notification":  false
+}

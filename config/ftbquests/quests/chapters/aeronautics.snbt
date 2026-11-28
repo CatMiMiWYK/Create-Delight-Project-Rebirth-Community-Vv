@@ -1,0 +1,2340 @@
+{
+	autofocus_id: "5BDBD5D3B766B55C"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "aeronautics"
+	group: "7A00000000000008"
+	icon: {
+		components: {
+			"ftbquests:missing_item": "simulated:physics_assembler"
+		}
+		id: "ftbquests:missing_item"
+	}
+	id: "5C3FF9D1ECAC4860"
+	images: [ ]
+	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["6142979F2E5E54E5"]
+			id: "500FA9792456C013"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "19861AAAE0FD523C"
+					item: {
+						components: {
+							"ftbquests:missing_item": "simulated:physics_assembler"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "51DEE6971A2D67DE"
+					type: "xp"
+					xp: 10
+				}
+				{
+					count: 5
+					id: "015443CF58B04D54"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "1B17D0224910F58B"
+					type: "xp"
+					xp: 13
+				}
+			]
+			shape: "gear"
+			size: 2.5d
+			tasks: [{
+				id: "32BBA60A208A4F5F"
+				item: { components: { "ftbquests:missing_item": "simulated:physics_assembler" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["6887C6B7ED8727B3"]
+			id: "65715BCC3BF025C1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "667F447268EB76CD"
+					item: {
+						components: {
+							"ftbquests:missing_item": "aeronautics:adjustable_burner"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6620EDF259C0F181"
+					item: {
+						components: {
+							"ftbquests:missing_item": "aeronautics:white_envelope"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "40E5BF37E0A807DB"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4E489C4C69BE8125"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "53EC95D9072EC04B"
+				item: { components: { "ftbquests:missing_item": "aeronautics:adjustable_burner" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 5.25d
+			y: 3.75d
+		}
+		{
+			dependencies: ["500FA9792456C013"]
+			id: "6887C6B7ED8727B3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5ED14D4D2DC5691F"
+					item: {
+						components: {
+							"ftbquests:missing_item": "simulated:physics_assembler"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "062F644EBB6E535E"
+					item: {
+						components: {
+							"ftbquests:missing_item": "aeronautics:white_envelope"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					count: 3
+					id: "33778363C6A54340"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "55116723576B0817"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "pentagon"
+			size: 1.25d
+			tasks: [{
+				id: "09889CD9655142BD"
+				item: { components: { "ftbquests:missing_item": "aeronautics:white_envelope" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 3.125d
+			y: 4.375d
+		}
+		{
+			dependencies: ["65715BCC3BF025C1"]
+			id: "7E7202497F167C39"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "2B44CC49EB7EFCD7"
+					item: {
+						components: {
+							"ftbquests:missing_item": "aeronautics:steam_vent"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "613D9440A80AE32F"
+					item: {
+						components: {
+							"ftbquests:missing_item": "aeronautics:white_envelope"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "5404221EB85F8C1F"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "686A1E834B402506"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "32DE33D4B469421B"
+				item: { components: { "ftbquests:missing_item": "aeronautics:steam_vent" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["794C0CD2DA500874"]
+			id: "053FDD5AD459D89A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "4E2CE01877FA02DE"
+					item: {
+						components: {
+							"ftbquests:missing_item": "aeronautics:propeller_bearing"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "2D3DAC57B85ED481"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "75F34885EFF74456"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2BD1A731E43244D4"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "0F68ECC16605DCF6"
+				item: { components: { "ftbquests:missing_item": "aeronautics:propeller_bearing" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -4.75d
+			y: 3.0d
+		}
+		{
+			dependencies: ["053FDD5AD459D89A"]
+			id: "74AD9C3B54878FDB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "54486CA14C328024"
+					item: {
+						components: {
+							"ftbquests:missing_item": "aeronautics:gyroscopic_propeller_bearing"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "721C74B6AD3C594C"
+					type: "random"
+				}
+				{
+					id: "7DB9C0EE79A366CA"
+					item: {
+						components: {
+							"ftbquests:missing_item": "simulated:red_portable_engine"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "07878FCACFBE421B"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "603FCDE3B974ED86"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "5DD3D3E5B6185AFE"
+				item: { components: { "ftbquests:missing_item": "aeronautics:gyroscopic_propeller_bearing" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["794C0CD2DA500874"]
+			id: "2D70F503EA6F2994"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "1F4D36A8A9F23579"
+					item: {
+						components: {
+							"ftbquests:missing_item": "aeronautics:andesite_propeller"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "66EB3AB637E8DB83"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "3E4F2D3797D3481B"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "344401591042A766"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [
+				{
+					id: "497F6F2F799D68E6"
+					item: { components: { "ftbquests:missing_item": "aeronautics:andesite_propeller" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "0A531178953B4C79"
+					item: { components: { "ftbquests:missing_item": "aeronautics:wooden_propeller" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+			]
+			x: -4.25d
+			y: 6.25d
+		}
+		{
+			dependencies: ["2D70F503EA6F2994"]
+			id: "5287D9F564797135"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6125ADE144C41264"
+					type: "random"
+				}
+				{
+					count: 2
+					id: "51D2BDF0EA877B27"
+					item: {
+						components: {
+							"ftbquests:missing_item": "aeronautics:smart_propeller"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "422221B5D43841BC"
+					item: {
+						components: {
+							"ftbquests:missing_item": "simulated:red_portable_engine"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "259E3D3B82865544"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "1AB870277025256C"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "59E672A4828585DC"
+				item: { components: { "ftbquests:missing_item": "aeronautics:smart_propeller" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 6.75d
+		}
+		{
+			dependencies: ["6887C6B7ED8727B3"]
+			id: "4C8DDA689FE8369D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "77B8508A46A318AB"
+					item: {
+						components: {
+							"ftbquests:missing_item": "aeronautics:white_envelope"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "035DD30C847C4B9D"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0624B672F01C489C"
+					type: "xp"
+					xp: 8
+				}
+			]
+			tasks: [{
+				id: "2364CF9688E23D5E"
+				item: { components: { "ftbquests:missing_item": "aeronautics:levitite_blend_bucket" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 4.25d
+			y: 6.25d
+		}
+		{
+			dependencies: ["500FA9792456C013"]
+			id: "38EC378844976A93"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "78FB07788BEAFA82"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "62914943AA6C4F9D"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "1AB3E1DF6DC745D6"
+					type: "xp"
+					xp: 8
+				}
+			]
+			tasks: [{
+				id: "5F2910856B1AC422"
+				item: { components: { "ftbquests:missing_item": "aeronautics:aviators_goggles" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 6.25d
+		}
+		{
+			dependencies: ["500FA9792456C013"]
+			id: "5C6E945F38EA9846"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "03CC1758B37D5C59"
+					item: {
+						components: {
+							"ftbquests:missing_item": "offroad:small_tire"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5BABF87DE690EE31"
+					item: {
+						components: {
+							"ftbquests:missing_item": "offroad:tire"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "20974788695034DB"
+					item: {
+						components: {
+							"ftbquests:missing_item": "offroad:large_tire"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5EEDEEA2BCE0C26B"
+					item: {
+						components: {
+							"ftbquests:missing_item": "offroad:monstrous_tire"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "03B7CAC579FE464C"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "195EBAA9091B5A53"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "pentagon"
+			tasks: [
+				{
+					id: "18FDB4DEBD9F7292"
+					item: { components: { "ftbquests:missing_item": "offroad:wheel_mount" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "2863142D3272FF2F"
+					item: { components: { "ftbquests:missing_item": "offroad:small_tire" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "6C3A5FAC14EC5CCB"
+					item: { components: { "ftbquests:missing_item": "offroad:tire" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "49D124E097983898"
+					item: { components: { "ftbquests:missing_item": "offroad:large_tire" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "5303577DD0280CCC"
+					item: { components: { "ftbquests:missing_item": "offroad:monstrous_tire" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["500FA9792456C013"]
+			id: "794C0CD2DA500874"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "1BC1A6B1D83326AB"
+					item: {
+						components: {
+							"ftbquests:missing_item": "simulated:physics_assembler"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "6BEDBDFB0C7D8828"
+					item: {
+						components: {
+							"ftbquests:missing_item": "simulated:red_portable_engine"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					count: 3
+					id: "1EEC00A0487CB093"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "303A29C8F751E427"
+					type: "xp"
+					xp: 10
+				}
+			]
+			shape: "pentagon"
+			size: 1.25d
+			tasks: [{
+				id: "6BA6C670A4033485"
+				item: { components: { "ftbquests:missing_item": "simulated:red_portable_engine" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -3.125d
+			y: 4.375d
+		}
+		{
+			dependencies: ["500FA9792456C013"]
+			id: "4058BCBC7493D7BB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "771CA86C399FB627"
+					item: {
+						components: {
+							"ftbquests:missing_item": "simulated:honey_glue"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "2EDFA5B6E873734C"
+					item: {
+						count: 1
+						id: "minecraft:honey_block"
+					}
+					type: "item"
+				}
+				{
+					id: "3286E34C5AD84FE5"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6BFB654ADA6AD51F"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "363B8C34A9AB879F"
+				item: { components: { "ftbquests:missing_item": "simulated:honey_glue" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 6.25d
+		}
+		{
+			dependencies: ["20E81D9330FA1564"]
+			id: "4CD822763FCBF7EF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "29ABDFAA6AC3132C"
+					type: "random"
+				}
+				{
+					id: "0006C9BE79ECB4F7"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "2E6F67B3D4E58F4C"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5E29CC698CBEEA23"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "48D175FB0DBB38D3"
+				item: { components: { "ftbquests:missing_item": "simulated:velocity_sensor" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -0.75d
+			y: 11.25d
+		}
+		{
+			dependencies: ["20E81D9330FA1564"]
+			id: "654FBC78D1C3B35D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "612AD8BCEB402DE7"
+					type: "random"
+				}
+				{
+					id: "2FA9459F5200598B"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "22B7362E8E0E7C4D"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "71D01E6BC43E4272"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "4B1114825FA22B4C"
+				item: { components: { "ftbquests:missing_item": "simulated:altitude_sensor" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.75d
+			y: 11.25d
+		}
+		{
+			dependencies: ["500FA9792456C013"]
+			id: "00F44F4FA88A59F9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "190E06E442247465"
+					item: {
+						components: {
+							"ftbquests:missing_item": "simulated:rope_winch"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "64654F2D0A9A4BD0"
+					item: {
+						components: {
+							"ftbquests:missing_item": "simulated:rope_connector"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "15AE4A8D10EB67A1"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0B3C8ACED32E486B"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "120DEC0D4AA8B5F2"
+				item: { components: { "ftbquests:missing_item": "simulated:rope_winch" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -3.75d
+			y: 7.75d
+		}
+		{
+			dependencies: ["00F44F4FA88A59F9"]
+			id: "599CBC177D3D745D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "0845091F0F15994C"
+					item: {
+						components: {
+							"ftbquests:missing_item": "simulated:rope_coupling"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					count: 3
+					id: "235A944B1D162F5A"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4260BADA0B5E9EE0"
+					type: "xp"
+					xp: 13
+				}
+			]
+			tasks: [{
+				id: "060D1B134AABE851"
+				item: { components: { "ftbquests:missing_item": "simulated:rope_coupling" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -4.75d
+			y: 8.75d
+		}
+		{
+			dependencies: ["4C8DDA689FE8369D"]
+			id: "58E158C8F2C04BEB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "27FC8245B3AAABE3"
+					item: {
+						components: {
+							"ftbquests:missing_item": "aeronautics:white_envelope"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7F04BB77B143A77C"
+					item: {
+						components: {
+							"ftbquests:missing_item": "aeronautics:levitite"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "3414C1AE14B1A961"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0AD68E5C36A30C4D"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			tasks: [{
+				advancement: "aeronautics:unidentified_floating_object"
+				criterion: ""
+				id: "2849254ECADAB1BC"
+				type: "advancement"
+			}]
+			x: 6.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["6142979F2E5E54E5"]
+			id: "2F7C30CFCD7A1215"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "4119A7DE0E5A0568"
+					item: {
+						count: 1
+						id: "create:andesite_casing"
+					}
+					type: "item"
+				}
+				{
+					id: "32FB0A699C09705B"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "04B78779547DEBBA"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6FD440F0374D4EAD"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [
+				{
+					id: "6310ACCBFD7C7540"
+					item: { components: { "ftbquests:missing_item": "simulated:laser_pointer" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+				{
+					id: "160BC1488C7B39D4"
+					item: { components: { "ftbquests:missing_item": "simulated:laser_sensor" }, count: 1, id: "ftbquests:missing_item" }
+					type: "item"
+				}
+			]
+			x: 2.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6887C6B7ED8727B3"]
+			id: "30AE6897560E6C83"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "6A03C63903319B75"
+					item: {
+						components: {
+							"ftbquests:missing_item": "simulated:white_symmetric_sail"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					count: 4
+					id: "389D2EBCE009F75F"
+					item: {
+						components: {
+							"ftbquests:missing_item": "aeronautics:white_envelope"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "02602BCB60E64558"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4C80FF8F1CB95BE3"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "1ED3EB90EC4528BA"
+				item: { components: { "ftbquests:missing_item": "simulated:white_symmetric_sail" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 5.25d
+			y: 5.25d
+		}
+		{
+			dependencies: ["500FA9792456C013"]
+			id: "20E81D9330FA1564"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 5
+					id: "154D27438D94455D"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "643062C003FCEA4F"
+					type: "xp"
+					xp: 13
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "5474692469F197A8"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["20E81D9330FA1564"]
+			id: "18594A0013B696D4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "16F7DF8D94FB91B9"
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6D38C4FC7D37A0BD"
+					type: "random"
+				}
+				{
+					id: "5F1C9DD7CC31B19F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5055C867A2B8FE5B"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7D9DA9E340F425FE"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "49526267D3164741"
+				item: { components: { "ftbquests:missing_item": "simulated:gimbal_sensor" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 10.75d
+		}
+		{
+			dependencies: ["705C8ABB2339A5D5"]
+			id: "0E78B1230C3C72FF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "718DC49B8FB6BE7B"
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6CDE10EF9571FF75"
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "126AB6398A145A0C"
+					type: "random"
+				}
+				{
+					id: "17E2DEC1CEAA30AA"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "475DAD04A5845567"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{
+				id: "7AB235BDED9C5DFE"
+				item: { components: { "ftbquests:missing_item": "simulated:throttle_lever" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 14.875d
+		}
+		{
+			dependencies: ["20E81D9330FA1564"]
+			id: "7157002074776C07"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "71B9D88580E63F2F"
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6FF641507B2A42D7"
+					type: "random"
+				}
+				{
+					id: "1AE48071EB84DE08"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4C807A54ECAD4391"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "776E55EFF9F6BB38"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "1DF31136C196EF44"
+				item: { components: { "ftbquests:missing_item": "simulated:navigation_table" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -3.75d
+			y: 13.0d
+		}
+		{
+			dependencies: ["20E81D9330FA1564"]
+			id: "25B581A958F22442"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5C009B481BCF1801"
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6E8A59ED700428B7"
+					type: "random"
+				}
+				{
+					id: "24D560F8BB5415EA"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5320C22E021048B1"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "087956AA343341E1"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "7A431D3F448D6898"
+				item: { components: { "ftbquests:missing_item": "simulated:optical_sensor" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 11.75d
+		}
+		{
+			dependencies: ["20E81D9330FA1564"]
+			id: "6BC833A2D916A0DC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5E522227E97783DD"
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5E19352CD103366E"
+					type: "random"
+				}
+				{
+					id: "3BD642B0549FEF60"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6D9FB0E4C3B9FD26"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5A1C821830334D41"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "28849D1D072700EE"
+				item: { components: { "ftbquests:missing_item": "simulated:docking_connector" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 10.75d
+		}
+		{
+			dependencies: ["20E81D9330FA1564"]
+			id: "40FB7ECF967AE45A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1A918B7322D03F60"
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "05A9D3708600CF8B"
+					type: "random"
+				}
+				{
+					id: "3685F17156ADBAC2"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "63F336E5EA41BF4F"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "39A6D5D79BDEF794"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "37B43DFD95238530"
+				item: { components: { "ftbquests:missing_item": "simulated:analog_transmission" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -2.25d
+			y: 11.75d
+		}
+		{
+			dependencies: ["20E81D9330FA1564"]
+			id: "705C8ABB2339A5D5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "66F2F8A68ABE1EAB"
+					item: {
+						components: {
+							"ftbquests:missing_item": "simulated:steering_wheel"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "5594206AEE8B994D"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "6A96AEACEDAE15D8"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "72BB650B4BBA8E2B"
+					type: "xp"
+					xp: 5
+				}
+			]
+			shape: "rsquare"
+			size: 1.0d
+			tasks: [{
+				id: "68C00DD3EBFA142E"
+				item: { components: { "ftbquests:missing_item": "simulated:steering_wheel" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 12.75d
+		}
+		{
+			dependencies: ["20E81D9330FA1564"]
+			id: "0840C62E91BAD7FE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "38AB1B3707308527"
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0B70D7DDD7592834"
+					type: "random"
+				}
+				{
+					id: "1724CCB53EB85850"
+					type: "xp"
+					xp: 25
+				}
+				{
+					count: 3
+					id: "4793319F4C394D85"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "49F77BD6C3A6B011"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "385AE74DC7ED9663"
+				item: { components: { "ftbquests:missing_item": "simulated:linked_typewriter" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 13.25d
+		}
+		{
+			dependencies: ["500FA9792456C013"]
+			id: "4AA6E52423B4A264"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "2218FF155A0574B0"
+					item: {
+						components: {
+							"ftbquests:missing_item": "simulated:redstone_magnet"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					id: "604C78D4F790FA46"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4C1A918D2C0E40A9"
+					type: "xp"
+					xp: 8
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "1B767F87441F4232"
+				item: { components: { "ftbquests:missing_item": "simulated:redstone_magnet" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 7.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:icon": "kaleidoscope_doll:slot/computer_output_slot"
+				}
+				id: "ftbquests:custom_icon"
+			}
+			icon_scale: 1.2d
+			id: "6142979F2E5E54E5"
+			quest_enhance_disable_scroll_paging: false
+			shape: "pentagon"
+			size: 2.0d
+			tasks: [{
+				id: "3D7EEC566AEE1A42"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6142979F2E5E54E5"]
+			id: "5D745773CEA7E388"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "5CD2B4BC742282A6"
+					item: {
+						count: 1
+						id: "create:industrial_iron_block"
+					}
+					type: "item"
+				}
+				{
+					id: "05CE19CCAE007671"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "481DD8AA3F7B4C3C"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6FCE380F02664663"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "16A1E99DC2E4B8AB"
+				item: { components: { "ftbquests:missing_item": "offroad:rockcutting_wheel" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.25d
+		}
+		{
+			dependencies: ["599CBC177D3D745D"]
+			id: "17E782AB29435F2A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "27D402D4EDF8DEBF"
+					item: {
+						components: {
+							"ftbquests:missing_item": "simulated:rope_coupling"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "4B8615514979A46E"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6A893FE1FC1B76C2"
+					type: "xp"
+					xp: 8
+				}
+			]
+			tasks: [{
+				id: "75D63619FA522A45"
+				item: { components: { "ftbquests:missing_item": "create_aeronautics_throwable_rope_connector:throwable_rope_connector" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 8.75d
+		}
+		{
+			dependencies: ["599CBC177D3D745D"]
+			id: "5DC411437882B19D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "3B66CC5070751684"
+					item: {
+						components: {
+							"ftbquests:missing_item": "simulated:rope_coupling"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "4227917BDF3BC7CA"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "011976C8F8BC4DFF"
+					type: "xp"
+					xp: 8
+				}
+			]
+			tasks: [{
+				id: "24258ECD2D3A9807"
+				item: { components: { "ftbquests:missing_item": "create_aeronautics_throwable_rope_connector:mounted_rope_launcher" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["0840C62E91BAD7FE"]
+			id: "2CF12EE122D19969"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "60033188E0F7738E"
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6F084642F50AE3B0"
+					type: "random"
+				}
+				{
+					id: "16F9A19C10B238A5"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "04B6300E7AEEC617"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "19F24E85E5B94056"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "20BA279258BDCEDA"
+				item: { components: { "ftbquests:missing_item": "simulated:directional_linked_receiver" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 13.75d
+		}
+		{
+			dependencies: ["0840C62E91BAD7FE"]
+			id: "03CB4B44E73A22B3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7EB54771CEDF46AE"
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3304F12B469F7D26"
+					type: "random"
+				}
+				{
+					id: "5B0495ED074094D4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "30A49E5CD37F54AB"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "218AA2613E154184"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "478BF68B2FB00A05"
+				item: { components: { "ftbquests:missing_item": "simulated:modulating_linked_receiver" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 2.25d
+			y: 14.75d
+		}
+		{
+			dependencies: ["6142979F2E5E54E5"]
+			id: "7EF33147EAB0130A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "080C88F2BE1D854D"
+					item: {
+						count: 1
+						id: "create:industrial_iron_block"
+					}
+					type: "item"
+				}
+				{
+					id: "4B8FF0BEDCFE6C48"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "4AE79E948E82F8E3"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7808C289B14D43CB"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "54FB8B94C137636C"
+				item: { components: { "ftbquests:missing_item": "simulated:swivel_bearing" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -2.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6142979F2E5E54E5"]
+			id: "675A9530C02D7A94"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5C43CF84BA07BBB6"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "2FD1592157585FEB"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0EBC57E4228044CF"
+					type: "xp"
+					xp: 8
+				}
+			]
+			tasks: [{
+				id: "5F3F0C0A685DA12A"
+				item: { components: { "ftbquests:missing_item": "simulated:directional_gearshift" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.25d
+		}
+		{
+			dependencies: ["6142979F2E5E54E5"]
+			id: "0D84377B8557480E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "1557EE095D49B46B"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "791C28F8638DDD98"
+					item: {
+						components: {
+							"ftbquests:missing_item": "simulated:contraption_diagram"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "44B7001BBB074270"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7192112E228B491E"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "44FB0355E4F547BA"
+				item: { components: { "ftbquests:missing_item": "simulated:contraption_diagram" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -1.25d
+			y: 2.0d
+		}
+		{
+			dependencies: ["30AE6897560E6C83"]
+			id: "39E3C2D99DD35934"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "254C5FAB28606517"
+					item: {
+						components: {
+							"ftbquests:missing_item": "aeronautics:white_envelope"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "68111B1BCC944BE6"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "436D31EF107046E2"
+					type: "xp"
+					xp: 8
+				}
+			]
+			tasks: [{
+				id: "036F0163F8EC43C1"
+				item: { components: { "ftbquests:missing_item": "createpropulsion:copycat_wing" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 6.75d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6142979F2E5E54E5"]
+			id: "78E10AA674653EFE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "077C7B4FDBBBB349"
+					type: "xp"
+					xp: 5
+				}
+				{
+					id: "185C036B1D7D75AC"
+					item: {
+						count: 1
+						id: "waystones:waystone"
+					}
+					type: "item"
+				}
+				{
+					id: "550E57A07B844644"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4B407F3EF689402B"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "0BE0509C867F776E"
+				item: { count: 1, id: "waystones:waystone" }
+				type: "item"
+			}]
+			x: 1.25d
+			y: 2.0d
+		}
+		{
+			dependencies: ["794C0CD2DA500874"]
+			id: "54E2B7BC6C3019C4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "2E3D0F6A84D3EA09"
+					item: {
+						components: {
+							"ftbquests:missing_item": "createpropulsion:ion_thruster"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "55E211E8E4C5BE60"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "12BBCA40A0BF4F8F"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2D1E423575A6AE6C"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "4EE5DB26114622BD"
+				item: { components: { "ftbquests:missing_item": "createpropulsion:ion_thruster" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["794C0CD2DA500874"]
+			id: "7191A49B5D5BF7B7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "628422510F98EB59"
+					item: {
+						components: {
+							"ftbquests:missing_item": "createpropulsion:thruster"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "5B4497495CD9F292"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "3812AC1FDB2B4589"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5DE824C86A684B04"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "201DE2C6F7E75AAF"
+				item: { components: { "ftbquests:missing_item": "createpropulsion:thruster" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -5.25d
+			y: 5.25d
+		}
+		{
+			dependencies: ["54E2B7BC6C3019C4"]
+			id: "11C71C10990E8731"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "39992F4C875D6D35"
+					type: "random"
+				}
+				{
+					count: 2
+					id: "65C01F5B36769526"
+					item: {
+						components: {
+							"ftbquests:missing_item": "createpropulsion:vector_thruster"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "172EA29A3997C642"
+					item: {
+						components: {
+							"ftbquests:missing_item": "simulated:red_portable_engine"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "7D9CAAA1792E01FD"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "1C48BF59080C98C7"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "41EB6FD5D52936D9"
+				item: { components: { "ftbquests:missing_item": "createpropulsion:vector_thruster" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -6.75d
+			y: 3.75d
+		}
+		{
+			dependencies: ["7191A49B5D5BF7B7"]
+			id: "1536FAF4533B14B5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "78FAC36C3DF9F87E"
+					type: "random"
+				}
+				{
+					count: 2
+					id: "1813815FB50F49D2"
+					item: {
+						components: {
+							"ftbquests:missing_item": "createpropulsion:liquid_vector_thruster"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "07814F39CD1634F8"
+					item: {
+						components: {
+							"ftbquests:missing_item": "simulated:red_portable_engine"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "1068EFDD71453888"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "643019D8BDAE5D0F"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "2CB090B31320ED23"
+				item: { components: { "ftbquests:missing_item": "createpropulsion:liquid_vector_thruster" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["18594A0013B696D4"]
+			id: "7FEAE5D507495637"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "41F6DAAE90EB909C"
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "42AE00BC8105ABC4"
+					type: "random"
+				}
+				{
+					id: "7DDE64E12AF26B3F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6E17434C19E3E8D4"
+					item: {
+						components: {
+							"ftbquests:missing_item": "aeroworks:gyroscope"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "4A0D4081B3654514"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "76697635A6F42C27"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "46B770C0125A73CD"
+				item: { components: { "ftbquests:missing_item": "aeroworks:gyroscope" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["0E78B1230C3C72FF"]
+			id: "0C84748F861F2036"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "48431B8FD46253A7"
+					type: "random"
+				}
+				{
+					id: "3DA6AED048D61B69"
+					item: {
+						components: {
+							"ftbquests:missing_item": "aeroworks:joystick"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7F97CAE21062A016"
+					type: "random"
+				}
+				{
+					id: "1B0504CFACBB4ADE"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2A6F042F48A64EB2"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "4F2A5E5147034B40"
+				item: { components: { "ftbquests:missing_item": "aeroworks:joystick" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["500FA9792456C013"]
+			id: "2A551BE1F400D395"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "79BBF7A1A1C76FF2"
+					item: {
+						components: {
+							"ftbquests:missing_item": "create_submarine:ballast_vent"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					count: 3
+					id: "4AD61052E6AF4491"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "09E24FA039DA4C33"
+					type: "xp"
+					xp: 13
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "555AB4D7AE1E6F38"
+				item: { components: { "ftbquests:missing_item": "create_submarine:ballast_vent" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 7.75d
+		}
+		{
+			dependencies: ["2A551BE1F400D395"]
+			id: "2A633229781DDBFC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "1CC3FA385EF51FF0"
+					item: {
+						components: {
+							"ftbquests:missing_item": "create_submarine:ballast_tank"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					id: "24E2842B6FF2AD1A"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3BDD8B79883B4B9D"
+					type: "xp"
+					xp: 8
+				}
+			]
+			tasks: [{
+				id: "16CB8890EB12C8EF"
+				item: { components: { "ftbquests:missing_item": "create_submarine:ballast_tank" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 3.25d
+			y: 9.25d
+		}
+		{
+			dependencies: ["2A551BE1F400D395"]
+			id: "495C3C490E5F0C1F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "030D0DFDB93BBE97"
+					item: {
+						components: {
+							"ftbquests:missing_item": "create_submarine:submarine_propeller"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "68C74E0771E8F2E5"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "1EF31A72346B40BA"
+					type: "xp"
+					xp: 8
+				}
+			]
+			tasks: [{
+				id: "20D44B632EE67615"
+				item: { components: { "ftbquests:missing_item": "create_submarine:submarine_propeller" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["2A551BE1F400D395"]
+			id: "09C30D87FA134FCB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "12DFBA6027F97904"
+					item: {
+						components: {
+							"ftbquests:missing_item": "create_submarine:oxygene_diffuser"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "05B40F92093347EA"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "1D2791A9EFD897B0"
+					type: "xp"
+					xp: 8
+				}
+			]
+			tasks: [{
+				id: "66649BF892F75F09"
+				item: { components: { "ftbquests:missing_item": "create_submarine:oxygene_diffuser" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 4.75d
+			y: 9.25d
+		}
+		{
+			dependencies: ["09C30D87FA134FCB"]
+			id: "4B7AF631F982F9A5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "310435265E980084"
+					item: {
+						components: {
+							"ftbquests:missing_item": "create_submarine:electrolyzer"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "576741BFF00354CF"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7653F42178FC484A"
+					type: "xp"
+					xp: 8
+				}
+			]
+			tasks: [{
+				id: "21E7A45BE21181DD"
+				item: { components: { "ftbquests:missing_item": "create_submarine:electrolyzer" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 10.5d
+		}
+	]
+}

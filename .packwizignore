@@ -1,0 +1,26 @@
+# Extra bkmpw distribution exclusions.
+# Supplements .gitignore with files that should not be distributed.
+
+# Local bookkeeping inside otherwise allowed directories.
+**/.gitignore
+**/.DS_Store
+Thumbs.db
+
+# Additional archive exclusions not covered by .gitignore.
+*.mrpack
+*.7z
+
+# Repository maintenance files.
+docs
+pack
+scripts
+.agents
+.github
+.vscode
+.husky
+package.json
+package-lock.json
+AGENTS.md
+.gitattributes
+devtool.bat
+devtool.sh

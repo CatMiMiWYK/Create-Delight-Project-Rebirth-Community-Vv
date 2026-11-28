@@ -1,0 +1,22 @@
+{
+    "criteria":  {
+                     "always":  {
+                                    "trigger":  "minecraft:tick"
+                                }
+                 },
+    "display":  {
+                    "announce_to_chat":  false,
+                    "description":  {
+                                        "translate":  "integrated_villages.advancements.integrated_villages_root.description"
+                                    },
+                    "show_toast":  false,
+                    "icon":  {
+                                 "item":  "minecraft:filled_map"
+                             },
+                    "hidden":  false,
+                    "background":  "minecraft:textures/block/purple_terracotta.png",
+                    "title":  {
+                                  "translate":  "integrated_villages.advancements.integrated_villages_root.title"
+                              }
+                }
+}

@@ -1,0 +1,25 @@
+{
+    "net.minecraft.client.gui.screens.inventory.InventoryScreen": {
+        "buttonHints": {
+            "PROFILE_SELECTOR": {
+                "bottom": 25
+            },
+            "SETTINGS": {
+                "horizontalOffset": -1,
+                "top": 27
+            }
+        }
+    },
+    "net.minecraft.client.gui.screens.inventory.CreativeModeInventoryScreen": {
+        "buttonHints": {
+            "SHOW_EDITOR": {
+                "horizontalOffset": -8,
+                "top": 42
+            },
+            "SETTINGS": {
+                "horizontalOffset": 4,
+                "top": 27
+            }
+        }
+    }
+}

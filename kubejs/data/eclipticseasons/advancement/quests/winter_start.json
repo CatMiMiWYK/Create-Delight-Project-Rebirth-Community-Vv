@@ -1,0 +1,39 @@
+{
+    "criteria":  {
+                     "core_require":  {
+                                          "trigger":  "minecraft:inventory_changed",
+                                          "conditions":  {
+                                                             "items":  [
+                                                                           {
+                                                                               "items":  [
+                                                                                             "eclipticseasons:broom"
+                                                                                         ]
+                                                                           }
+                                                                       ]
+                                                         }
+                                      }
+                 },
+    "parent":  "eclipticseasons:main/quest",
+    "sends_telemetry_event":  true,
+    "display":  {
+                    "announce_to_chat":  true,
+                    "description":  {
+                                        "translate":  "advancement.eclipticseasons.winter_start.desc"
+                                    },
+                    "icon":  {
+                                 "item":  "eclipticseasons:broom",
+                                 "nbt":  "{Damage:0}"
+                             },
+                    "show_toast":  false,
+                    "frame":  "task",
+                    "title":  {
+                                  "translate":  "advancement.eclipticseasons.winter_start"
+                              },
+                    "hidden":  false
+                },
+    "requirements":  [
+                         [
+                             "core_require"
+                         ]
+                     ]
+}

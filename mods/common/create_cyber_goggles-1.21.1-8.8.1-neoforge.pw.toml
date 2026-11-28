@@ -1,0 +1,13 @@
+name = "[NeoForge] 8.8.1 for Create 1.21.1-6.0.10"
+filename = "create_cyber_goggles-1.21.1-8.8.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e12ef6f03a74fb06150b7a7e0bc7e792edb75ff3"
+url = "https://cdn.modrinth.com/data/TlQAWQCY/versions/ESGzkVjz/create_cyber_goggles-1.21.1-8.8.1-neoforge.jar"
+
+[update]
+[update.modrinth]
+mod-id = "TlQAWQCY"
+version = "ESGzkVjz"

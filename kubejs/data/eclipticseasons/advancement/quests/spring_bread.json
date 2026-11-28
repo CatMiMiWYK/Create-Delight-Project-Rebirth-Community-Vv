@@ -1,0 +1,52 @@
+{
+    "criteria":  {
+                     "parent_need":  {
+                                         "trigger":  "eclipticseasons:parent",
+                                         "conditions":  {
+                                                            "parent":  "eclipticseasons:quests/spring_start"
+                                                        }
+                                     },
+                     "core_require":  {
+                                          "trigger":  "minecraft:inventory_changed",
+                                          "conditions":  {
+                                                             "items":  [
+                                                                           {
+                                                                               "items":  [
+                                                                                             "minecraft:bread"
+                                                                                         ]
+                                                                           }
+                                                                       ]
+                                                         }
+                                      }
+                 },
+    "parent":  "eclipticseasons:quests/spring_start",
+    "rewards":  {
+                    "loot":  [
+                                 "eclipticseasons:gifts/spring_greenhouse_essence"
+                             ]
+                },
+    "display":  {
+                    "announce_to_chat":  true,
+                    "description":  {
+                                        "translate":  "advancement.eclipticseasons.spring_bread.desc"
+                                    },
+                    "icon":  {
+                                 "item":  "minecraft:bread"
+                             },
+                    "show_toast":  false,
+                    "frame":  "task",
+                    "title":  {
+                                  "translate":  "advancement.eclipticseasons.spring_bread"
+                              },
+                    "hidden":  false
+                },
+    "requirements":  [
+                         [
+                             "parent_need"
+                         ],
+                         [
+                             "core_require"
+                         ]
+                     ],
+    "sends_telemetry_event":  true
+}

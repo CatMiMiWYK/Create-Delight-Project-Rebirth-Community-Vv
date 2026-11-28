@@ -1,0 +1,43 @@
+{
+    "criteria":  {
+                     "in_airship_village":  {
+                                                "trigger":  "minecraft:location",
+                                                "conditions":  {
+                                                                   "player":  [
+                                                                                  {
+                                                                                      "condition":  "minecraft:entity_properties",
+                                                                                      "entity":  "this",
+                                                                                      "predicate":  {
+                                                                                                        "location":  {
+                                                                                                                         "structure":  "integrated_villages:airship_village"
+                                                                                                                     }
+                                                                                                    }
+                                                                                  }
+                                                                              ]
+                                                               }
+                                            }
+                 },
+    "parent":  "integrated_villages:integrated_villages_root",
+    "display":  {
+                    "announce_to_chat":  true,
+                    "description":  {
+                                        "translate":  "integrated_villages.advancements.airship_village.description"
+                                    },
+                    "show_toast":  true,
+                    "icon":  {
+                                 "item":  "create:flywheel"
+                             },
+                    "hidden":  false,
+                    "title":  {
+                                  "translate":  "integrated_villages.advancements.airship_village.title"
+                              }
+                },
+    "requirements":  [
+                         [
+                             "in_airship_village"
+                         ]
+                     ],
+    "rewards":  {
+                    "experience":  100
+                }
+}

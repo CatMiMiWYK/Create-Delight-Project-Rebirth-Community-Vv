@@ -1,0 +1,41 @@
+{
+    "ingredients":  [
+                        {
+                            "item":  "minecraft:salmon_bucket"
+                        }
+                    ],
+    "result":  [
+                   {
+                       "item":  {
+                                    "id":  "minecraft:water_bucket"
+                                }
+                   },
+                   {
+                       "item":  {
+                                    "id":  "farmersdelight:salmon_slice",
+                                    "count":  2
+                                }
+                   },
+                   {
+                       "item":  {
+                                    "id":  "minecraft:bone_meal"
+                                }
+                   },
+                   {
+                       "item":  {
+                                    "id":  "oceanic_delight:salmon_eggs"
+                                },
+                       "chance":  0.5
+                   }
+               ],
+    "type":  "farmersdelight:cutting",
+    "tool":  [
+                 {
+                     "type":  "farmersdelight:item_ability",
+                     "action":  "knife_dig"
+                 },
+                 {
+                     "tag":  "c:tools/knife"
+                 }
+             ]
+}

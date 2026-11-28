@@ -1,0 +1,13 @@
+name = "Kaleidoscope Texture Expansion 2.8.0-neoforge+mc1.21.1"
+filename = "Kaleidoscope Texture Expansion-2.8.0-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "26de215fa4891cdfc899c8087f05011d9bc22f63"
+url = "https://cdn.modrinth.com/data/sOzI21iF/versions/WZtNFTrW/Kaleidoscope%20Texture%20Expansion-2.8.0-1.21.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "sOzI21iF"
+version = "WZtNFTrW"

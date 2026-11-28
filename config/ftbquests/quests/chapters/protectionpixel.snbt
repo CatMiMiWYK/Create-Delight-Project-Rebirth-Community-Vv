@@ -1,0 +1,1423 @@
+{
+	autofocus_id: "0B2B86FAF7742C2F"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "protectionpixel"
+	group: "2AE14E0833C525A3"
+	icon: {
+		components: {
+			"ftbquests:missing_item": "protection_pixel:hammer_helmet"
+		}
+		id: "ftbquests:missing_item"
+	}
+	id: "4410FF62709D6209"
+	images: [ ]
+	order_index: 2
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["070D0FA6E93393BB"]
+			id: "11C33FA416DDA394"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "65227C0C88E390DC"
+				item: {
+					components: {
+						"ftbquests:missing_item": "protection_pixel:brassarmorplate"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "6590AF84B667BECA"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:brassarmorplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -17.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["070D0FA6E93393BB"]
+			id: "4669658759AFD142"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0C2B115F9BFE705B"
+				item: {
+					components: {
+						"ftbquests:missing_item": "protection_pixel:ironarmorplate"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "229305F1ECEBA384"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:ironarmorplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -18.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["070D0FA6E93393BB"]
+			id: "6B1C1179B36F657F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "625E2ECFAF99842F"
+				item: {
+					components: {
+						"ftbquests:missing_item": "protection_pixel:alloyarmorplate"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "563426DDAF4C374A"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:alloyarmorplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -16.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["070D0FA6E93393BB"]
+			dependency_requirement: "one_completed"
+			id: "639BBF217C130DE2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "164FE7841635D62C"
+				item: {
+					components: {
+						"ftbquests:missing_item": "createdelight:ice_dragonsteel_armorplate"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "1E85750DB3CA2396"
+				item: { components: { "ftbquests:missing_item": "createdelight:ice_dragonsteel_armorplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -18.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["070D0FA6E93393BB"]
+			id: "111EF4E3283CA4CB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "355877FD27D97E58"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "576FBC8BEFFC4293"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:armorplatekit" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -17.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["459FD9D8D4F1C5FE"]
+			id: "750A51AC0BDA859D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "620E8369D4CF07B0"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "4703FA85822A3C05"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:powerengine" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -13.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["750A51AC0BDA859D"]
+			id: "213DFB6D69A4DAFC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "68EE62343FC828BB"
+				item: {
+					components: {
+						"ftbquests:missing_item": "protection_pixel:flarerod"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "06D0940C91F82690"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:flarerod" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["3FEEFE2B2D888251"]
+			id: "076C8C2CDCD7AB79"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "16186F0B291B74BA"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5BB6E6CB35CF56D7"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:pneumaticgrenade" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["1FC8DD4F0E8BEE74"]
+			id: "3779745DA8DFCF88"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "743FC87DFC1F8F00"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "0ABDA1AEB9E1867B"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:plague_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -17.25d
+			y: 9.75d
+		}
+		{
+			dependencies: ["1FC8DD4F0E8BEE74"]
+			id: "3A0818AE02BB788D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "208F84C99A7E5E73"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "6BD4DE2DC3FACE15"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:lancer_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -17.25d
+			y: 11.25d
+		}
+		{
+			dependencies: ["1FC8DD4F0E8BEE74"]
+			id: "235C642F72FA36AE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5CA2829ABF90B071"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "7E25E0EA983800CA"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:hammer_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -17.25d
+			y: 6.75d
+		}
+		{
+			dependencies: ["1FC8DD4F0E8BEE74"]
+			id: "59CAF5831FF61C9C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1F6D796685FC8A3F"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "4E270C6ABFA2CA65"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:hunter_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -17.25d
+			y: 8.25d
+		}
+		{
+			dependencies: ["1FC8DD4F0E8BEE74"]
+			id: "315E44B81E1B6C6F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "335C443B1DA92E44"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "0066D9C2C7E6EFF2"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:closed_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -20.25d
+			y: 6.75d
+		}
+		{
+			dependencies: ["1FC8DD4F0E8BEE74"]
+			id: "11ABD5170197DB76"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4CB0B8C9ABFA88EB"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "1D226937D519FC98"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:bloodprisoner_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -20.25d
+			y: 9.75d
+		}
+		{
+			dependencies: ["3779745DA8DFCF88"]
+			id: "730063FE811BB2B9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "23C747C614844515"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "0DA1DA0929F273F1"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:plagueas_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -18.75d
+			y: 9.75d
+		}
+		{
+			dependencies: ["3A0818AE02BB788D"]
+			id: "65A75D6F3E289EC2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "3CCF2E6C09B157EB"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "732842C2945B1D61"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:lanceras_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -18.75d
+			y: 11.25d
+		}
+		{
+			dependencies: ["235C642F72FA36AE"]
+			id: "73409A934B172133"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "322C93B2408EDF2C"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "2EF96606CD0EABA8"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:hammeras_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -18.75d
+			y: 6.75d
+		}
+		{
+			dependencies: ["59CAF5831FF61C9C"]
+			id: "71AC617B5B4CE057"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "1C67B91695F13B9B"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "3B27C4AB233B8820"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:hunteras_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -18.75d
+			y: 8.25d
+		}
+		{
+			dependencies: ["315E44B81E1B6C6F"]
+			id: "7710718E35CE7374"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "45112F37596085CA"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "453875B1FCBBC315"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:closedas_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -20.25d
+			y: 8.25d
+		}
+		{
+			dependencies: ["11ABD5170197DB76"]
+			id: "47E7293B152A4001"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "1189D65BF047A147"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "1FDB50268B52B369"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:bloodprisoneras_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -20.25d
+			y: 11.25d
+		}
+		{
+			dependencies: ["7DA0DBC367B11449"]
+			id: "2108E693364F7ADF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1BF6AC258957FEB3"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "12D89C50D60621B7"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:breaker_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -9.75d
+			y: 6.75d
+		}
+		{
+			dependencies: ["7DA0DBC367B11449"]
+			id: "3D518C6838510580"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5C4FBDF908B0E7D4"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "0073DBDA6AC37E46"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:wingsofprism_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -9.75d
+			y: 9.75d
+		}
+		{
+			dependencies: ["7DA0DBC367B11449"]
+			id: "72E606EEB1EF1F3F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5560E7E1D49345A5"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "381C56FC613ADDF0"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:workerhornet_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -9.75d
+			y: 8.25d
+		}
+		{
+			dependencies: ["7DA0DBC367B11449"]
+			id: "6C49076D240E8C5C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "228CF67035B1E3B0"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "6B3F1FFAA3E2B719"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:magneticstorm_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -9.75d
+			y: 11.25d
+		}
+		{
+			dependencies: ["7DA0DBC367B11449"]
+			id: "35140D0340C093BA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "36F85278E8E4C3ED"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "311FF4688A7E6D4E"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:pioneer_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -6.75d
+			y: 8.25d
+		}
+		{
+			dependencies: ["7DA0DBC367B11449"]
+			id: "2E7F6B636190C291"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "53ACF0E00E469245"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "2D60123631D512D5"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:hellsnake_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -6.75d
+			y: 6.75d
+		}
+		{
+			dependencies: ["2108E693364F7ADF"]
+			id: "6B63E051D649BFE3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "553580EB92A1682C"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "412D58DAA5123BCF"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:breakeras_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -8.25d
+			y: 6.75d
+		}
+		{
+			dependencies: ["3D518C6838510580"]
+			id: "0E560E4D3DF08ABA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0BA0FD4F7F569BA8"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "7936D94768152AE5"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:wingsofprismas_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -8.25d
+			y: 9.75d
+		}
+		{
+			dependencies: ["72E606EEB1EF1F3F"]
+			id: "44152BD0DBB404EB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3D25C5D5AB69CDEB"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "71C0E8C08A56D895"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:workerhornetas_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -8.25d
+			y: 8.25d
+		}
+		{
+			dependencies: ["6C49076D240E8C5C"]
+			id: "1D0D227A87DF39F2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "51D03161349141A6"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "6A6F871B0FE776F1"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:magneticstormas_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -8.25d
+			y: 11.25d
+		}
+		{
+			dependencies: ["2E7F6B636190C291"]
+			id: "17F9BB78C3F5AFCF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "654F140C9BD1B74F"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "79FB88BD8CB60DEF"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:hellsnakeas_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -5.25d
+			y: 6.75d
+		}
+		{
+			dependencies: ["200082B554934FD9"]
+			id: "645028C3AFF23ABD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "21F57B45131A0421"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "04698A093A792750"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:falconnestas_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -5.25d
+			y: 9.75d
+		}
+		{
+			dependencies: ["7DA0DBC367B11449"]
+			id: "200082B554934FD9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4197C40E93FE68CB"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "38F8303199677FEE"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:falconnest_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -6.75d
+			y: 9.75d
+		}
+		{
+			dependencies: ["35140D0340C093BA"]
+			id: "022A726C70558356"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "632B65853C4451CC"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "50446D2028F83689"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:pioneeras_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -5.25d
+			y: 8.25d
+		}
+		{
+			dependencies: ["7DA0DBC367B11449"]
+			id: "540A8D752E1F6ED6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "71AC0DE0515CB065"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "01D37E6D7064D169"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:floatshield_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -5.25d
+			y: 11.25d
+		}
+		{
+			dependencies: ["7BB851EFB976FB25"]
+			id: "3DDDB1082AAD1045"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1585686B7CA92DEE"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "6EC04AEF4B5C4550"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:slingshot_leggings" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -15.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["7BB851EFB976FB25"]
+			id: "281FB54248CBD76E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7AD781171A67DA32"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "4732BCAC7428E9D3"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:anchorpoint_leggings" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -13.5d
+			y: 5.25d
+		}
+		{
+			dependencies: ["7BB851EFB976FB25"]
+			id: "3F85B9754AB1B7A8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "736F706DAA74BF68"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "26E5398361363C9A"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:buoyancy_leggings" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["3DDDB1082AAD1045"]
+			id: "331C3ADAB2F7064D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "2BF0FAEC9D81346C"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "284F61B128B6AFA9"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:slingshotas_leggings" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -15.0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["281FB54248CBD76E"]
+			id: "46E91D197F45B053"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "46D158F0AA919985"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "64FC9C6F2FEF63F1"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:anchorpointas_leggings" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -13.5d
+			y: 3.75d
+		}
+		{
+			dependencies: ["3F85B9754AB1B7A8"]
+			id: "170422384B1A0759"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "0605185023214908"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "564C8675BF210056"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:buoyancyas_leggings" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 3.75d
+		}
+		{
+			dependencies: ["1FC8DD4F0E8BEE74"]
+			id: "41B28DBF4D98DE09"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "365F245C2F1EAF01"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "31FE338530E0A30F"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:tosaki_helmet" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -21.75d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7DA0DBC367B11449"]
+			id: "55E958DF0CF3F253"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "45CC6A6E55BA159A"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "67E6577321601324"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:tosaki_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -6.75d
+			y: 11.25d
+		}
+		{
+			dependencies: ["7BB851EFB976FB25"]
+			id: "7835812A87557550"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "030812DB2CB6ED88"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.5d
+			tasks: [{
+				id: "113C89DEF9B8B577"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:tosaki_leggings" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -13.5d
+			y: 2.25d
+		}
+		{
+			dependencies: ["0B2B86FAF7742C2F"]
+			id: "646C278943092331"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "307B4A5FE5A25F11"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "56415C82C9566FBD"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:socks_boots" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["0B2B86FAF7742C2F"]
+			id: "647F51CF16CC6693"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2454F14604642D13"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:armorhanger" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["4698C27222F61E5E"]
+			id: "4724F6125D138503"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "1F332C3E5BF3D5D0"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "19C48A77B79D9228"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:maneuveringwing" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["4698C27222F61E5E"]
+			id: "58F798A6C30E85B3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "43F61FE2ECD29F5E"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "0D78878F3456FA67"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:tacticaloxygensupplydevice" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["4698C27222F61E5E"]
+			id: "1F7A3EEEB170FE79"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "2AA89640E548B812"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "11D23C5075A320F8"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:heatpulsethruster" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["4698C27222F61E5E"]
+			id: "6B34EF10CB00992A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "02266C12FCA0C853"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "575511D6F8328A5B"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:steambooster" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["4698C27222F61E5E"]
+			id: "3FEEFE2B2D888251"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "7796C3BAC2133ABB"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "225080A442CFFAFD"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:pneumaticgrenadelauncharm" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["750A51AC0BDA859D"]
+			id: "69E4DC7D51EBAE61"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5D1D3066A6FA4605"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7A23707CC9195E9D"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:watertank" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -13.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["601E073214DCC16C"]
+			id: "0B2B86FAF7742C2F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "3128C98FB8FA62F6"
+					item: {
+						components: {
+							"ftbquests:missing_item": "protection_pixel:ironarmorplate"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+				{
+					id: "253BF9DB9A91AC74"
+					item: {
+						components: {
+							"ftbquests:missing_item": "protection_pixel:armorplatekit"
+						}
+						count: 1
+						id: "ftbquests:missing_item"
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "35014F871B3EEDD6"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:armorloadplatform" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -13.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["0B2B86FAF7742C2F"]
+			hide_dependent_lines: true
+			icon: {
+				id: "create_sa:brass_chestplate"
+			}
+			id: "7DA0DBC367B11449"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				icon: {
+					id: "create_sa:brass_chestplate"
+				}
+				id: "6948EE828FA98640"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1
+			}]
+			x: -11.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["0B2B86FAF7742C2F"]
+			hide_dependent_lines: true
+			icon: {
+				id: "create_sa:brass_helmet"
+			}
+			id: "1FC8DD4F0E8BEE74"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				icon: {
+					id: "create_sa:brass_helmet"
+				}
+				id: "0E906EC28C498BB3"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1
+			}]
+			x: -15.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["0B2B86FAF7742C2F"]
+			hide_dependent_lines: true
+			icon: {
+				id: "create_sa:brass_leggings"
+			}
+			id: "7BB851EFB976FB25"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				icon: {
+					id: "create_sa:brass_leggings"
+				}
+				id: "1F5446642FDF5E0E"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1
+			}]
+			x: -15.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["0B2B86FAF7742C2F"]
+			id: "0218E41DDDD75DFD"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:missing_item": "protection_pixel:equipmentkit"
+					}
+					id: "ftbquests:missing_item"
+				}
+				id: "76089225790A75AA"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1
+			}]
+			x: -13.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["0218E41DDDD75DFD"]
+			hide_dependent_lines: true
+			icon: {
+				components: {
+					"ftbquests:missing_item": "protection_pixel:ironarmorplate"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "070D0FA6E93393BB"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:missing_item": "protection_pixel:ironarmorplate"
+					}
+					id: "ftbquests:missing_item"
+				}
+				id: "3D2F5E5D516A083A"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1
+			}]
+			x: -17.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["070D0FA6E93393BB"]
+			id: "3CFFDEC69E4A10EA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "18435917F4E61308"
+				item: {
+					components: {
+						"ftbquests:missing_item": "createdelight:fire_dragonsteel_armorplate"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "155848978AA617F7"
+				item: { components: { "ftbquests:missing_item": "createdelight:fire_dragonsteel_armorplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -17.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["070D0FA6E93393BB"]
+			id: "5033D1737B62AB24"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "262214675C357B5D"
+				item: {
+					components: {
+						"ftbquests:missing_item": "createdelight:lightning_dragonsteel_armorplate"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "785F6D5027C6AFEC"
+				item: { components: { "ftbquests:missing_item": "createdelight:lightning_dragonsteel_armorplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -16.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["0218E41DDDD75DFD"]
+			hide_dependent_lines: true
+			id: "459FD9D8D4F1C5FE"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:missing_item": "protection_pixel:powerengine"
+					}
+					id: "ftbquests:missing_item"
+				}
+				id: "4C9885BB5DF42836"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1
+			}]
+			x: -13.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["0218E41DDDD75DFD"]
+			hide_dependent_lines: true
+			id: "4698C27222F61E5E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "3E0FD299AFAE48FE"
+				stat: "minecraft:play_time"
+				type: "stat"
+				value: 1
+			}]
+			x: -10.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["4698C27222F61E5E"]
+			id: "29D735C3C616AEFA"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "68D6B47A7F149B8C"
+				item: { components: { "ftbquests:missing_item": "protection_pixel:equipmentkit" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["0B2B86FAF7742C2F"]
+			id: "241BE49F1416D665"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6F5FECCE09A5A3B5"
+				item: { components: { "ftbquests:missing_item": "backpack_pixel:backpackmaintenancerack" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -15.0d
+			y: 10.5d
+		}
+	]
+}

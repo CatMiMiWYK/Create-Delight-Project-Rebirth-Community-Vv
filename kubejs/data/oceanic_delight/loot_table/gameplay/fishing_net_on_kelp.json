@@ -1,0 +1,35 @@
+{
+    "pools":  [
+                  {
+                      "entries":  [
+                                      {
+                                          "weight":  5,
+                                          "name":  "minecraft:air",
+                                          "type":  "minecraft:item"
+                                      },
+                                      {
+                                          "weight":  2,
+                                          "name":  "crabbersdelight:shrimp",
+                                          "type":  "minecraft:item"
+                                      },
+                                      {
+                                          "weight":  1,
+                                          "name":  "oceanic_delight:salmon_eggs",
+                                          "type":  "minecraft:item"
+                                      },
+                                      {
+                                          "weight":  10,
+                                          "name":  "minecraft:clay_ball",
+                                          "type":  "minecraft:item"
+                                      },
+                                      {
+                                          "weight":  6,
+                                          "name":  "minecraft:kelp",
+                                          "type":  "minecraft:item"
+                                      }
+                                  ],
+                      "rolls":  1
+                  }
+              ],
+    "type":  "minecraft:generic"
+}

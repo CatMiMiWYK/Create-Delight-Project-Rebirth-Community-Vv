@@ -1,0 +1,43 @@
+{
+    "criteria":  {
+                     "in_mossy_mounds":  {
+                                             "trigger":  "minecraft:location",
+                                             "conditions":  {
+                                                                "player":  [
+                                                                               {
+                                                                                   "condition":  "minecraft:entity_properties",
+                                                                                   "entity":  "this",
+                                                                                   "predicate":  {
+                                                                                                     "location":  {
+                                                                                                                      "structure":  "integrated_villages:mossy_mounds"
+                                                                                                                  }
+                                                                                                 }
+                                                                               }
+                                                                           ]
+                                                            }
+                                         }
+                 },
+    "parent":  "integrated_villages:integrated_villages_root",
+    "display":  {
+                    "announce_to_chat":  true,
+                    "description":  {
+                                        "translate":  "integrated_villages.advancements.mossy_mounds.description"
+                                    },
+                    "show_toast":  true,
+                    "icon":  {
+                                 "item":  "supplementaries:goblet"
+                             },
+                    "hidden":  false,
+                    "title":  {
+                                  "translate":  "integrated_villages.advancements.mossy_mounds.title"
+                              }
+                },
+    "requirements":  [
+                         [
+                             "in_mossy_mounds"
+                         ]
+                     ],
+    "rewards":  {
+                    "experience":  100
+                }
+}

@@ -1,0 +1,4242 @@
+{
+	autofocus_id: "67AD3AB43ED298A0"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tetra_weapons"
+	group: "7A00000000000004"
+	icon: {
+		components: {
+			"minecraft:custom_data": {
+				Damage: 0
+				id: "b08e5e43-2c69-5219-b0be-58677f9f816d"
+				"sword/basic_blade_material": "basic_blade/tin"
+				"sword/basic_hilt_material": "basic_hilt/stick"
+				"sword/blade": "sword/basic_blade"
+				"sword/decorative_pommel_material": "decorative_pommel/tin"
+				"sword/guard": "sword/makeshift_guard"
+				"sword/hilt": "sword/basic_hilt"
+				"sword/makeshift_guard_material": "makeshift_guard/tin"
+				"sword/pommel": "sword/decorative_pommel"
+			}
+			"minecraft:damage": 0
+			"minecraft:max_damage": 126
+			"minecraft:tool": {
+				damage_per_block: 2
+				rules: [
+					{
+						blocks: "#minecraft:sword_efficient"
+						speed: 5.0f
+					}
+					{
+						blocks: "#tetra:sword_very_efficient"
+						speed: 50.0f
+					}
+					{
+						blocks: "#tetra:sword_instamine"
+						speed: 30.0f
+					}
+				]
+			}
+		}
+		id: "tetra:modular_sword"
+	}
+	id: "733D8D6D133580DF"
+	images: [ ]
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "b08e5e43-2c69-5219-b0be-58677f9f816d"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/basic_blade"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 126
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "67AD3AB43ED298A0"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 3.0d
+			tasks: [{
+				id: "252DEAB66E41955B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["67AD3AB43ED298A0"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "925542cc-9417-52d7-8936-ba8a3f0bca48"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/basic_blade"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 126
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "184B9F233262EE9D"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 2.5d
+			tasks: [{
+				id: "592F825D2EB1966C"
+				type: "checkmark"
+			}]
+			x: -9.65d
+			y: -5.0d
+		}
+		{
+			dependencies: ["184B9F233262EE9D"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "ab2eb08e-849f-5da3-ab34-56c83c0e4c0a"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/more_mod_tetra/mmt_ceremonial_sword"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/more_mod_tetra/mmt_ceremonial_sword_material": "mmt_ceremonial_sword/oak"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 84
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "56581EA4D362850F"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "276FCEB9AF25AFEE"
+				type: "checkmark"
+			}]
+			x: -14.55d
+			y: -9.0d
+		}
+		{
+			dependencies: ["56581EA4D362850F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "16769713-ef0d-54a9-a708-da76aa2eb946"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/more_mod_tetra/mmt_ceremonial_sword"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/more_mod_tetra/mmt_ceremonial_sword_material": "mmt_ceremonial_sword/oak"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 84
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "34686EAD8EB7860B"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "568E8D940B0F9FEC"
+				type: "checkmark"
+			}]
+			x: -18.08d
+			y: -11.7d
+		}
+		{
+			dependencies: ["56581EA4D362850F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "34e87277-2509-5d1b-acb0-01e1ba98f899"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/stonecutter"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 804
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [{
+							blocks: "#minecraft:mineable/pickaxe"
+							correct_for_drops: 1b
+							speed: 13.2f
+						}]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "297D3EBCB07EE273"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "4CBBDE51AA27CEDE"
+				type: "checkmark"
+			}]
+			x: -15.73d
+			y: -11.7d
+		}
+		{
+			dependencies: ["56581EA4D362850F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "c312979d-2404-5b02-8ee8-be316e903de6"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/unbound_stonecutter"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/pommel": "sword/decorative_pommel"
+						"sword/unbound_stonecutter_material": "unbound_stonecutter/iron"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 303
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [{
+							blocks: "#minecraft:mineable/pickaxe"
+							correct_for_drops: 1b
+							speed: 2.5f
+						}]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "3B701E7269CEAA5E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "7C3ED7F8486359B0"
+				type: "checkmark"
+			}]
+			x: -13.38d
+			y: -11.7d
+		}
+		{
+			dependencies: ["56581EA4D362850F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "9dcf709b-c0d9-5928-951e-a6be990c79ba"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/more_mod_tetra/cooking_knife"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/more_mod_tetra/cooking_knife_material": "cooking_knife/oak"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 60
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "77290DC43B689682"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "69DE927F69A833E0"
+				type: "checkmark"
+			}]
+			x: -11.03d
+			y: -11.7d
+		}
+		{
+			dependencies: ["56581EA4D362850F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "d1b43938-c6d6-5f87-913d-aa4dfed5b033"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/more_mod_tetra/mmt_twin_blade"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/more_mod_tetra/mmt_twin_blade_material": "mmt_twin_blade/oak"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 57
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "2BCC8F3DFE001719"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "3812E17182A5D59E"
+				type: "checkmark"
+			}]
+			x: -18.08d
+			y: -13.8d
+		}
+		{
+			dependencies: ["56581EA4D362850F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "9ab3d000-fc61-578d-a8e1-63f5ef04eb70"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/more_mod_tetra/mmt_katana"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/more_mod_tetra/mmt_katana_material": "mmt_katana/oak"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 118
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "7E1B33C0877F38CF"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "2C73430F277E3AB2"
+				type: "checkmark"
+			}]
+			x: -15.73d
+			y: -13.8d
+		}
+		{
+			dependencies: ["56581EA4D362850F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "c9c1e823-5694-5652-af91-561d7941dbd9"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/knife"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/knife_material": "knife/flint"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 118
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 12.5f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 125.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "1B2F5087AB725954"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "1C9C20DB410A1733"
+				type: "checkmark"
+			}]
+			x: -13.38d
+			y: -13.8d
+		}
+		{
+			dependencies: ["56581EA4D362850F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "444fd3f0-a28b-5ca9-b4ed-f598199f78d9"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/machete"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/machete_material": "machete/oak"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 66
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 2.5f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 25.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "4EFA57552E032C46"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "12B59EB8347AE555"
+				type: "checkmark"
+			}]
+			x: -11.03d
+			y: -13.8d
+		}
+		{
+			dependencies: ["56581EA4D362850F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "7263598a-d352-5d2b-9993-36248fcac898"
+						"sword/basic_blade_material": "basic_blade/oak"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/basic_blade"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 66
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "2E86041505F88C8A"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "503A174C14FFB0F5"
+				type: "checkmark"
+			}]
+			x: -18.08d
+			y: -15.9d
+		}
+		{
+			dependencies: ["56581EA4D362850F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "5105e8c3-6a2e-5ce5-968b-1173e53bd109"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/short_blade"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/pommel": "sword/decorative_pommel"
+						"sword/short_blade_material": "short_blade/oak"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 60
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "061E2D7E5A90D0BF"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "229E5719D3CC296C"
+				type: "checkmark"
+			}]
+			x: -15.73d
+			y: -15.9d
+		}
+		{
+			dependencies: ["56581EA4D362850F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "1d3dc59b-bd79-56dd-84a8-52604c44d10c"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/more_mod_tetra/wakizashi"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/more_mod_tetra/wakizashi_material": "wakizashi/oak"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 118
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "37E8CADE740D6622"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "01B84B5A51DE1D5D"
+				type: "checkmark"
+			}]
+			x: -13.38d
+			y: -15.9d
+		}
+		{
+			dependencies: ["56581EA4D362850F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "02eee5fc-1032-5dc3-b91c-856bc26a93c4"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/more_mod_tetra/kunai"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/more_mod_tetra/kunai_material": "kunai/iron"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 213
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 17.5f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 175.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "28D8CA557E29F3FA"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "6ACE07C79A276097"
+				type: "checkmark"
+			}]
+			x: -11.03d
+			y: -15.9d
+		}
+		{
+			dependencies: ["56581EA4D362850F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "289ac0e2-51cf-5119-9850-850d53f338ed"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/more_mod_tetra/mmt_rapier"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/more_mod_tetra/mmt_rapier_material": "mmt_rapier/oak"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 84
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "1D356F99F81D632D"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "44B5975337EAD545"
+				type: "checkmark"
+			}]
+			x: -18.08d
+			y: -18.0d
+		}
+		{
+			dependencies: ["56581EA4D362850F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "e7b67ef7-48a7-5b93-97db-5f0790a4ea86"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/heavy_blade"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/heavy_blade_material": "heavy_blade/iron"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 283
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 7.5f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 75.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "1EF21A8362A4C822"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "0D5757B83531C4AD"
+				type: "checkmark"
+			}]
+			x: -15.73d
+			y: -18.0d
+		}
+		{
+			dependencies: ["56581EA4D362850F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "c5a170af-c994-5198-bec3-47658a583202"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/more_mod_tetra/mmt_coin_sword"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/more_mod_tetra/mmt_coin_sword_material": "mmt_coin_sword/iron"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 283
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "43CCA02E6BEA47D3"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "70CF107C605E532C"
+				type: "checkmark"
+			}]
+			x: -13.38d
+			y: -18.0d
+		}
+		{
+			dependencies: ["56581EA4D362850F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "a4d38fc3-7c65-5090-8919-fe243bce20a3"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/throwing_knife"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/pommel": "sword/decorative_pommel"
+						"sword/throwing_knife_material": "throwing_knife/iron"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 163
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 17.5f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 175.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "4939288978AA37C4"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "7B38D51E51067F56"
+				type: "checkmark"
+			}]
+			x: -11.03d
+			y: -18.0d
+		}
+		{
+			dependencies: ["184B9F233262EE9D"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "dc2a7813-7ef3-5809-bc1f-cf32b37a3c6f"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/basic_blade"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/fuller": "sword/reinforced_fuller"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/pommel": "sword/decorative_pommel"
+						"sword/reinforced_fuller_material": "reinforced_fuller/iron"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 318
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "3FB436A498FB568F"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "53416670D485B2FA"
+				type: "checkmark"
+			}]
+			x: -3.57d
+			y: -9.0d
+		}
+		{
+			dependencies: ["3FB436A498FB568F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "8f8f3292-4c23-5845-986a-5b77c724d347"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/basic_blade"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/fuller": "sword/reinforced_fuller"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/pommel": "sword/decorative_pommel"
+						"sword/reinforced_fuller_material": "reinforced_fuller/iron"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 318
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "4327D9F4CE405CED"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "6D22C3E36EA70D19"
+				type: "checkmark"
+			}]
+			x: -4.75d
+			y: -11.7d
+		}
+		{
+			dependencies: ["3FB436A498FB568F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "556b1546-24b0-58b8-91cb-5819d270e67f"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/basic_blade"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/fuller": "sword/more_mod_tetra/material_fuller"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/more_mod_tetra/material_fuller_material": "material_fuller/alexscaves_bioluminesscence"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 113
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "05750DB756999074"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "45367FFD3347F994"
+				type: "checkmark"
+			}]
+			x: -2.4d
+			y: -11.7d
+		}
+		{
+			dependencies: ["3FB436A498FB568F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "6490ef25-97bc-5184-af2a-18ffba406bb3"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/basic_blade"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/fuller": "sword/howling"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/howling_material": "howling/iron"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 199
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "557B2311D1730F5B"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "2B273568500A0207"
+				type: "checkmark"
+			}]
+			x: -4.75d
+			y: -13.8d
+		}
+		{
+			dependencies: ["184B9F233262EE9D"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "0c65ccc4-beea-564d-8b56-28ef33b68144"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/basic_blade"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/sturdy_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/pommel": "sword/decorative_pommel"
+						"sword/sturdy_guard_material": "sturdy_guard/iron"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 168
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "1ED97E978FC59917"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "6E908E19008DB5D1"
+				type: "checkmark"
+			}]
+			x: -3.57d
+			y: -18.7d
+		}
+		{
+			dependencies: ["1ED97E978FC59917"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "d8d21369-ff33-506c-82be-47a87eaab466"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/basic_blade"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/sturdy_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/pommel": "sword/decorative_pommel"
+						"sword/sturdy_guard_material": "sturdy_guard/iron"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 168
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "5C7BA1417314D5A0"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "71268D46A25B7708"
+				type: "checkmark"
+			}]
+			x: -5.92d
+			y: -21.4d
+		}
+		{
+			dependencies: ["1ED97E978FC59917"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "9615cdaa-0a9e-5f23-b467-8309057d4da4"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/basic_blade"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/wide_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/pommel": "sword/decorative_pommel"
+						"sword/wide_guard_material": "wide_guard/iron"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 193
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "7D65272F4691229E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "206D61347A5C177A"
+				type: "checkmark"
+			}]
+			x: -3.57d
+			y: -21.4d
+		}
+		{
+			dependencies: ["1ED97E978FC59917"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "2fd6b4b9-56a9-543c-9d77-83554fe88808"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/binding_material": "sword_binding/string"
+						"sword/blade": "sword/basic_blade"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/binding"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 138
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "3590F8812D0E8ED4"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "6B7EA729130ED688"
+				type: "checkmark"
+			}]
+			x: -1.22d
+			y: -21.4d
+		}
+		{
+			dependencies: ["1ED97E978FC59917"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "dcfb0947-b6fe-5483-8429-6fbc92d0cec0"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/basic_blade"
+						"sword/decorative_guard_material": "decorative_guard/iron"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/decorative_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 121
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "74305D1EA38FBFCD"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "205407D76231FE01"
+				type: "checkmark"
+			}]
+			x: -5.92d
+			y: -23.5d
+		}
+		{
+			dependencies: ["1ED97E978FC59917"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "387d7f83-547f-526f-9136-ef38fcc62f9d"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/basic_blade"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/forefinger_ring_material": "forefinger_ring/oak"
+						"sword/guard": "sword/forefinger_ring"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 140
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "7238B09790F538D9"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "3D78B18765B79244"
+				type: "checkmark"
+			}]
+			x: -3.57d
+			y: -23.5d
+		}
+		{
+			dependencies: ["184B9F233262EE9D"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "6d19766a-ec9e-5e94-b94b-79e47a0117fe"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/oak"
+						"sword/blade": "sword/basic_blade"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 132
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "6DE1537EF603312F"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "1C96EF57EF291147"
+				type: "checkmark"
+			}]
+			x: -14.55d
+			y: -22.9d
+		}
+		{
+			dependencies: ["6DE1537EF603312F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "6f911290-00b5-565b-8ccc-7ee40778b1b7"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/oak"
+						"sword/blade": "sword/basic_blade"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 132
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "7B6DD206D20AD334"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "209B40EE12F33841"
+				type: "checkmark"
+			}]
+			x: -14.55d
+			y: -25.6d
+		}
+		{
+			dependencies: ["184B9F233262EE9D"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "c1d9168c-e4eb-5058-898d-e955b2bcf416"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/basic_blade"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/more_mod_tetra/sword_stem_handguard_material": "sword_stem_handguard/oak"
+						"sword/pommel": "sword/more_mod_tetra/sword_stem_handguard"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 139
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.15f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 51.5f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "7974A6593D18FA89"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "248F9A4D8E995DF8"
+				type: "checkmark"
+			}]
+			x: -3.57d
+			y: -28.4d
+		}
+		{
+			dependencies: ["7974A6593D18FA89"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "e1c08a2c-42df-5b52-8a88-a4c0c4b94f3c"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/basic_blade"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/more_mod_tetra/sword_stem_handguard_material": "sword_stem_handguard/oak"
+						"sword/pommel": "sword/more_mod_tetra/sword_stem_handguard"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 139
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.15f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 51.5f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "7F02DC3317797901"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "03997F03A8E2FDA9"
+				type: "checkmark"
+			}]
+			x: -4.75d
+			y: -31.1d
+		}
+		{
+			dependencies: ["7974A6593D18FA89"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "ae11a9f9-1681-5066-947a-eec5d4f38898"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/basic_blade"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/grip_loop_material": "grip_loop/oak"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/pommel": "sword/grip_loop"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 136
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "3FB6748F0C0E3095"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "74D712F9D09D9ECF"
+				type: "checkmark"
+			}]
+			x: -2.4d
+			y: -31.1d
+		}
+		{
+			dependencies: ["7974A6593D18FA89"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "af4af952-a0cc-57db-b584-8292a09e01af"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/basic_blade"
+						"sword/counterweight_material": "counterweight/oak"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/pommel": "sword/counterweight"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 143
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.1f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 51.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "47A479C14CBB0B92"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "56391EA68DDB3B58"
+				type: "checkmark"
+			}]
+			x: -4.75d
+			y: -33.2d
+		}
+		{
+			dependencies: ["184B9F233262EE9D"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "77cc4971-5b28-55f9-99d7-29cf55dfd95c"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/basic_blade"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/perk_socket_0"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/perk_socket_0_material": "sword_perk_socket_0/abyssal_core"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 118
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "264964357977C5F1"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "454AFFF882249A48"
+				type: "checkmark"
+			}]
+			x: -14.55d
+			y: -30.5d
+		}
+		{
+			dependencies: ["264964357977C5F1"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "d5014f16-4a26-57a3-bd51-d7f8ce3bf3e5"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/basic_blade"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/perk_socket_0"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/perk_socket_0_material": "sword_perk_socket_0/abyssal_core"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 118
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "64AE37050534D9E8"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "5B20B4D4D6BCDFE4"
+				type: "checkmark"
+			}]
+			x: -15.73d
+			y: -33.2d
+		}
+		{
+			dependencies: ["264964357977C5F1"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "f8e7ab97-43ce-5d29-b99c-ecc232c2913e"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/basic_blade"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/socket"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/pommel": "sword/decorative_pommel"
+						"sword/socket_material": "sword_socket/abyssal_core"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 118
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "648898675A3B13C6"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "086A85397487E0FB"
+				type: "checkmark"
+			}]
+			x: -13.38d
+			y: -33.2d
+		}
+		{
+			dependencies: ["67AD3AB43ED298A0"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "04b188b8-6045-5646-9f11-d36c63a7a4d6"
+						"single/basic_handle_material": "basic_handle/stick"
+						"single/basic_shovel_material": "basic_shovel/tin"
+						"single/binding": "single/binding"
+						"single/binding_material": "single_binding/prismarine"
+						"single/handle": "single/basic_handle"
+						"single/head": "single/basic_shovel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 151
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/shovel"
+							correct_for_drops: 1b
+							speed: 14.7f
+						}]
+					}
+				}
+				id: "tetra:modular_single"
+			}
+			id: "407D5F62675F8B9F"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 2.5d
+			tasks: [{
+				id: "59C602AF7224EEA0"
+				type: "checkmark"
+			}]
+			x: 11.98d
+			y: -5.0d
+		}
+		{
+			dependencies: ["407D5F62675F8B9F"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "e2627d9b-21e9-5172-bf68-ee2b5fd315e2"
+						"single/basic_handle_material": "basic_handle/stick"
+						"single/basic_shovel_material": "basic_shovel/tin"
+						"single/binding": "single/binding"
+						"single/binding_material": "single_binding/string"
+						"single/handle": "single/basic_handle"
+						"single/head": "single/basic_shovel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 145
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/shovel"
+							correct_for_drops: 1b
+							speed: 15.0f
+						}]
+					}
+				}
+				id: "tetra:modular_single"
+			}
+			id: "71593E9F3C3B5ED3"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "6A068C36756E8736"
+				type: "checkmark"
+			}]
+			x: 8.23d
+			y: -9.0d
+		}
+		{
+			dependencies: ["71593E9F3C3B5ED3"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "77db20e4-3766-56c5-bb9e-7d28d7ba89e2"
+						"single/basic_handle_material": "basic_handle/stick"
+						"single/basic_shovel_material": "basic_shovel/tin"
+						"single/binding": "single/binding"
+						"single/binding_material": "single_binding/string"
+						"single/handle": "single/basic_handle"
+						"single/head": "single/basic_shovel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 145
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/shovel"
+							correct_for_drops: 1b
+							speed: 15.0f
+						}]
+					}
+				}
+				id: "tetra:modular_single"
+			}
+			id: "512324962B987313"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "77F870E9B6DB2969"
+				type: "checkmark"
+			}]
+			x: 8.23d
+			y: -11.7d
+		}
+		{
+			dependencies: ["407D5F62675F8B9F"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "f812e799-ac52-5700-90d6-126f6162bdf0"
+						"single/basic_handle_material": "basic_handle/oak"
+						"single/basic_shovel_material": "basic_shovel/tin"
+						"single/binding": "single/binding"
+						"single/binding_material": "single_binding/prismarine"
+						"single/handle": "single/basic_handle"
+						"single/head": "single/basic_shovel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 157
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/shovel"
+							correct_for_drops: 1b
+							speed: 14.7f
+						}]
+					}
+				}
+				id: "tetra:modular_single"
+			}
+			id: "201E9D6E7D937716"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "7C667308C8C0544E"
+				type: "checkmark"
+			}]
+			x: 16.88d
+			y: -9.0d
+		}
+		{
+			dependencies: ["201E9D6E7D937716"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "fee5da65-31a3-59fe-9fe9-5fd068990bf0"
+						"single/basic_handle_material": "basic_handle/oak"
+						"single/basic_shovel_material": "basic_shovel/tin"
+						"single/binding": "single/binding"
+						"single/binding_material": "single_binding/prismarine"
+						"single/handle": "single/basic_handle"
+						"single/head": "single/basic_shovel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 157
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/shovel"
+							correct_for_drops: 1b
+							speed: 14.7f
+						}]
+					}
+				}
+				id: "tetra:modular_single"
+			}
+			id: "15F6E927B750D947"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "7F3DFF1AA84E06BF"
+				type: "checkmark"
+			}]
+			x: 15.7d
+			y: -11.7d
+		}
+		{
+			dependencies: ["201E9D6E7D937716"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "cb7f9b1d-9f10-5a72-9428-cfb7d0aeef7e"
+						"single/basic_handle_material": "basic_handle/stick"
+						"single/basic_shovel_material": "basic_shovel/tin"
+						"single/binding": "single/binding"
+						"single/binding_material": "single_binding/prismarine"
+						"single/handle": "single/light_handle"
+						"single/head": "single/basic_shovel"
+						"single/light_handle_material": "light_handle/oak"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 138
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/shovel"
+							correct_for_drops: 1b
+							speed: 14.7f
+						}]
+					}
+				}
+				id: "tetra:modular_single"
+			}
+			id: "391DAFA662900370"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "421230571B174996"
+				type: "checkmark"
+			}]
+			x: 18.05d
+			y: -11.7d
+		}
+		{
+			dependencies: ["201E9D6E7D937716"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "95d989b7-413c-59ea-809f-17b21fe72f1a"
+						"single/basic_handle_material": "basic_handle/stick"
+						"single/basic_shovel_material": "basic_shovel/tin"
+						"single/binding": "single/binding"
+						"single/binding_material": "single_binding/prismarine"
+						"single/handle": "single/long_handle"
+						"single/head": "single/basic_shovel"
+						"single/long_handle_material": "long_handle/oak"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 147
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/shovel"
+							correct_for_drops: 1b
+							speed: 14.7f
+						}]
+					}
+				}
+				id: "tetra:modular_single"
+			}
+			id: "6B9FD0351091638C"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "3E69FAACCC7040E0"
+				type: "checkmark"
+			}]
+			x: 15.7d
+			y: -13.8d
+		}
+		{
+			dependencies: ["407D5F62675F8B9F"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "eabc7ef1-4dd9-58d9-b3c9-1fa469b8a481"
+						"single/basic_handle_material": "basic_handle/stick"
+						"single/basic_shovel_material": "basic_shovel/tin"
+						"single/binding": "single/binding"
+						"single/binding_material": "single_binding/prismarine"
+						"single/handle": "single/basic_handle"
+						"single/head": "single/trident"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 109
+				}
+				id: "tetra:modular_single"
+			}
+			id: "286032FC14D00F7F"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "45D77FD63A376DAB"
+				type: "checkmark"
+			}]
+			x: 8.23d
+			y: -16.6d
+		}
+		{
+			dependencies: ["286032FC14D00F7F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "53f96c52-7c53-5b77-baff-d2b7d5227c48"
+						"single/basic_handle_material": "basic_handle/stick"
+						"single/basic_shovel_material": "basic_shovel/tin"
+						"single/binding": "single/binding"
+						"single/binding_material": "single_binding/prismarine"
+						"single/handle": "single/basic_handle"
+						"single/head": "single/trident"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 109
+				}
+				id: "tetra:modular_single"
+			}
+			id: "6339D70F95D2A827"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "48A3ACD5C291E35B"
+				type: "checkmark"
+			}]
+			x: 5.88d
+			y: -19.3d
+		}
+		{
+			dependencies: ["286032FC14D00F7F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "3d5026e8-7606-5b08-9595-e3b2134c18ed"
+						"single/basic_handle_material": "basic_handle/stick"
+						"single/basic_shovel_material": "basic_shovel/tin"
+						"single/binding": "single/binding"
+						"single/binding_material": "single_binding/prismarine"
+						"single/handle": "single/basic_handle"
+						"single/head": "single/more_mod_tetra/mmt_flanged_mace"
+						"single/more_mod_tetra/mmt_flanged_mace_material": "mmt_flanged_mace/oak"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 104
+				}
+				id: "tetra:modular_single"
+			}
+			id: "75C182D1637F72D4"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "5AEF096EB8402731"
+				type: "checkmark"
+			}]
+			x: 8.23d
+			y: -19.3d
+		}
+		{
+			dependencies: ["286032FC14D00F7F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "d0602635-2a98-5ecb-8732-14d64e688932"
+						"single/basic_handle_material": "basic_handle/stick"
+						"single/basic_shovel_material": "basic_shovel/tin"
+						"single/binding": "single/binding"
+						"single/binding_material": "single_binding/prismarine"
+						"single/handle": "single/basic_handle"
+						"single/head": "single/earthpiercer"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 816
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/pickaxe"
+							correct_for_drops: 1b
+							speed: 7.375f
+						}]
+					}
+				}
+				id: "tetra:modular_single"
+			}
+			id: "33B0090D3056F5B1"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "0BA4D6407F79ED95"
+				type: "checkmark"
+			}]
+			x: 10.58d
+			y: -19.3d
+		}
+		{
+			dependencies: ["286032FC14D00F7F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "af8a1d05-1a6a-511c-89b1-4741bd5f6b67"
+						"single/basic_handle_material": "basic_handle/stick"
+						"single/basic_shovel_material": "basic_shovel/tin"
+						"single/binding": "single/binding"
+						"single/binding_material": "single_binding/prismarine"
+						"single/handle": "single/basic_handle"
+						"single/head": "single/unbound_earthpiercer"
+						"single/unbound_earthpiercer_material": "unbound_earthpiercer/iron"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 315
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/pickaxe"
+							correct_for_drops: 1b
+							speed: 4.9f
+						}]
+					}
+				}
+				id: "tetra:modular_single"
+			}
+			id: "5181A1AF3EDF90D0"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "475196B2C288E625"
+				type: "checkmark"
+			}]
+			x: 5.88d
+			y: -21.4d
+		}
+		{
+			dependencies: ["286032FC14D00F7F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "735866be-8108-55bb-ae76-1a9707720f58"
+						"single/basic_handle_material": "basic_handle/stick"
+						"single/basic_shovel_material": "basic_shovel/tin"
+						"single/binding": "single/binding"
+						"single/binding_material": "single_binding/prismarine"
+						"single/handle": "single/basic_handle"
+						"single/head": "single/more_mod_tetra/wrench"
+						"single/more_mod_tetra/wrench_material": "wrench/oak"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 104
+				}
+				id: "tetra:modular_single"
+			}
+			id: "0C561B2AEFD337B9"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "0EF027D5664C37E1"
+				type: "checkmark"
+			}]
+			x: 8.23d
+			y: -21.4d
+		}
+		{
+			dependencies: ["286032FC14D00F7F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "d97ad381-ead6-5ac5-b45d-0127f74784d7"
+						"single/basic_handle_material": "basic_handle/stick"
+						"single/basic_shovel_material": "basic_shovel/tin"
+						"single/binding": "single/binding"
+						"single/binding_material": "single_binding/prismarine"
+						"single/handle": "single/basic_handle"
+						"single/head": "single/spearhead"
+						"single/spearhead_material": "spearhead/oak"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 72
+				}
+				id: "tetra:modular_single"
+			}
+			id: "2993573ED9B0C2D4"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "198A02BF2C8809FD"
+				type: "checkmark"
+			}]
+			x: 10.58d
+			y: -21.4d
+		}
+		{
+			dependencies: ["286032FC14D00F7F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "9eaca5b6-de00-5dcb-bca8-dfe66eba56c8"
+						"single/basic_handle_material": "basic_handle/stick"
+						"single/basic_shovel_material": "basic_shovel/tin"
+						"single/binding": "single/binding"
+						"single/binding_material": "single_binding/prismarine"
+						"single/handle": "single/basic_handle"
+						"single/head": "single/more_mod_tetra/naginata"
+						"single/more_mod_tetra/naginata_material": "naginata/oak"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 104
+					"minecraft:tool": {
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 7.35f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 73.5f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_single"
+			}
+			id: "2CDF4533AC252825"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "3B84E16F692332B2"
+				type: "checkmark"
+			}]
+			x: 5.88d
+			y: -23.5d
+		}
+		{
+			dependencies: ["286032FC14D00F7F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "be1fb260-7a8a-518d-b3fb-4ea72d1dcdc9"
+						"single/basic_handle_material": "basic_handle/stick"
+						"single/basic_shovel_material": "basic_shovel/iron"
+						"single/binding": "single/binding"
+						"single/binding_material": "single_binding/prismarine"
+						"single/handle": "single/basic_handle"
+						"single/head": "single/basic_shovel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 275
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/shovel"
+							correct_for_drops: 1b
+							speed: 14.7f
+						}]
+					}
+				}
+				id: "tetra:modular_single"
+			}
+			id: "583A9AB5BC31514B"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "10D8BA576A583973"
+				type: "checkmark"
+			}]
+			x: 8.23d
+			y: -23.5d
+		}
+		{
+			dependencies: ["407D5F62675F8B9F"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "5f3e91a9-ba58-5662-9351-cc25ce27bc4b"
+						"single/basic_handle_material": "basic_handle/stick"
+						"single/basic_shovel_material": "basic_shovel/tin"
+						"single/binding": "single/perk_socket_0"
+						"single/binding_material": "single_binding/prismarine"
+						"single/handle": "single/basic_handle"
+						"single/head": "single/basic_shovel"
+						"single/perk_socket_0_material": "single_perk_socket_0/abyssal_core"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 125
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/shovel"
+							correct_for_drops: 1b
+							speed: 15.0f
+						}]
+					}
+				}
+				id: "tetra:modular_single"
+			}
+			id: "3F45E8AF360B845F"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "5FDC248EAC3ABBA9"
+				type: "checkmark"
+			}]
+			x: 16.88d
+			y: -18.7d
+		}
+		{
+			dependencies: ["3F45E8AF360B845F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "9d3493ea-ecc5-5a9c-813d-8455d7f96ff8"
+						"single/basic_handle_material": "basic_handle/stick"
+						"single/basic_shovel_material": "basic_shovel/tin"
+						"single/binding": "single/perk_socket_0"
+						"single/binding_material": "single_binding/prismarine"
+						"single/handle": "single/basic_handle"
+						"single/head": "single/basic_shovel"
+						"single/perk_socket_0_material": "single_perk_socket_0/abyssal_core"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 125
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/shovel"
+							correct_for_drops: 1b
+							speed: 15.0f
+						}]
+					}
+				}
+				id: "tetra:modular_single"
+			}
+			id: "13B9CCB6185E01E6"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "16F3EE066BBA1067"
+				type: "checkmark"
+			}]
+			x: 15.7d
+			y: -21.4d
+		}
+		{
+			dependencies: ["3F45E8AF360B845F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "afbb0d75-8453-5366-9c18-3d9140aa2a07"
+						"single/basic_handle_material": "basic_handle/stick"
+						"single/basic_shovel_material": "basic_shovel/tin"
+						"single/binding": "single/socket"
+						"single/binding_material": "single_binding/prismarine"
+						"single/handle": "single/basic_handle"
+						"single/head": "single/basic_shovel"
+						"single/socket_material": "single_socket/abyssal_core"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 125
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/shovel"
+							correct_for_drops: 1b
+							speed: 15.0f
+						}]
+					}
+				}
+				id: "tetra:modular_single"
+			}
+			id: "7648144DE1C11075"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "61B31A61228B5091"
+				type: "checkmark"
+			}]
+			x: 18.05d
+			y: -21.4d
+		}
+		{
+			dependencies: ["67AD3AB43ED298A0"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"double/basic_hammer_material": "basic_hammer/iron"
+						"double/basic_handle_material": "basic_handle/stick"
+						"double/handle": "double/basic_handle"
+						"double/head_left": "double/basic_hammer_left"
+						"double/head_right": "double/basic_hammer_right"
+						id: "9ebfe75b-b72c-59f7-baf1-25c0147339b3"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 217
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/hammer"
+							correct_for_drops: 1b
+							speed: 8.333f
+						}]
+					}
+				}
+				id: "tetra:modular_double"
+			}
+			id: "60F3CE2F6DBE0D1F"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 2.5d
+			tasks: [{
+				id: "0F0DB1D17E4B0F23"
+				type: "checkmark"
+			}]
+			x: -8.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["60F3CE2F6DBE0D1F"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"double/basic_hammer_material": "basic_hammer/iron"
+						"double/basic_handle_material": "basic_handle/stick"
+						"double/binding": "double/binding"
+						"double/binding_material": "double_binding/string"
+						"double/handle": "double/basic_handle"
+						"double/head_left": "double/basic_hammer_left"
+						"double/head_right": "double/basic_hammer_right"
+						id: "3122f7e3-d46a-5695-950d-ea2765912504"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 237
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/hammer"
+							correct_for_drops: 1b
+							speed: 8.333f
+						}]
+					}
+				}
+				id: "tetra:modular_double"
+			}
+			id: "7590E3A20E995025"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "2705C8D78EF07748"
+				type: "checkmark"
+			}]
+			x: -12.25d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7590E3A20E995025"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"double/basic_hammer_material": "basic_hammer/iron"
+						"double/basic_handle_material": "basic_handle/stick"
+						"double/binding": "double/binding"
+						"double/binding_material": "double_binding/string"
+						"double/handle": "double/basic_handle"
+						"double/head_left": "double/basic_hammer_left"
+						"double/head_right": "double/basic_hammer_right"
+						id: "9ae6d0a9-73a0-5f33-bbed-f9952b4a9302"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 237
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/hammer"
+							correct_for_drops: 1b
+							speed: 8.333f
+						}]
+					}
+				}
+				id: "tetra:modular_double"
+			}
+			id: "3D30C9007ED67B07"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "2BC773FE2D23747D"
+				type: "checkmark"
+			}]
+			x: -12.25d
+			y: 11.7d
+		}
+		{
+			dependencies: ["60F3CE2F6DBE0D1F"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"double/basic_hammer_material": "basic_hammer/iron"
+						"double/basic_handle_material": "basic_handle/oak"
+						"double/handle": "double/basic_handle"
+						"double/head_left": "double/basic_hammer_left"
+						"double/head_right": "double/basic_hammer_right"
+						id: "0fadd3a0-f336-56de-aad2-3ec8fb19d8b2"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 223
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/hammer"
+							correct_for_drops: 1b
+							speed: 8.333f
+						}]
+					}
+				}
+				id: "tetra:modular_double"
+			}
+			id: "3FB7597DDDD13BD4"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "6FA0BB979E38A78A"
+				type: "checkmark"
+			}]
+			x: -3.6d
+			y: 9.0d
+		}
+		{
+			dependencies: ["3FB7597DDDD13BD4"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"double/basic_hammer_material": "basic_hammer/iron"
+						"double/basic_handle_material": "basic_handle/oak"
+						"double/handle": "double/basic_handle"
+						"double/head_left": "double/basic_hammer_left"
+						"double/head_right": "double/basic_hammer_right"
+						id: "cbecf54b-5eee-5451-bda0-2d95b1e7c5e3"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 223
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/hammer"
+							correct_for_drops: 1b
+							speed: 8.333f
+						}]
+					}
+				}
+				id: "tetra:modular_double"
+			}
+			id: "35E48FF1C3A1F594"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "3AB162900D20163E"
+				type: "checkmark"
+			}]
+			x: -3.6d
+			y: 11.7d
+		}
+		{
+			dependencies: ["60F3CE2F6DBE0D1F"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"double/basic_hammer_material": "basic_hammer/iron"
+						"double/basic_handle_material": "basic_handle/stick"
+						"double/handle": "double/basic_handle"
+						"double/head_left": "double/basic_hammer_left"
+						"double/head_right": "double/extractor_right"
+						id: "a510b4e4-1bc3-5697-ab24-ef96ea4e0c54"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 182
+				}
+				id: "tetra:modular_double"
+			}
+			id: "3C922AF5ABD87B4A"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "20AD1E6EA4A5A0EF"
+				type: "checkmark"
+			}]
+			x: -12.25d
+			y: 16.6d
+		}
+		{
+			dependencies: ["3C922AF5ABD87B4A"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"double/basic_hammer_material": "basic_hammer/iron"
+						"double/basic_handle_material": "basic_handle/stick"
+						"double/handle": "double/basic_handle"
+						"double/head_left": "double/basic_hammer_left"
+						"double/head_right": "double/extractor_right"
+						id: "f839bd36-b1a4-58d9-961d-385991345e50"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 182
+				}
+				id: "tetra:modular_double"
+			}
+			id: "4108E34BF67C230F"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "2CE94FA9736B2B05"
+				type: "checkmark"
+			}]
+			x: -14.6d
+			y: 19.3d
+		}
+		{
+			dependencies: ["3C922AF5ABD87B4A"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"double/adze_left_material": "adze/iron"
+						"double/adze_right_material": "adze/iron"
+						"double/basic_hammer_material": "basic_hammer/iron"
+						"double/basic_handle_material": "basic_handle/stick"
+						"double/handle": "double/basic_handle"
+						"double/head_left": "double/adze_left"
+						"double/head_right": "double/adze_right"
+						id: "b8aa9cb4-9fb6-50eb-852a-84b17f248caa"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 249
+					"minecraft:tool": {
+						rules: [
+							{
+								blocks: "#minecraft:mineable/axe"
+								correct_for_drops: 1b
+								speed: 9.0f
+							}
+							{
+								blocks: "#minecraft:mineable/shovel"
+								correct_for_drops: 1b
+								speed: 9.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_double"
+			}
+			id: "2D89C3B0D39E00EF"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "2DBF54A5652AE7C8"
+				type: "checkmark"
+			}]
+			x: -12.25d
+			y: 19.3d
+		}
+		{
+			dependencies: ["3C922AF5ABD87B4A"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"double/basic_axe_left_material": "basic_axe/oak"
+						"double/basic_axe_right_material": "basic_axe/oak"
+						"double/basic_hammer_material": "basic_hammer/iron"
+						"double/basic_handle_material": "basic_handle/stick"
+						"double/handle": "double/basic_handle"
+						"double/head_left": "double/basic_axe_left"
+						"double/head_right": "double/basic_axe_right"
+						id: "e68c3cd6-1c1c-56bf-b9a4-363fb6baf308"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 59
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/axe"
+							correct_for_drops: 1b
+							speed: 5.0f
+						}]
+					}
+				}
+				id: "tetra:modular_double"
+			}
+			id: "00E39243E8CBA8C9"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "79D076A088E06FB3"
+				type: "checkmark"
+			}]
+			x: -9.9d
+			y: 19.3d
+		}
+		{
+			dependencies: ["3C922AF5ABD87B4A"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"double/basic_hammer_material": "basic_hammer/iron"
+						"double/basic_handle_material": "basic_handle/stick"
+						"double/handle": "double/basic_handle"
+						"double/head_left": "double/basic_hammer_left"
+						"double/head_right": "double/unbound_extractor_right"
+						id: "62c4d44a-bfec-5161-859f-0f95502237e8"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 182
+				}
+				id: "tetra:modular_double"
+			}
+			id: "58A9F52F1533F412"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "4B879B053471FA9B"
+				type: "checkmark"
+			}]
+			x: -14.6d
+			y: 21.4d
+		}
+		{
+			dependencies: ["3C922AF5ABD87B4A"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"double/basic_hammer_material": "basic_hammer/iron"
+						"double/basic_handle_material": "basic_handle/stick"
+						"double/claw_left_material": "claw/iron"
+						"double/claw_right_material": "claw/iron"
+						"double/handle": "double/basic_handle"
+						"double/head_left": "double/claw_left"
+						"double/head_right": "double/claw_right"
+						id: "ecdd2c17-2a9c-5d06-8124-8a3683490c20"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 249
+				}
+				id: "tetra:modular_double"
+			}
+			id: "38A3B176616107B5"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "2BFB46C14EBF7B2D"
+				type: "checkmark"
+			}]
+			x: -12.25d
+			y: 21.4d
+		}
+		{
+			dependencies: ["3C922AF5ABD87B4A"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"double/basic_hammer_material": "basic_hammer/iron"
+						"double/basic_handle_material": "basic_handle/stick"
+						"double/handle": "double/basic_handle"
+						"double/head_left": "double/hoe_left"
+						"double/head_right": "double/hoe_right"
+						"double/hoe_left_material": "hoe/iron"
+						"double/hoe_right_material": "hoe/iron"
+						id: "d8ef408e-6b36-515c-8428-759fe6d9d9bf"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 249
+					"minecraft:tool": {
+						rules: [
+							{
+								blocks: "#minecraft:mineable/hoe"
+								correct_for_drops: 1b
+								speed: 15.0f
+							}
+							{
+								blocks: "#tetra:hoe_extra_mineable"
+								correct_for_drops: 1b
+								speed: 15.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_double"
+			}
+			id: "491AD37CFDC94FC5"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "53BC893C6EB0087E"
+				type: "checkmark"
+			}]
+			x: -9.9d
+			y: 21.4d
+		}
+		{
+			dependencies: ["3C922AF5ABD87B4A"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"double/basic_hammer_left_material": "basic_hammer/oak"
+						"double/basic_hammer_material": "basic_hammer/iron"
+						"double/basic_hammer_right_material": "basic_hammer/oak"
+						"double/basic_handle_material": "basic_handle/stick"
+						"double/handle": "double/basic_handle"
+						"double/head_left": "double/basic_hammer_left"
+						"double/head_right": "double/basic_hammer_right"
+						id: "07e948f6-0da8-5dbf-9e8a-d3c9fb9f8f18"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 83
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/hammer"
+							correct_for_drops: 1b
+							speed: 4.1665f
+						}]
+					}
+				}
+				id: "tetra:modular_double"
+			}
+			id: "3EA3AB106E6F998E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "5012C08456C04B70"
+				type: "checkmark"
+			}]
+			x: -14.6d
+			y: 23.5d
+		}
+		{
+			dependencies: ["3C922AF5ABD87B4A"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"double/basic_hammer_material": "basic_hammer/iron"
+						"double/basic_handle_material": "basic_handle/stick"
+						"double/basic_pickaxe_left_material": "basic_pickaxe/iron"
+						"double/basic_pickaxe_right_material": "basic_pickaxe/iron"
+						"double/handle": "double/basic_handle"
+						"double/head_left": "double/basic_pickaxe_left"
+						"double/head_right": "double/basic_pickaxe_right"
+						id: "e31ff159-5b96-5bad-a270-cd8726abd036"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 249
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/pickaxe"
+							correct_for_drops: 1b
+							speed: 13.65f
+						}]
+					}
+				}
+				id: "tetra:modular_double"
+			}
+			id: "0F335FC3AF830EC6"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "707C3B8D8CF3F96C"
+				type: "checkmark"
+			}]
+			x: -12.25d
+			y: 23.5d
+		}
+		{
+			dependencies: ["3C922AF5ABD87B4A"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"double/basic_hammer_material": "basic_hammer/iron"
+						"double/basic_handle_material": "basic_handle/stick"
+						"double/handle": "double/basic_handle"
+						"double/head_left": "double/sickle_left"
+						"double/head_right": "double/sickle_right"
+						"double/sickle_left_material": "sickle/iron"
+						"double/sickle_right_material": "sickle/iron"
+						id: "f2d7c024-271b-57f9-b14b-d4be3664bbef"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 249
+					"minecraft:tool": {
+						rules: [
+							{
+								blocks: "#minecraft:mineable/hoe"
+								correct_for_drops: 1b
+								speed: 8.5f
+							}
+							{
+								blocks: "#tetra:hoe_extra_mineable"
+								correct_for_drops: 1b
+								speed: 8.5f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_double"
+			}
+			id: "1DFCAED1D2BF8D69"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "7512C15C29C41299"
+				type: "checkmark"
+			}]
+			x: -9.9d
+			y: 23.5d
+		}
+		{
+			dependencies: ["60F3CE2F6DBE0D1F"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"double/basic_hammer_material": "basic_hammer/iron"
+						"double/basic_handle_material": "basic_handle/stick"
+						"double/binding": "double/perk_socket_0"
+						"double/handle": "double/basic_handle"
+						"double/head_left": "double/basic_hammer_left"
+						"double/head_right": "double/basic_hammer_right"
+						"double/perk_socket_0_material": "double_perk_socket_0/abyssal_core"
+						id: "895598c2-883f-555e-9940-8b13ca488e42"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 217
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/hammer"
+							correct_for_drops: 1b
+							speed: 8.333f
+						}]
+					}
+				}
+				id: "tetra:modular_double"
+			}
+			id: "37C99DE0A1214A18"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "379BED6DFBC62384"
+				type: "checkmark"
+			}]
+			x: -3.6d
+			y: 16.6d
+		}
+		{
+			dependencies: ["37C99DE0A1214A18"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"double/basic_hammer_material": "basic_hammer/iron"
+						"double/basic_handle_material": "basic_handle/stick"
+						"double/binding": "double/perk_socket_0"
+						"double/handle": "double/basic_handle"
+						"double/head_left": "double/basic_hammer_left"
+						"double/head_right": "double/basic_hammer_right"
+						"double/perk_socket_0_material": "double_perk_socket_0/abyssal_core"
+						id: "864e3bd9-c7d0-57fa-bd26-85b4ceb1e9dd"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 217
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/hammer"
+							correct_for_drops: 1b
+							speed: 8.333f
+						}]
+					}
+				}
+				id: "tetra:modular_double"
+			}
+			id: "21A6F755777FE28E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "3A1FC903ACA2B22F"
+				type: "checkmark"
+			}]
+			x: -4.77d
+			y: 19.3d
+		}
+		{
+			dependencies: ["37C99DE0A1214A18"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"double/basic_hammer_material": "basic_hammer/iron"
+						"double/basic_handle_material": "basic_handle/stick"
+						"double/binding": "double/socket"
+						"double/handle": "double/basic_handle"
+						"double/head_left": "double/basic_hammer_left"
+						"double/head_right": "double/basic_hammer_right"
+						"double/socket_material": "double_socket/abyssal_core"
+						id: "6a04fca7-fa3e-5769-98fe-4f47a75b0630"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 217
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/hammer"
+							correct_for_drops: 1b
+							speed: 8.333f
+						}]
+					}
+				}
+				id: "tetra:modular_double"
+			}
+			id: "206AF684F409A74B"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "1EBD0E20BAAA7621"
+				type: "checkmark"
+			}]
+			x: -2.42d
+			y: 19.3d
+		}
+		{
+			dependencies: ["67AD3AB43ED298A0"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "239ee3d1-2cf0-5339-9dcc-24c088ac015c"
+						"mmt_iron_staff/core": "mmt_iron_staff/core/spell_core"
+						"mmt_iron_staff/core/spell_core_material": "spell_core/iron_spell_arcane_essence"
+						"mmt_iron_staff/handle": "mmt_iron_staff/handle/base_handle"
+						"mmt_iron_staff/handle/base_handle_material": "base_handle/oak"
+						"mmt_iron_staff/head": "mmt_iron_staff/head/base_head"
+						"mmt_iron_staff/head/base_head_material": "base_head/amethyst"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 940
+				}
+				id: "more_mod_tetra:modular_mmt_iron_staff"
+			}
+			id: "614F0E01A8C91444"
+			invisible: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 2.5d
+			tasks: [{
+				id: "18A071639BF1437A"
+				type: "checkmark"
+			}]
+			x: 9.65d
+			y: 5.0d
+		}
+		{
+			dependencies: ["614F0E01A8C91444"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "949a1d8d-1faa-5c1a-8133-4862c18bcfed"
+						"mmt_iron_staff/core": "mmt_iron_staff/core/spell_core"
+						"mmt_iron_staff/core/spell_core_material": "spell_core/iron_spell_arcane_essence"
+						"mmt_iron_staff/handle": "mmt_iron_staff/handle/base_handle"
+						"mmt_iron_staff/handle/base_handle_material": "base_handle/oak"
+						"mmt_iron_staff/head": "mmt_iron_staff/head/base_head"
+						"mmt_iron_staff/head/base_head_material": "base_head/amethyst"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 940
+				}
+				id: "more_mod_tetra:modular_mmt_iron_staff"
+			}
+			id: "3244AEB824727F64"
+			invisible: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "18100AF16B47B58E"
+				type: "checkmark"
+			}]
+			x: 5.9d
+			y: 9.0d
+		}
+		{
+			dependencies: ["3244AEB824727F64"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "66b54ae4-f91f-5942-9fce-d58e0c2a5bd2"
+						"mmt_iron_staff/core": "mmt_iron_staff/core/spell_core"
+						"mmt_iron_staff/core/spell_core_material": "spell_core/iron_spell_arcane_essence"
+						"mmt_iron_staff/handle": "mmt_iron_staff/handle/base_handle"
+						"mmt_iron_staff/handle/base_handle_material": "base_handle/oak"
+						"mmt_iron_staff/head": "mmt_iron_staff/head/base_head"
+						"mmt_iron_staff/head/base_head_material": "base_head/amethyst"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 940
+				}
+				id: "more_mod_tetra:modular_mmt_iron_staff"
+			}
+			id: "414735ED0517B45E"
+			invisible: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "135628A044C4442F"
+				type: "checkmark"
+			}]
+			x: 5.9d
+			y: 11.7d
+		}
+		{
+			dependencies: ["614F0E01A8C91444"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "f7befd16-0596-5122-95a0-a7255bfd4224"
+						"mmt_iron_staff/core": "mmt_iron_staff/core/spell_core"
+						"mmt_iron_staff/core/spell_core_material": "spell_core/iron_spell_arcane_essence"
+						"mmt_iron_staff/crystals": "mmt_iron_staff/crystals/base_crystals"
+						"mmt_iron_staff/crystals/base_crystals_material": "base_crystals/amethyst"
+						"mmt_iron_staff/handle": "mmt_iron_staff/handle/base_handle"
+						"mmt_iron_staff/handle/base_handle_material": "base_handle/oak"
+						"mmt_iron_staff/head": "mmt_iron_staff/head/base_head"
+						"mmt_iron_staff/head/base_head_material": "base_head/amethyst"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 1790
+				}
+				id: "more_mod_tetra:modular_mmt_iron_staff"
+			}
+			id: "3434D0C066A01FFF"
+			invisible: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "24E882DA9982CDA7"
+				type: "checkmark"
+			}]
+			x: 13.4d
+			y: 9.0d
+		}
+		{
+			dependencies: ["3434D0C066A01FFF"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "29be5c4a-6832-5f34-8f8c-c91f316359f4"
+						"mmt_iron_staff/core": "mmt_iron_staff/core/spell_core"
+						"mmt_iron_staff/core/spell_core_material": "spell_core/iron_spell_arcane_essence"
+						"mmt_iron_staff/crystals": "mmt_iron_staff/crystals/base_crystals"
+						"mmt_iron_staff/crystals/base_crystals_material": "base_crystals/amethyst"
+						"mmt_iron_staff/handle": "mmt_iron_staff/handle/base_handle"
+						"mmt_iron_staff/handle/base_handle_material": "base_handle/oak"
+						"mmt_iron_staff/head": "mmt_iron_staff/head/base_head"
+						"mmt_iron_staff/head/base_head_material": "base_head/amethyst"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 1790
+				}
+				id: "more_mod_tetra:modular_mmt_iron_staff"
+			}
+			id: "478E54ABFCD65A6B"
+			invisible: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "4EE9F9C6840C24D4"
+				type: "checkmark"
+			}]
+			x: 13.4d
+			y: 11.7d
+		}
+		{
+			dependencies: ["614F0E01A8C91444"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "f92fa5a7-1bad-5a2c-bc04-80417cf42d99"
+						"mmt_iron_staff/core": "mmt_iron_staff/core/spell_core"
+						"mmt_iron_staff/core/spell_core_material": "spell_core/iron_spell_arcane_essence"
+						"mmt_iron_staff/handle": "mmt_iron_staff/handle/resonance_handle"
+						"mmt_iron_staff/handle/base_handle_material": "base_handle/oak"
+						"mmt_iron_staff/handle/resonance_handle_material": "resonance_handle/bone"
+						"mmt_iron_staff/head": "mmt_iron_staff/head/base_head"
+						"mmt_iron_staff/head/base_head_material": "base_head/amethyst"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 970
+				}
+				id: "more_mod_tetra:modular_mmt_iron_staff"
+			}
+			id: "610741598ABB0016"
+			invisible: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "0C45646F9AD684C0"
+				type: "checkmark"
+			}]
+			x: 5.9d
+			y: 16.6d
+		}
+		{
+			dependencies: ["610741598ABB0016"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "a7a6c8d4-c053-5180-9c0f-1864c4d1fc77"
+						"mmt_iron_staff/core": "mmt_iron_staff/core/spell_core"
+						"mmt_iron_staff/core/spell_core_material": "spell_core/iron_spell_arcane_essence"
+						"mmt_iron_staff/handle": "mmt_iron_staff/handle/resonance_handle"
+						"mmt_iron_staff/handle/base_handle_material": "base_handle/oak"
+						"mmt_iron_staff/handle/resonance_handle_material": "resonance_handle/bone"
+						"mmt_iron_staff/head": "mmt_iron_staff/head/base_head"
+						"mmt_iron_staff/head/base_head_material": "base_head/amethyst"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 970
+				}
+				id: "more_mod_tetra:modular_mmt_iron_staff"
+			}
+			id: "1B75B62CA671A1FC"
+			invisible: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "7E076F76F0249CDF"
+				type: "checkmark"
+			}]
+			x: 4.73d
+			y: 19.3d
+		}
+		{
+			dependencies: ["610741598ABB0016"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "599a74fb-eac8-5827-8cf2-479c724ee764"
+						"mmt_iron_staff/core": "mmt_iron_staff/core/spell_core"
+						"mmt_iron_staff/core/spell_core_material": "spell_core/iron_spell_arcane_essence"
+						"mmt_iron_staff/handle": "mmt_iron_staff/handle/base_handle"
+						"mmt_iron_staff/handle/base_handle_material": "base_handle/bone"
+						"mmt_iron_staff/head": "mmt_iron_staff/head/base_head"
+						"mmt_iron_staff/head/base_head_material": "base_head/amethyst"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 970
+				}
+				id: "more_mod_tetra:modular_mmt_iron_staff"
+			}
+			id: "5FB6743F20736C8B"
+			invisible: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "0EAAF4BFCDF5C71A"
+				type: "checkmark"
+			}]
+			x: 7.08d
+			y: 19.3d
+		}
+		{
+			dependencies: ["610741598ABB0016"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "8e1519d6-7c68-578f-82ed-aae6e60930bf"
+						"mmt_iron_staff/core": "mmt_iron_staff/core/spell_core"
+						"mmt_iron_staff/core/spell_core_material": "spell_core/iron_spell_arcane_essence"
+						"mmt_iron_staff/handle": "mmt_iron_staff/handle/mana_handle"
+						"mmt_iron_staff/handle/base_handle_material": "base_handle/oak"
+						"mmt_iron_staff/handle/mana_handle_material": "mana_handle/bone"
+						"mmt_iron_staff/head": "mmt_iron_staff/head/base_head"
+						"mmt_iron_staff/head/base_head_material": "base_head/amethyst"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 970
+				}
+				id: "more_mod_tetra:modular_mmt_iron_staff"
+			}
+			id: "00951F65B81F623B"
+			invisible: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "274107CD39EC8BE7"
+				type: "checkmark"
+			}]
+			x: 4.73d
+			y: 21.4d
+		}
+		{
+			dependencies: ["614F0E01A8C91444"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "4d549fae-69a1-5efa-8044-8f3c3af5ef87"
+						"mmt_iron_staff/core": "mmt_iron_staff/core/spell_core"
+						"mmt_iron_staff/core/spell_core_material": "spell_core/iron_spell_arcane_essence"
+						"mmt_iron_staff/handle": "mmt_iron_staff/handle/base_handle"
+						"mmt_iron_staff/handle/base_handle_material": "base_handle/oak"
+						"mmt_iron_staff/head": "mmt_iron_staff/head/conjurers_head"
+						"mmt_iron_staff/head/base_head_material": "base_head/amethyst"
+						"mmt_iron_staff/head/conjurers_head_material": "conjurers_head/bone"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 210
+				}
+				id: "more_mod_tetra:modular_mmt_iron_staff"
+			}
+			id: "04CB876F2F392D4E"
+			invisible: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "75E4684F1AFBFC3C"
+				type: "checkmark"
+			}]
+			x: 13.4d
+			y: 16.6d
+		}
+		{
+			dependencies: ["04CB876F2F392D4E"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "cea3224a-0821-5d5d-9c08-c35965354b2f"
+						"mmt_iron_staff/core": "mmt_iron_staff/core/spell_core"
+						"mmt_iron_staff/core/spell_core_material": "spell_core/iron_spell_arcane_essence"
+						"mmt_iron_staff/handle": "mmt_iron_staff/handle/base_handle"
+						"mmt_iron_staff/handle/base_handle_material": "base_handle/oak"
+						"mmt_iron_staff/head": "mmt_iron_staff/head/conjurers_head"
+						"mmt_iron_staff/head/base_head_material": "base_head/amethyst"
+						"mmt_iron_staff/head/conjurers_head_material": "conjurers_head/bone"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 210
+				}
+				id: "more_mod_tetra:modular_mmt_iron_staff"
+			}
+			id: "3D43068462F0B430"
+			invisible: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "477EBD6F4CEEC503"
+				type: "checkmark"
+			}]
+			x: 12.22d
+			y: 19.3d
+		}
+		{
+			dependencies: ["04CB876F2F392D4E"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "1b6bfd27-d379-5938-9a44-25700ee29325"
+						"mmt_iron_staff/core": "mmt_iron_staff/core/spell_core"
+						"mmt_iron_staff/core/spell_core_material": "spell_core/iron_spell_arcane_essence"
+						"mmt_iron_staff/handle": "mmt_iron_staff/handle/base_handle"
+						"mmt_iron_staff/handle/base_handle_material": "base_handle/oak"
+						"mmt_iron_staff/head": "mmt_iron_staff/head/spell_head"
+						"mmt_iron_staff/head/base_head_material": "base_head/amethyst"
+						"mmt_iron_staff/head/spell_head_material": "spell_head/bone"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 210
+				}
+				id: "more_mod_tetra:modular_mmt_iron_staff"
+			}
+			id: "5774CF914D62E9B0"
+			invisible: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "4D3B7348566F5A76"
+				type: "checkmark"
+			}]
+			x: 14.58d
+			y: 19.3d
+		}
+		{
+			dependencies: ["04CB876F2F392D4E"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "afd6f2f1-cbf2-594a-a245-e6e87a88c610"
+						"mmt_iron_staff/core": "mmt_iron_staff/core/spell_core"
+						"mmt_iron_staff/core/spell_core_material": "spell_core/iron_spell_arcane_essence"
+						"mmt_iron_staff/handle": "mmt_iron_staff/handle/base_handle"
+						"mmt_iron_staff/handle/base_handle_material": "base_handle/oak"
+						"mmt_iron_staff/head": "mmt_iron_staff/head/base_head"
+						"mmt_iron_staff/head/base_head_material": "base_head/bone"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 210
+				}
+				id: "more_mod_tetra:modular_mmt_iron_staff"
+			}
+			id: "27DE94ADDA67C5DE"
+			invisible: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "2B8ACFDEB5E4CCD9"
+				type: "checkmark"
+			}]
+			x: 12.22d
+			y: 21.4d
+		}
+		{
+			dependencies: ["614F0E01A8C91444"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "ed17ffcf-4e36-556f-9858-565136e5ce78"
+						"mmt_iron_staff/core": "mmt_iron_staff/core/spell_core"
+						"mmt_iron_staff/core/spell_core_material": "spell_core/iron_spell_arcane_essence"
+						"mmt_iron_staff/handle": "mmt_iron_staff/handle/base_handle"
+						"mmt_iron_staff/handle/base_handle_material": "base_handle/oak"
+						"mmt_iron_staff/head": "mmt_iron_staff/head/base_head"
+						"mmt_iron_staff/head/base_head_material": "base_head/amethyst"
+						"mmt_iron_staff/inscription": "mmt_iron_staff/inscription/runes_inscription"
+						"mmt_iron_staff/inscription/runes_inscription_material": "runes_inscription/aqua_rune_socket"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 1222
+				}
+				id: "more_mod_tetra:modular_mmt_iron_staff"
+			}
+			id: "038E933716D9DB8B"
+			invisible: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "63CB9B2D55ED44F3"
+				type: "checkmark"
+			}]
+			x: 5.9d
+			y: 26.3d
+		}
+		{
+			dependencies: ["038E933716D9DB8B"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "d15a7d81-6b1f-560c-ad0f-2749dc40a002"
+						"mmt_iron_staff/core": "mmt_iron_staff/core/spell_core"
+						"mmt_iron_staff/core/spell_core_material": "spell_core/iron_spell_arcane_essence"
+						"mmt_iron_staff/handle": "mmt_iron_staff/handle/base_handle"
+						"mmt_iron_staff/handle/base_handle_material": "base_handle/oak"
+						"mmt_iron_staff/head": "mmt_iron_staff/head/base_head"
+						"mmt_iron_staff/head/base_head_material": "base_head/amethyst"
+						"mmt_iron_staff/inscription": "mmt_iron_staff/inscription/runes_inscription"
+						"mmt_iron_staff/inscription/runes_inscription_material": "runes_inscription/aqua_rune_socket"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 1222
+				}
+				id: "more_mod_tetra:modular_mmt_iron_staff"
+			}
+			id: "3C5C95196FC73CE1"
+			invisible: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "065AC5624D464657"
+				type: "checkmark"
+			}]
+			x: 4.73d
+			y: 29.0d
+		}
+		{
+			dependencies: ["038E933716D9DB8B"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "8456f982-b1f0-5759-b734-ed2b741a50bb"
+						"mmt_iron_staff/core": "mmt_iron_staff/core/spell_core"
+						"mmt_iron_staff/core/spell_core_material": "spell_core/iron_spell_arcane_essence"
+						"mmt_iron_staff/handle": "mmt_iron_staff/handle/base_handle"
+						"mmt_iron_staff/handle/base_handle_material": "base_handle/oak"
+						"mmt_iron_staff/head": "mmt_iron_staff/head/base_head"
+						"mmt_iron_staff/head/base_head_material": "base_head/amethyst"
+						"mmt_iron_staff/inscription": "mmt_iron_staff/inscription/materials_inscription"
+						"mmt_iron_staff/inscription/materials_inscription_material": "materials_inscription/bone"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 1177
+				}
+				id: "more_mod_tetra:modular_mmt_iron_staff"
+			}
+			id: "3644E71B1250AE65"
+			invisible: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "40DAD6BDF37278DA"
+				type: "checkmark"
+			}]
+			x: 7.08d
+			y: 29.0d
+		}
+		{
+			dependencies: ["614F0E01A8C91444"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "95fadd08-faae-540c-868d-93eeae0cb3b4"
+						"mmt_iron_staff/core": "mmt_iron_staff/core/spell_core"
+						"mmt_iron_staff/core/spell_core_material": "spell_core/iron_spell_arcane_essence"
+						"mmt_iron_staff/crystals": "mmt_iron_staff/crystals/staff_socket"
+						"mmt_iron_staff/crystals/staff_socket_material": "staff_socket/abyssal_core"
+						"mmt_iron_staff/handle": "mmt_iron_staff/handle/base_handle"
+						"mmt_iron_staff/handle/base_handle_material": "base_handle/oak"
+						"mmt_iron_staff/head": "mmt_iron_staff/head/base_head"
+						"mmt_iron_staff/head/base_head_material": "base_head/amethyst"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 940
+				}
+				id: "more_mod_tetra:modular_mmt_iron_staff"
+			}
+			id: "6A427B480484384E"
+			invisible: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "4C7AC4AB18C82D82"
+				type: "checkmark"
+			}]
+			x: 13.4d
+			y: 26.3d
+		}
+		{
+			dependencies: ["6A427B480484384E"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "98d4d471-9b62-5485-b7eb-5282a19cdb9d"
+						"mmt_iron_staff/core": "mmt_iron_staff/core/spell_core"
+						"mmt_iron_staff/core/spell_core_material": "spell_core/iron_spell_arcane_essence"
+						"mmt_iron_staff/crystals": "mmt_iron_staff/crystals/staff_socket"
+						"mmt_iron_staff/crystals/staff_socket_material": "staff_socket/abyssal_core"
+						"mmt_iron_staff/handle": "mmt_iron_staff/handle/base_handle"
+						"mmt_iron_staff/handle/base_handle_material": "base_handle/oak"
+						"mmt_iron_staff/head": "mmt_iron_staff/head/base_head"
+						"mmt_iron_staff/head/base_head_material": "base_head/amethyst"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 940
+				}
+				id: "more_mod_tetra:modular_mmt_iron_staff"
+			}
+			id: "355F268A3037A14B"
+			invisible: true
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "1A5FD686EE7C39A5"
+				type: "checkmark"
+			}]
+			x: 13.4d
+			y: 29.0d
+		}
+		{
+			dependencies: ["2BCC8F3DFE001719"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "f6caf6cc-e211-518b-be3d-6bda9019b64a"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/more_mod_tetra/mmt_twin_blade"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/more_mod_tetra/mmt_twin_blade_material": "mmt_twin_blade/oak"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 57
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "0DDD3CC9D5CF72B4"
+			quest_enhance_disable_scroll_paging: false
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				id: "6C3E8D411DE2DB35"
+				type: "checkmark"
+			}]
+			x: -20.58d
+			y: -13.8d
+		}
+		{
+			dependencies: ["0DDD3CC9D5CF72B4"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "1076fa42-bff1-5332-8156-73ab033c0f93"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/more_mod_tetra/mmt_twin_blade"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/more_mod_tetra/mmt_twin_blade_material": "mmt_twin_blade/oak"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 57
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "0224BE2CE5FCE22A"
+			quest_enhance_disable_scroll_paging: false
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				id: "7D73DB22E1D42AD7"
+				type: "checkmark"
+			}]
+			x: -23.08d
+			y: -13.8d
+		}
+		{
+			dependencies: ["0224BE2CE5FCE22A"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "28b4a81d-949d-5904-9928-6fa41a0efb64"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/more_mod_tetra/mmt_twin_blade"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/more_mod_tetra/mmt_twin_blade_material": "mmt_twin_blade/oak"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 57
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "6E93AA504FC9FD63"
+			quest_enhance_disable_scroll_paging: false
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				id: "4BD01161F028DCBB"
+				type: "checkmark"
+			}]
+			x: -20.58d
+			y: -16.3d
+		}
+		{
+			dependencies: ["6E93AA504FC9FD63"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "f3099ab8-70ba-50fa-a35c-920f42d3aef3"
+						"sword/basic_blade_material": "basic_blade/tin"
+						"sword/basic_hilt_material": "basic_hilt/stick"
+						"sword/blade": "sword/more_mod_tetra/mmt_twin_blade"
+						"sword/decorative_pommel_material": "decorative_pommel/tin"
+						"sword/guard": "sword/makeshift_guard"
+						"sword/hilt": "sword/basic_hilt"
+						"sword/makeshift_guard_material": "makeshift_guard/tin"
+						"sword/more_mod_tetra/mmt_twin_blade_material": "mmt_twin_blade/oak"
+						"sword/pommel": "sword/decorative_pommel"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 57
+					"minecraft:tool": {
+						damage_per_block: 2
+						rules: [
+							{
+								blocks: "#minecraft:sword_efficient"
+								speed: 5.0f
+							}
+							{
+								blocks: "#tetra:sword_very_efficient"
+								speed: 50.0f
+							}
+							{
+								blocks: "#tetra:sword_instamine"
+								speed: 30.0f
+							}
+						]
+					}
+				}
+				id: "tetra:modular_sword"
+			}
+			id: "4099008596F32C52"
+			quest_enhance_disable_scroll_paging: false
+			shape: "pentagon"
+			size: 1.75d
+			tasks: [{
+				id: "53EAC53A21D4EE91"
+				type: "checkmark"
+			}]
+			x: -23.08d
+			y: -16.3d
+		}
+		{
+			dependencies: ["3EA3AB106E6F998E"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"double/basic_hammer_left_material": "basic_hammer/iceandfire_fire_dragonsteel"
+						"double/basic_hammer_material": "basic_hammer/iron"
+						"double/basic_hammer_right_material": "basic_hammer/iceandfire_fire_dragonsteel"
+						"double/basic_handle_material": "basic_handle/stick"
+						"double/handle": "double/basic_handle"
+						"double/head_left": "double/basic_hammer_left"
+						"double/head_right": "double/basic_hammer_right"
+						id: "8f24b411-7b40-583f-86c3-eb547700e0d5"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 217
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/hammer"
+							correct_for_drops: 1b
+							speed: 8.333f
+						}]
+					}
+				}
+				id: "tetra:modular_double"
+			}
+			id: "2832C4A43B0CF7A7"
+			quest_enhance_disable_scroll_paging: false
+			shape: "octagon"
+			size: 1.75d
+			tasks: [{
+				id: "69817A327D226099"
+				type: "checkmark"
+			}]
+			x: -17.3d
+			y: 21.0d
+		}
+		{
+			dependencies: ["3EA3AB106E6F998E"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"double/basic_hammer_left_material": "basic_hammer/end_dragon_ingot"
+						"double/basic_hammer_material": "basic_hammer/iron"
+						"double/basic_hammer_right_material": "basic_hammer/end_dragon_ingot"
+						"double/basic_handle_material": "basic_handle/stick"
+						"double/handle": "double/basic_handle"
+						"double/head_left": "double/basic_hammer_left"
+						"double/head_right": "double/basic_hammer_right"
+						id: "969eff99-c1d4-53f8-9aba-815d3bcca8b8"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 2219
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/hammer"
+							correct_for_drops: 1b
+							speed: 24.998999f
+						}]
+					}
+				}
+				id: "tetra:modular_double"
+			}
+			id: "79CF36DF5E276A20"
+			quest_enhance_disable_scroll_paging: false
+			shape: "octagon"
+			size: 1.75d
+			tasks: [{
+				id: "6976042891A8D84A"
+				type: "checkmark"
+			}]
+			x: -17.3d
+			y: 23.5d
+		}
+		{
+			dependencies: ["3EA3AB106E6F998E"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"double/basic_hammer_left_material": "basic_hammer/dreadsteel_ingot"
+						"double/basic_hammer_material": "basic_hammer/iron"
+						"double/basic_hammer_right_material": "basic_hammer/dreadsteel_ingot"
+						"double/basic_handle_material": "basic_handle/stick"
+						"double/handle": "double/basic_handle"
+						"double/head_left": "double/basic_hammer_left"
+						"double/head_right": "double/basic_hammer_right"
+						id: "ba972fac-f45d-5d77-92ef-627169a76cae"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 1999
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/hammer"
+							correct_for_drops: 1b
+							speed: 22.915749f
+						}]
+					}
+				}
+				id: "tetra:modular_double"
+			}
+			id: "5BF31F11A0167554"
+			quest_enhance_disable_scroll_paging: false
+			shape: "octagon"
+			size: 1.75d
+			tasks: [{
+				id: "211B75160FD59760"
+				type: "checkmark"
+			}]
+			x: -17.3d
+			y: 26.0d
+		}
+	]
+}

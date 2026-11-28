@@ -1,0 +1,13 @@
+name = "Fruits Delight 1.2.14"
+filename = "[果园乐事] fruitsdelight-1.2.14.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9e13ddd63337a180c6e69c0b3c7e622f1d27c71a"
+url = "https://cdn.modrinth.com/data/g6sbyCTu/versions/TWbuEFZt/fruitsdelight-1.2.14.jar"
+
+[update]
+[update.modrinth]
+mod-id = "g6sbyCTu"
+version = "TWbuEFZt"

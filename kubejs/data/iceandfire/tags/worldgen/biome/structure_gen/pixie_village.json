@@ -1,0 +1,11 @@
+{
+    "replace":  false,
+    "values":  [
+                   "terralith:siberian_taiga",
+                   "terralith:skylands_autumn",
+                   "terralith:skylands_spring",
+                   "terralith:skylands_summer",
+                   "terralith:skylands_winter",
+                   "terralith:mirage_isles"
+               ]
+}

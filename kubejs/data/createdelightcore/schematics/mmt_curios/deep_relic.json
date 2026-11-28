@@ -1,0 +1,19 @@
+{
+  "slots": ["mmt_totem_of_undying/totem_shell"],
+  "materialSlotCount": 1,
+  "requirement": {
+    "type": "tetra:locked",
+    "key": "tetra:mmt_curios/deep_relic"
+  },
+  "displayType": "major",
+  "glyph": { "textureX": 176, "textureY": 48 },
+  "outcomes": [
+    {
+      "materials": ["tetra:metal/"],
+      "countFactor": 1,
+      "moduleKey": "mmt_totem_of_undying/totem_shell/starter_shell",
+      "moduleVariant": "starter_shell/"
+    }
+  ],
+  "replace": true
+}

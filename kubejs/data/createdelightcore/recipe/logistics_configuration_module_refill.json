@@ -1,0 +1,17 @@
+{
+    "module":  {
+                   "id":  "createdelightcore:logistics_configuration_module",
+                   "count":  1
+               },
+    "category":  "misc",
+    "ingredients":  [
+                        {
+                            "count":  1,
+                            "ingredient":  {
+                                               "item":  "createdelightcore:logic_component"
+                                           }
+                        }
+                    ],
+    "charge":  4,
+    "type":  "createdelightcore:configuration_module_refill"
+}

@@ -1,0 +1,2 @@
+// Compost colors for gtbcs_spell_lib. You may add your own colors, change existing ones, or remove colors that aren't needed.
+treasure_pouch, #c56c3d

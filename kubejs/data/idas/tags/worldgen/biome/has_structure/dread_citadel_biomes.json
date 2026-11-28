@@ -1,0 +1,9 @@
+{
+  "replace": true,
+  "values": [
+    "northstar:europan_ice_plains",
+    "northstar:europan_ridge_fields",
+    "northstar:lunar_ice_caves",
+    "northstar:lunar_crater_fields"
+  ]
+}

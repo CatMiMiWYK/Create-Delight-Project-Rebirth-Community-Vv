@@ -1,0 +1,904 @@
+{
+	autofocus_id: "5461F9F4E4ECC010"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "deep_seas"
+	group: "2E6B2B8E3C21755E"
+	icon: {
+		components: {
+			"ftbquests:missing_item": "create_high_seas:seaglide"
+		}
+		id: "ftbquests:missing_item"
+	}
+	id: "6DFAE0EC8BE6B3E0"
+	images: [ ]
+	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "create_high_seas:seaglide"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "5461F9F4E4ECC010"
+			quest_enhance_disable_scroll_paging: false
+			size: 2.0d
+			tasks: [{
+				id: "61C3BF370A460C74"
+				type: "checkmark"
+			}]
+			x: -4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5461F9F4E4ECC010"]
+			id: "7B72AF1FFC86706C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 5
+					id: "5621545400D8A87B"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "38A6BEF38CEF46B8"
+					type: "xp"
+					xp: 13
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					count: 20L
+					id: "68DD6FE601280760"
+					item: { count: 1, id: "minecraft:copper_ingot" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "03EFEEE00243DB0C"
+					item: { count: 1, id: "create:propeller" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "77C6A5A9BCC8FA6C"
+					item: { count: 1, id: "create:transmitter" }
+					type: "item"
+				}
+			]
+			x: -6.0d
+			y: 5.25d
+		}
+		{
+			dependencies: ["5461F9F4E4ECC010"]
+			id: "53F0FFB3CD869E3B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 5
+					id: "26A6C86BCE73BBE5"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2E1F6F0111E6F181"
+					type: "xp"
+					xp: 13
+				}
+			]
+			size: 1.5d
+			tasks: [
+				{
+					count: 20L
+					id: "1C0CD4F855C8657D"
+					item: { count: 1, id: "minecraft:iron_ingot" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "3060C6C7C15E698D"
+					item: { count: 1, id: "create:industrial_iron_block" }
+					type: "item"
+				}
+			]
+			x: -0.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5461F9F4E4ECC010"]
+			id: "5601A904C9704DB6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5B5644ED10FC4024"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "54DB45B1FD6F49EA"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "6FB28179DC6C0FCE"
+				item: { count: 1, id: "minecraft:kelp" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5461F9F4E4ECC010"]
+			id: "69168E7AFBE372B1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "2A610B599DA24407"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4A12F698EFA72BA9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "13D8DF201DEC9C9A"
+				item: { components: { "ftbfiltersystem:filter": "or(item_tag(minecraft:wool))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["69168E7AFBE372B1"]
+			id: "6223E9003438A8BC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "584EC7D8BD964579"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5B38BC3167DE4D5F"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "12609096F861C66C"
+				item: { count: 1, id: "create:white_sail" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6223E9003438A8BC"]
+			id: "62FB04945BC4378A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "04646CDC2FB44DD3"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2242378A73714FAA"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "4250DDB3C2E5E487"
+				item: { components: { "ftbquests:missing_item": "create_high_seas:white_sail" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["62FB04945BC4378A"]
+			id: "517270AC2E2ADA48"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "68AD769A545E4EE5"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2AD8D4595E784012"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "03E1397DF76D0386"
+				item: { components: { "ftbquests:missing_item": "create_high_seas:rudder" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["69168E7AFBE372B1"]
+			id: "0F5E86B547B48867"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "1233E12A648B41D1"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "22BA6FDF7D5440A2"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "4D9454A4D9ED3E45"
+				item: { components: { "ftbquests:missing_item": "create_high_seas:buoy" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5601A904C9704DB6"]
+			id: "111FD898528ECCCE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "54B7828BB0C8FDB0"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7EA483B9A95646AA"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "75236C84B026DAE9"
+				item: { components: { "ftbquests:missing_item": "create_submarine:phycological_membrane" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["111FD898528ECCCE"]
+			id: "164C8EC1BF603C9B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "640FD36DF2993E6B"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "30BC58DCC9174728"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "66A2129DEFEFD605"
+				item: { components: { "ftbquests:missing_item": "create_submarine:floater" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7B72AF1FFC86706C"]
+			id: "399D7FC7DAB158CB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "39300F92413907DD"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "730C5EAEEAF045F0"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "3FCD1DDDA16152AC"
+				item: { components: { "ftbquests:missing_item": "create_submarine:copper_pressurizer" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7B72AF1FFC86706C"]
+			id: "47FDCE0BF02E7DCC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "101E27868E605E57"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "248A317406B44C00"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "01A2370D248FA7A0"
+				item: { components: { "ftbquests:missing_item": "create_submarine:sonar" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7B72AF1FFC86706C"]
+			id: "568131A35D501C97"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "1F0C27B3719147DB"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7EE76BD36C0B4D35"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "3C8F02972A751B5F"
+				item: { components: { "ftbquests:missing_item": "create_submarine:electrolyzer" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7B72AF1FFC86706C"]
+			id: "19CB7A087C24B09A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "31321DC2DA784984"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "28D456BB010D4C01"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "2588F0B545B74537"
+				item: { components: { "ftbquests:missing_item": "create_submarine:water_thruster" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7B72AF1FFC86706C"]
+			id: "4ADE1C65562EAB86"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "1C6F1B08DA044624"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2483C1CDF2C7D43D"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "4DCC2C7AC534EB65"
+				item: { components: { "ftbquests:missing_item": "create_submarine:pump_controller" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7B72AF1FFC86706C"]
+			id: "328D317F37CCBD91"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "7709AE948FC44734"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0406D5C107316D3A"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "1A1C875847D015F9"
+				item: { components: { "ftbquests:missing_item": "create_submarine:ballast_vent" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7B72AF1FFC86706C"]
+			id: "1286BB038AAADA20"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "1668A4455348A2C8"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5193991AA2334F84"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "775EDA89280D1783"
+				item: { components: { "ftbquests:missing_item": "create_submarine:oxygene_diffuser" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7B72AF1FFC86706C"]
+			id: "2994E034288648F3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "12C8A38C0B9F4CF0"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "56E500E38F84CC99"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "0B9245F4BC57AA64"
+				item: { components: { "ftbquests:missing_item": "create_high_seas:wind_vane" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7B72AF1FFC86706C"]
+			id: "2CAF0F3808E060D7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "16EA06648C164FE4"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5770387D1E12F983"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "2ADA9F6389ED4F2C"
+				item: { components: { "ftbquests:missing_item": "create_high_seas:seaglide" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["7B72AF1FFC86706C"]
+			id: "206DECF517B38789"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "2DC35F63F4B141E3"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6BAAE4561FA74E77"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "1D40A663BF046E21"
+				item: { components: { "ftbquests:missing_item": "create_submarine:command_sub" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["568131A35D501C97"]
+			id: "14C41452C7259BC8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5BCD8BEDD4F4481C"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "112D4C965F774613"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "3D19108D933C6DE2"
+				item: { components: { "ftbquests:missing_item": "create_submarine:oxygen_bucket" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["53F0FFB3CD869E3B"]
+			id: "1C5D9860BE053E81"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "50890F4075DE42E3"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "583688009CDB4F6D"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "4C570D8CE3740313"
+				item: { components: { "ftbquests:missing_item": "create_submarine:ballast_tank" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["53F0FFB3CD869E3B"]
+			id: "05E7A5FEE8F9A243"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "1D2616C248BE4B7E"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "578CA8E343BB4058"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "2BB7EC4568FA062B"
+				item: { components: { "ftbquests:missing_item": "create_submarine:barometer" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["53F0FFB3CD869E3B"]
+			id: "36DBAC5A372A36C0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "16414599AC45BE2E"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4E053F837D64400B"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "13079A21FB881CB1"
+				item: { components: { "ftbquests:missing_item": "create_high_seas:boat_engine" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["53F0FFB3CD869E3B"]
+			id: "4008C999C73A443F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "1923569DDA525688"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7A93B70B646AA17C"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "4446C93EEB681ED1"
+				item: { components: { "ftbquests:missing_item": "create_submarine:steel_cable" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["53F0FFB3CD869E3B"]
+			id: "7F8ACF518FBE3B7D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "427044F8A23B4AC0"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "05A34765CDBC4412"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "086A921D5657FCD1"
+				item: { components: { "ftbquests:missing_item": "create_submarine:industrial_alarm" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["53F0FFB3CD869E3B"]
+			id: "45CE3717254FEE5C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "561429E8DC4A4A47"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7EF7478DC3B3802A"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "2BD3859C9428AD1A"
+				item: { components: { "ftbquests:missing_item": "create_submarine:arresting_hook" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["53F0FFB3CD869E3B"]
+			id: "1CDB61F433E4B3B8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "3848E3780592D40B"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "1B17E3D767DFB2DB"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "43CD7A695C8F3D6B"
+				item: { components: { "ftbquests:missing_item": "create_submarine:iron_pressurizer" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["53F0FFB3CD869E3B"]
+			id: "6A6D50094E012DDA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "53E21CDFB0854AB2"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4B397ECC46BDFEF8"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "07CD187DAD6479DC"
+				item: { components: { "ftbquests:missing_item": "create_submarine:pulley" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["53F0FFB3CD869E3B"]
+			id: "3D66BCAA0B5CBE9A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "121AB55E6CFC4F1E"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2230C45482A64870"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "72893F3312F43CE3"
+				item: { components: { "ftbquests:missing_item": "create_submarine:underwater_mine" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["53F0FFB3CD869E3B"]
+			id: "3D6D208E3BA67847"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "35C8834F61AF048B"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "46FC75E3BC3E47F0"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "2A8FB43DC302EB50"
+				item: { components: { "ftbquests:missing_item": "create_submarine:submarine_propeller" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 5.0d
+		}
+	]
+}

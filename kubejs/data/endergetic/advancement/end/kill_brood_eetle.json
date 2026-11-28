@@ -1,0 +1,40 @@
+{
+    "criteria":  {
+                     "killed_brood_eetle":  {
+                                                "trigger":  "minecraft:player_killed_entity",
+                                                "conditions":  {
+                                                                   "entity":  [
+                                                                                  {
+                                                                                      "condition":  "minecraft:entity_properties",
+                                                                                      "entity":  "this",
+                                                                                      "predicate":  {
+                                                                                                        "type":  "endergetic:brood_eetle"
+                                                                                                    }
+                                                                                  }
+                                                                              ]
+                                                               }
+                                            }
+                 },
+    "parent":  "endergetic:end/find_eetle_nest",
+    "sends_telemetry_event":  true,
+    "display":  {
+                    "announce_to_chat":  true,
+                    "description":  {
+                                        "translate":  "advancements.endergetic.end.kill_brood_eetle.description"
+                                    },
+                    "icon":  {
+                                 "item":  "endergetic:eetle_egg"
+                             },
+                    "show_toast":  true,
+                    "frame":  "task",
+                    "title":  {
+                                  "translate":  "advancements.endergetic.end.kill_brood_eetle.title"
+                              },
+                    "hidden":  true
+                },
+    "requirements":  [
+                         [
+                             "killed_brood_eetle"
+                         ]
+                     ]
+}

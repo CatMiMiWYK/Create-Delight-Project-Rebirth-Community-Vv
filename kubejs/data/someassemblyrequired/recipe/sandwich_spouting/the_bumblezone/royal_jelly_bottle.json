@@ -1,0 +1,20 @@
+{
+    "fluid":  {
+                  "amount":  250,
+                  "id":  "the_bumblezone:royal_jelly_fluid_still",
+                  "nbt":  {
+
+                          }
+              },
+    "result":  {
+                   "id":  "the_bumblezone:royal_jelly_bottle",
+                   "count":  1
+               },
+    "neoforge:conditions":  [
+                                {
+                                    "modid":  "the_bumblezone",
+                                    "type":  "neoforge:mod_loaded"
+                                }
+                            ],
+    "type":  "someassemblyrequired:sandwich_spouting"
+}

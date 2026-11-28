@@ -1,0 +1,33 @@
+{
+    "experience":  0,
+    "container":  {
+                      "id":  "minecraft:bowl",
+                      "count":  1
+                  },
+    "type":  "farmersdelight:cooking",
+    "cookingtime":  200,
+    "ingredients":  [
+                        {
+                            "item":  "minecraft:beef"
+                        },
+                        {
+                            "item":  "minecraft:beef"
+                        },
+                        {
+                            "tag":  "c:pasta"
+                        },
+                        {
+                            "tag":  "c:vegetables/carrot"
+                        },
+                        {
+                            "tag":  "c:crops/cabbage"
+                        },
+                        {
+                            "tag":  "c:vegetables/onion"
+                        }
+                    ],
+    "result":  {
+                   "id":  "casualness_delight:beef_noodles",
+                   "count":  1
+               }
+}

@@ -1,0 +1,19 @@
+{
+  "slots": ["mmt_white_bag/white"],
+  "materialSlotCount": 1,
+  "requirement": {
+    "type": "tetra:locked",
+    "key": "tetra:mmt_curios/ancient_purification"
+  },
+  "displayType": "major",
+  "glyph": { "textureX": 176, "textureY": 48 },
+  "outcomes": [
+    {
+      "materials": ["tetra:metal/"],
+      "countFactor": 1,
+      "moduleKey": "mmt_white_bag/white/starter_core",
+      "moduleVariant": "starter_core/"
+    }
+  ],
+  "replace": true
+}

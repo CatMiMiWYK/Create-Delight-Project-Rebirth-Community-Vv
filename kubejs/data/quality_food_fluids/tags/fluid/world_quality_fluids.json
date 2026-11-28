@@ -1,0 +1,12 @@
+{
+    "replace":  false,
+    "values":  [
+                   "createdelightcore:soya_milk",
+                   "createdelightcore:cake_batter",
+                   "createdelightcore:red_velvet_cake_batter",
+                   "createdelightcore:egg_yolk",
+                   "createdelightcore:artificial_egg_yolk",
+                   "createdelightcore:egg_tart_fluid",
+                   "ratatouille:cocoa_liquor"
+               ]
+}

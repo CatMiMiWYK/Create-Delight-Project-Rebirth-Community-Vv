@@ -1,0 +1,11 @@
+{
+  "item.createdelight.adzuki_beans_seed": "红豆",
+  "item.createdelight.order_seal": "订单印章",
+  "tooltip.createdelight.order_seal.empty": "§8未写入方向的空白印章。",
+  "tooltip.createdelight.order_seal.use": "§7右键副手中的订单草稿, 为它加入这个方向。",
+  "tooltip.createdelight.order_seal.customer": "§8更容易生成对应顾客的订单。",
+  "tooltip.createdelight.order_seal.category": "§8更容易生成对应菜单的订单。",
+  "item.createdelight.orbital_telemetry_scanner": "轨道遥测扫描仪",
+  "tooltip.createdelight.orbital_telemetry_scanner.1": "§7在§b地球轨道§7中使用，扫描极远处的异常信号。",
+  "tooltip.createdelight.orbital_telemetry_scanner.2": "§7背包中必须携带星图；首次扫描会记录破损空间站航点。"
+}

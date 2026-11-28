@@ -1,0 +1,4 @@
+// Compost colors for createfactorycontroller. You may add your own colors, change existing ones, or remove colors that aren't needed.
+arithmetic_tube, #dc96e6
+arrangement_marker, #ffffff
+cut_amethyst, #fecdff

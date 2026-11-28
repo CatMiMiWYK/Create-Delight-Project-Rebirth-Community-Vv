@@ -1,0 +1,2 @@
+#Show experimental helicopter blocks in the Aviation creative tab. They remain available through creative search and commands. Requires a game restart.
+showHelicopterBlocks = false

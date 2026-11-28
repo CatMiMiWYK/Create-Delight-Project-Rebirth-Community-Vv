@@ -1,0 +1,13 @@
+name = "Kaleidoscope Doll Workshop 1.0.5-neoforge+mc1.21.1"
+filename = "kaleidoscope_doll_workshop-1.0.5-neoforge+mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c7fbfd2b1d0201c0fd6ce5a481a53f30cad9f34a"
+url = "https://cdn.modrinth.com/data/a0N5leR0/versions/t7QGFnLx/kaleidoscope_doll_workshop-1.0.5-neoforge%2Bmc1.21.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "a0N5leR0"
+version = "t7QGFnLx"

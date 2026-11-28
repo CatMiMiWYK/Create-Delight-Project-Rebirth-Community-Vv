@@ -1,0 +1,1954 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mekanism_immersive_engineering"
+	group: "2AE14E0833C525A3"
+	icon: {
+		components: {
+			"ftbquests:missing_item": "mekanism:enrichment_chamber"
+		}
+		id: "ftbquests:missing_item"
+	}
+	id: "749E008A7669D9FF"
+	images: [ ]
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [{
+		dependency: "q:1159258dd35696a2"
+		reveal_on_hover: 0b
+		source: "q:528c31412198064a"
+	}]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:enrichment_chamber"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "61CB3C65B19F610D"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 2.5d
+			tasks: [{
+				id: "2B0F41B0E206B1B6"
+				type: "checkmark"
+			}]
+			x: -23.75d
+			y: -26.25d
+		}
+		{
+			dependencies: ["61CB3C65B19F610D"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:raw_osmium"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "7A3970946A36F968"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6E0624AEB4D0688C"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "6C00EEDF3F25D2D1"
+				item: { components: { "ftbquests:missing_item": "mekanism:raw_osmium" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -21.0d
+			y: -26.25d
+		}
+		{
+			dependencies: ["7A3970946A36F968"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:ingot_osmium"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "6CA3D9D1E07EE470"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "288BA55AD0477B51"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "54D2A38B92466348"
+				item: { components: { "ftbquests:missing_item": "mekanism:ingot_osmium" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -18.375d
+			y: -26.25d
+		}
+		{
+			dependencies: ["6CA3D9D1E07EE470"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:metallurgic_infuser"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "3583CEA1E0AA9812"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "312F66639B3901A5"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "5CC7930206C9CC15"
+				item: { components: { "ftbquests:missing_item": "mekanism:metallurgic_infuser" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -15.75d
+			y: -26.25d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:ingot_steel"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "23F5D60A16585337"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "01D55ED8145FA94D"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "6F5DD510FA3B4D79"
+				item: { components: { "ftbquests:missing_item": "mekanism:ingot_steel" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -18.375d
+			y: -24.5d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:steel_casing"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "30331D28E4E86CD3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "31CF2C4A7D3F1140"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "63B31466C3D0A1E0"
+				item: { components: { "ftbquests:missing_item": "mekanism:steel_casing" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -21.0d
+		}
+		{
+			dependencies: ["30331D28E4E86CD3"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:enrichment_chamber"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "0460EF21B64CBD7E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "485C59302C426A76"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "1161AF687416167C"
+				item: { components: { "ftbquests:missing_item": "mekanism:enrichment_chamber" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -9.625d
+			y: -21.0d
+		}
+		{
+			dependencies: ["0460EF21B64CBD7E"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:crusher"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "607BA84B0857028D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0A17C6813F35C3A8"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "2EB1407B5AC73CB4"
+				item: { components: { "ftbquests:missing_item": "mekanism:crusher" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -14.0d
+			y: -22.75d
+		}
+		{
+			dependencies: ["607BA84B0857028D"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:purification_chamber"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "1DBA702C450D987F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4649956F108C5361"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "626467A24596ED5C"
+				item: { components: { "ftbquests:missing_item": "mekanism:purification_chamber" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -9.625d
+			y: -22.75d
+		}
+		{
+			dependencies: ["1DBA702C450D987F"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:chemical_injection_chamber"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "2EEB0CA8C1CCC593"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3F945B90C9AABF93"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "3656253D2DCEAAD9"
+				item: { components: { "ftbquests:missing_item": "mekanism:chemical_injection_chamber" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -5.25d
+			y: -22.75d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:chemical_oxidizer"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "78BB4582B762C82F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4F41CE21D1D5D3C0"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "79CCA5A75884CBA3"
+				item: { components: { "ftbquests:missing_item": "mekanism:chemical_oxidizer" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -22.75d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:chemical_dissolution_chamber"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "46EA807E07619A88"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7CBC22D3149BB8EB"
+				item: {
+					count: 1
+					id: "createdelightcore:iron_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "14ACDCE13464786E"
+				item: { components: { "ftbquests:missing_item": "mekanism:chemical_dissolution_chamber" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -28.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:chemical_washer"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "758B61F678F2D34A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5FD95A8752C5AFBB"
+				item: {
+					count: 1
+					id: "createdelightcore:iron_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "5C121D9BC6FE784D"
+				item: { components: { "ftbquests:missing_item": "mekanism:chemical_washer" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -26.25d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:chemical_crystallizer"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "2016C6B8323B82FD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "43BC13667E6A58CE"
+				item: {
+					count: 1
+					id: "createdelightcore:iron_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "222B3A3F96C5AC24"
+				item: { components: { "ftbquests:missing_item": "mekanism:chemical_crystallizer" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -9.625d
+			y: -24.5d
+		}
+		{
+			dependencies: ["2016C6B8323B82FD"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:electrolytic_separator"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "38DACD94F3C39A45"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5E627D032A737C64"
+				item: {
+					count: 1
+					id: "createdelightcore:iron_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "2F3BAF63FEE2A973"
+				item: { components: { "ftbquests:missing_item": "mekanism:electrolytic_separator" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -5.25d
+			y: -24.5d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:pressurized_reaction_chamber"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "68C121C6FED841DA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "41419502E35EC323"
+				item: {
+					count: 1
+					id: "createdelightcore:iron_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "287DCF734FC12C1D"
+				item: { components: { "ftbquests:missing_item": "mekanism:pressurized_reaction_chamber" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -24.5d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:thermal_evaporation_controller"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "3238B4E9CC740D38"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7331D08F5D3985B0"
+				item: {
+					count: 1
+					id: "createdelightcore:iron_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "633880EA8445D3F7"
+				item: { components: { "ftbquests:missing_item": "mekanism:thermal_evaporation_controller" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -13.125d
+			y: -31.5d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:digital_miner"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "025ADD9102688A44"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0EA538DA339EEBC0"
+				item: {
+					count: 1
+					id: "createdelightcore:iron_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "6C912E3392937BF6"
+				item: { components: { "ftbquests:missing_item": "mekanism:digital_miner" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -2.625d
+			y: -26.25d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:electric_pump"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "6D618220B6FE16E9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6618E8273B63B64C"
+				item: {
+					count: 1
+					id: "createdelightcore:iron_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "38F767A6FD6038FF"
+				item: { components: { "ftbquests:missing_item": "mekanism:electric_pump" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -9.625d
+			y: -26.25d
+		}
+		{
+			dependencies: ["6D618220B6FE16E9"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:precision_sawmill"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "1281675AC67356DC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3D2F73F7F71DD221"
+				item: {
+					count: 1
+					id: "createdelightcore:iron_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "43DA88965F121D54"
+				item: { components: { "ftbquests:missing_item": "mekanism:precision_sawmill" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -5.25d
+			y: -26.25d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:osmium_compressor"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "4F9A9AB2FEC6846D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5A5A40AB006331B9"
+				item: {
+					count: 1
+					id: "createdelightcore:iron_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "2042769109EE2B8F"
+				item: { components: { "ftbquests:missing_item": "mekanism:osmium_compressor" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -13.125d
+			y: -28.0d
+		}
+		{
+			dependencies: ["4F9A9AB2FEC6846D"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:formulaic_assemblicator"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "58EFE771F55AC8B8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "60E79899E0DC8B2A"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "763940848E31C887"
+				type: "checkmark"
+			}]
+			x: -15.75d
+			y: -28.0d
+		}
+		{
+			dependencies: ["58EFE771F55AC8B8"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:isotopic_centrifuge"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "3B152958BD911F70"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6517DBD2FAEFFA3B"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "6C08D54769037991"
+				item: { components: { "ftbquests:missing_item": "mekanism:isotopic_centrifuge" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -18.375d
+			y: -28.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:basic_universal_cable"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "349AE56E573CB162"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "39D2E2E388E3B460"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "3675BB57DB9B6BE0"
+				item: { components: { "ftbquests:missing_item": "mekanism:basic_universal_cable" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -9.625d
+			y: -28.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:basic_mechanical_pipe"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "586908A3FE99FAD8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "312BBBC9579E5CD9"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "420FE7B67FB08E69"
+				item: { components: { "ftbquests:missing_item": "mekanism:basic_mechanical_pipe" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -5.25d
+			y: -28.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:basic_energy_cube"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "6292355830318774"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "529222E0196892C3"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "2AA4CF201101951D"
+				item: { components: { "ftbquests:missing_item": "mekanism:basic_energy_cube" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -29.75d
+		}
+		{
+			dependencies: ["6292355830318774"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:upgrade_speed"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "0C32A84A99FFAD43"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "36970367DBC5989D"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "4BB7267B7813B707"
+				item: { components: { "ftbquests:missing_item": "mekanism:upgrade_speed" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -18.375d
+			y: -29.75d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:jetpack"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "16BE79F6E076533A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2D3A8781539044BB"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "1F61238D60C0CD97"
+				item: { components: { "ftbquests:missing_item": "mekanism:jetpack" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -18.375d
+			y: -33.25d
+		}
+		{
+			dependencies: ["16BE79F6E076533A"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:scuba_tank"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "3B926D3FA5A143A2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "56D44E17AE7D0D58"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "33EF4369AB1CFEED"
+				item: { components: { "ftbquests:missing_item": "mekanism:scuba_tank" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -15.75d
+			y: -33.25d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:atomic_disassembler"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "6A5F5BD50B635F84"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3ED59D11E72F1450"
+				item: {
+					count: 1
+					id: "createdelightcore:netherite_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "4AC7CC2AFBF7C366"
+				item: { components: { "ftbquests:missing_item": "mekanism:atomic_disassembler" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -13.125d
+			y: -33.25d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:teleporter"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "3CBEAECE8F38C9D6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "75C57A6CCA5885E6"
+				item: {
+					count: 1
+					id: "createdelightcore:netherite_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "21EA381B86AE2A6C"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -31.5d
+		}
+		{
+			dependencies: ["3CBEAECE8F38C9D6"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:quantum_entangloporter"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "323E642C1599624D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4C9AAEF5F46EEAF8"
+				item: {
+					count: 1
+					id: "createdelightcore:netherite_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "66A1EE6A8ED02877"
+				item: { components: { "ftbquests:missing_item": "mekanism:quantum_entangloporter" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -18.375d
+			y: -31.5d
+		}
+		{
+			dependencies: ["323E642C1599624D"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "mekanism:bio_fuel"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "1737EFF4DFC11AF6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4D771B4D09D32E54"
+				item: {
+					count: 1
+					id: "createdelightcore:netherite_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "60711B744567EE85"
+				item: { components: { "ftbquests:missing_item": "mekanism:bio_fuel" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: -15.75d
+			y: -31.5d
+		}
+		{
+			dependencies: ["179AACB9D843FE9E"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:hammer"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "1461D5C5CE90022E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1012D357249CB286"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "72B52F417647189F"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:hammer" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 15.75d
+			y: -21.0d
+		}
+		{
+			dependencies: ["1461D5C5CE90022E"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:workbench"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "114FA5175B5B2A77"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "15935DF3699D1413"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "4157E20D15D60854"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:workbench" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: -21.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:coke_oven"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "7F6821300BEA1887"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4C32620871F3344F"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "4C4324CAD18733B1"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:coke_oven" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 26.0d
+			y: -21.0d
+		}
+		{
+			dependencies: ["179AACB9D843FE9E"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:coal_coke"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "506972BA581CE6A0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "11F1106D13A86B22"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "73E91B2712FEA2CF"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:coal_coke" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 15.75d
+			y: -24.0d
+		}
+		{
+			dependencies: ["506972BA581CE6A0"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:creosote_bucket"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "00CD11C106DE8DFB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "59838442838641F6"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "4654BB751655207A"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:creosote_bucket" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: -24.0d
+		}
+		{
+			dependencies: ["00CD11C106DE8DFB"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:blast_furnace"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "77CD04D5006688C1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3C01022EB842823D"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "7C926DD66FF54306"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:blast_furnace" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 26.25d
+			y: -24.0d
+		}
+		{
+			dependencies: ["179AACB9D843FE9E"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:ingot_steel"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "429E4658C12EEE60"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "39E0E51FD636A1EC"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "4FC0983DF1F0773E"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:ingot_steel" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 15.75d
+			y: -19.0d
+		}
+		{
+			dependencies: ["429E4658C12EEE60"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:plate_steel"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "50862A8DF7A515AA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "506B8B3756D64882"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "68CDE11BCEC6D9B8"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:plate_steel" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: -19.0d
+		}
+		{
+			dependencies: ["50862A8DF7A515AA"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:component_steel"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "116863674ECD6958"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2EE36A8F0102DBA6"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "725B1E592A0FF03C"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:component_steel" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 26.25d
+			y: -19.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:steel_scaffolding_standard"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "12E7084C5EFAF621"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6C68CF0F99873C43"
+				item: {
+					count: 1
+					id: "createdelightcore:copper_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "138838CC055F5C3E"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:steel_scaffolding_standard" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 29.75d
+			y: -21.0d
+		}
+		{
+			dependencies: ["179AACB9D843FE9E"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:watermill"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "101AEB40513638A3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "14FD62FC67223A65"
+				item: {
+					count: 1
+					id: "createdelightcore:iron_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "611CFB762AE6E1C7"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:watermill" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 15.75d
+			y: -27.0d
+		}
+		{
+			dependencies: ["101AEB40513638A3"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:windmill"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "48C4BBA2001AC348"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7251622C847FD84B"
+				item: {
+					count: 1
+					id: "createdelightcore:iron_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "72DC281925FD37E6"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:windmill" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: -27.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:windmill_blade"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "2EBCAB437A7D2DB4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "52457D8DB1A9684B"
+				item: {
+					count: 1
+					id: "createdelightcore:iron_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "7DFF2EE2638DDCDE"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:windmill_blade" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 26.25d
+			y: -27.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:windmill_sail"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "29DC76F0102CF2A3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "236930510DECBA94"
+				item: {
+					count: 1
+					id: "createdelightcore:iron_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "2940E7C1D056C6BC"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:windmill_sail" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 30.625d
+			y: -27.0d
+		}
+		{
+			dependencies: ["179AACB9D843FE9E"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:generator"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "056E8730B5F6A314"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1921F4A547B96713"
+				item: {
+					count: 1
+					id: "createdelightcore:iron_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "333D961386D32B93"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:generator" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 15.75d
+			y: -29.0d
+		}
+		{
+			dependencies: ["056E8730B5F6A314"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:capacitor_lv"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "7330CCC1BFFF5FAB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1DE987645F3AD843"
+				item: {
+					count: 1
+					id: "createdelightcore:iron_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "37C2FD9A3FB52047"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:capacitor_lv" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: -29.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:wire_copper"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "5F5ADD765946DDC6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "09F91003E71FF9AD"
+				item: {
+					count: 1
+					id: "createdelightcore:iron_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "4DBF9BF96C76B5D6"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:wire_copper" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 26.25d
+			y: -29.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:wirecoil_copper"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "2447CCA7D9AFAD1D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0B57DE60A435900D"
+				item: {
+					count: 1
+					id: "createdelightcore:iron_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "1E287E2D37F55C77"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:wirecoil_copper" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 26.25d
+			y: -36.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:blueprint"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "6AE928D9DDC5AF2E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5A59AEBFA992826B"
+				item: {
+					count: 1
+					id: "createdelightcore:iron_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "1478325F7164B6A9"
+				type: "checkmark"
+			}]
+			x: 30.625d
+			y: -35.875d
+		}
+		{
+			dependencies: ["1B33EDF1260A0BEF"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:metal_press"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "0AAFF634D29A9BEE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7A14D7E8A2386F3D"
+				item: {
+					count: 1
+					id: "createdelightcore:iron_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "6E64DDC670C61538"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:metal_press" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 18.375d
+			y: -32.0d
+		}
+		{
+			dependencies: ["0AAFF634D29A9BEE"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:mixer"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "5B719BFB5C98E2B6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0EAEF62C2B78DEA8"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "5C0E19F4F3006F5B"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:mixer" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: -32.0d
+		}
+		{
+			dependencies: ["5B719BFB5C98E2B6"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:squeezer"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "67E9903CAC4D3CEF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "04F483EBD9EE7AD9"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "4ABBD2A9B63D9F33"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:squeezer" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 26.25d
+			y: -32.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:fermenter"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "4886E7BC8982BC01"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4C440559807FACB4"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "0B9FEE2FBADCBD6A"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:fermenter" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 30.625d
+			y: -32.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:refinery"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "1FF12FEDC320BA9A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5F4E7E14DB60C36F"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "3070E609338D47B6"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:refinery" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 34.125d
+			y: -32.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:biodiesel_bucket"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "1B3D58E160ABDA95"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0FADF2A2CC45CF93"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "3B27A022EAFF52C4"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:biodiesel_bucket" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 43.75d
+			y: -34.125d
+		}
+		{
+			dependencies: ["1B3D58E160ABDA95"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:diesel_generator"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "18DCD77B6E6E51B7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7A2F4B65E28355CC"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "493592CFD81A67DC"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:diesel_generator" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 43.75d
+			y: -32.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:arc_furnace"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "0B6A5AFD9B9B399B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "479AAD79D7F2DF92"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "046F9ABA5BDB7591"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:arc_furnace" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 37.625d
+			y: -32.0d
+		}
+		{
+			dependencies: ["0B6A5AFD9B9B399B"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:excavator"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "4A0F778A51088A29"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "02E7D481FCC851A0"
+				item: {
+					count: 1
+					id: "createdelightcore:gold_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "1DBF2A2D0698E5BB"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:excavator" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 41.125d
+			y: -32.0d
+		}
+		{
+			dependencies: ["179AACB9D843FE9E"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:conveyor_basic"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "1B33EDF1260A0BEF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7FCA42064A2227D6"
+				item: {
+					count: 1
+					id: "createdelightcore:netherite_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "0BDF01C764E287A1"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:conveyor_basic" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 15.75d
+			y: -32.0d
+		}
+		{
+			dependencies: ["179AACB9D843FE9E"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:fluid_pump"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "6BF2609E29849868"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "35578F392DDF1A04"
+				item: {
+					count: 1
+					id: "createdelightcore:netherite_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "57B74A76F504AB39"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:fluid_pump" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 15.75d
+			y: -34.0d
+		}
+		{
+			dependencies: ["6BF2609E29849868"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:tank"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "1159258DD35696A2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "49FF8F6ABF091A6D"
+				item: {
+					count: 1
+					id: "createdelightcore:netherite_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "2189D5759B293074"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:tank" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: -34.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:survey_tools"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "528C31412198064A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "73B0500936116C2C"
+				item: {
+					count: 1
+					id: "createdelightcore:netherite_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "494A251826BD92F7"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:survey_tools" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 41.125d
+			y: -34.125d
+		}
+		{
+			dependencies: ["179AACB9D843FE9E"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:armor_steel_chestplate"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "31518ED26BAC7782"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "74A040E378EA94BF"
+				item: {
+					count: 1
+					id: "createdelightcore:netherite_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "3B342019634E6A76"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:armor_steel_chestplate" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 15.75d
+			y: -36.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:toolbox"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "18748F116C80C530"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "66EE35DFCFCA1DB8"
+				item: {
+					count: 1
+					id: "createdelightcore:netherite_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "6C22E6EE97AC1A82"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:toolbox" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 18.375d
+			y: -36.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:floodlight"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "19265D2A8788A7EE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4AA73358AECBB273"
+				item: {
+					count: 1
+					id: "createdelightcore:netherite_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "678308C41B9ED38C"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:floodlight" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: -36.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:wirecoil_steel"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "670156720ED63C85"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "54D3690557E89BCD"
+				item: {
+					count: 1
+					id: "createdelightcore:netherite_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "10F7F9C78B4367C6"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:wirecoil_steel" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 23.625d
+			y: -36.0d
+		}
+		{
+			icon: {
+				components: {
+					"ftbquests:missing_item": "immersiveengineering:slag_brick"
+				}
+				id: "ftbquests:missing_item"
+			}
+			id: "69C05A8801B0FB8D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3E8210C07DEF107E"
+				item: {
+					count: 1
+					id: "createdelightcore:netherite_coin"
+				}
+				type: "item"
+			}]
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "0A5B3167075FEA93"
+				item: { components: { "ftbquests:missing_item": "immersiveengineering:slag_brick" }, count: 1, id: "ftbquests:missing_item" }
+				type: "item"
+			}]
+			x: 28.875d
+			y: -35.875d
+		}
+		{
+			icon: {
+				id: "createdieselgenerators:hammer"
+			}
+			id: "179AACB9D843FE9E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			size: 2.5d
+			tasks: [{
+				id: "611FB3FADE4E4BD7"
+				type: "checkmark"
+			}]
+			x: 11.25d
+			y: -27.5d
+		}
+	]
+}

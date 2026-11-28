@@ -1,0 +1,28 @@
+{
+    "experience":  0,
+    "container":  {
+                      "id":  "minecraft:bowl",
+                      "count":  1
+                  },
+    "type":  "farmersdelight:cooking",
+    "cookingtime":  200,
+    "ingredients":  [
+                        {
+                            "item":  "farmersdelight:cod_slice"
+                        },
+                        {
+                            "tag":  "c:vegetables/potato"
+                        },
+                        {
+                            "tag":  "c:vegetables/potato"
+                        },
+                        {
+                            "tag":  "c:dough"
+                        }
+                    ],
+    "recipe_book_tab":  "meals",
+    "result":  {
+                   "id":  "casualness_delight:fish_and_chips",
+                   "count":  1
+               }
+}

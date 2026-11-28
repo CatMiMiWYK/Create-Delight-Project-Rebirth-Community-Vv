@@ -1,0 +1,11 @@
+{
+  "item.createdelight.adzuki_beans_seed": "Adzuki Beans",
+  "item.createdelight.order_seal": "Order Seal",
+  "tooltip.createdelight.order_seal.empty": "§8A blank seal with no direction set.",
+  "tooltip.createdelight.order_seal.use": "§7Right-click an order draft in your offhand to add this direction.",
+  "tooltip.createdelight.order_seal.customer": "§8More likely to generate orders from the matching customer.",
+  "tooltip.createdelight.order_seal.category": "§8More likely to generate orders from the matching menu.",
+  "item.createdelight.orbital_telemetry_scanner": "Orbital Telemetry Scanner",
+  "tooltip.createdelight.orbital_telemetry_scanner.1": "Use in Earth orbit to scan for distant anomalous signals.",
+  "tooltip.createdelight.orbital_telemetry_scanner.2": "Carry a Space Atlas in your inventory to record the abandoned station waypoint."
+}

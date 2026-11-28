@@ -1,0 +1,111 @@
+[propulsionAudio]
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	engineVolume = 1.0
+	# Default: 0.8
+	# Range: 0.0 ~ 2.0
+	rotorVolume = 0.8
+	#Maximum audible distance in world blocks; also limited by loaded/tracked blocks.
+	# Default: 1024.0
+	# Range: 16.0 ~ 2048.0
+	range = 1024.0
+	#Distance scale in world blocks: gain = 1 / (1 + (distance / scale)^2), with a fade in the last 20% of range. Larger values attenuate more slowly; 288.675 gives about 25% gain at 500 blocks.
+	# Default: 288.675
+	# Range: 1.0 ~ 4096.0
+	attenuationScale = 288.675
+	doppler = true
+	#World blocks per second; only used by Aviation's own pitch calculation.
+	# Default: 343.0
+	# Range: 50.0 ~ 3000.0
+	speedOfSound = 343.0
+	#Nearest engine groups/rotors/jets sharing one budget. Jet layers allocate voices only while audible.
+	# Default: 8
+	# Range: 1 ~ 16
+	maxSources = 8
+
+	[propulsionAudio.jet]
+		# Default: 1.0
+		# Range: 0.0 ~ 2.0
+		volume = 1.0
+		#Multiplier relative to loudness-matched idleVolume; 1 keeps the startup/idle handoff level.
+		# Default: 1.0
+		# Range: 0.0 ~ 2.0
+		startVolume = 1.0
+		#Multiplier relative to loudness-matched idleVolume; 1 keeps the idle/shutdown handoff level.
+		# Default: 1.0
+		# Range: 0.0 ~ 2.0
+		stopVolume = 1.0
+		#Directional front/rear idle at zero throttle; fades out by 25% throttle.
+		# Default: 0.45
+		# Range: 0.0 ~ 2.0
+		idleVolume = 0.45
+		# Default: 0.65
+		# Range: 0.0 ~ 2.0
+		frontVolume = 0.65
+		#Sustained afterburner gain; supports the same amplification range as its ignition sound.
+		# Default: 2.0
+		# Range: 0.0 ~ 8.0
+		afterburnerVolume = 2.0
+		#Actual transient gain; supports amplification above 1 on OpenAL Soft.
+		# Default: 2.0
+		# Range: 0.0 ~ 8.0
+		afterburnerStartVolume = 2.0
+		#Direction-aware mid layer: onGroundJet/front-side, rear_ai/cruise behind. No height/ground test.
+		# Default: 1.0
+		# Range: 0.0 ~ 2.0
+		midVolume = 1.0
+		# Default: 1.0
+		# Range: 0.0 ~ 2.0
+		farVolume = 1.0
+		#World blocks: F14 near to directional mid crossfade. Reversed endpoints are sorted; equal endpoints use a one-block fade.
+		# Default: 15.0
+		# Range: 0.0 ~ 2048.0
+		midStart = 15.0
+		# Default: 420.0
+		# Range: 0.0 ~ 2048.0
+		midEnd = 420.0
+		#Crossfade to low_far plus far_loop-002. Global propulsionAudio.range still limits audibility.
+		# Default: 400.0
+		# Range: 0.0 ~ 2048.0
+		farStart = 400.0
+		# Default: 900.0
+		# Range: 0.0 ~ 2048.0
+		farEnd = 900.0
+		#Power share of jet_rear_ai in the rear mid layer; remainder is jet_nozzle_cruise.
+		# Default: 0.7
+		# Range: 0.0 ~ 1.0
+		midRearShare = 0.7
+		#Power share of jet_low_far; remainder is jet_far_loop-002.
+		# Default: 0.7
+		# Range: 0.0 ~ 1.0
+		farLowShare = 0.7
+		#Time constant in seconds for layer gains; 0 disables smoothing.
+		# Default: 0.15
+		# Range: 0.0 ~ 2.0
+		mixSmoothingSeconds = 0.15
+		#Subtle side-facing jet_rip_air_01_loop supplement. 0 disables it.
+		# Default: 0.18
+		# Range: 0.0 ~ 2.0
+		airVolume = 0.18
+		#Source/listener relative speed in world blocks per second where motion texture begins.
+		# Default: 40.0
+		# Range: 0.0 ~ 1000.0
+		airSpeedStart = 40.0
+		#Relative speed where motion texture reaches full configured strength.
+		# Default: 180.0
+		# Range: 0.0 ~ 1000.0
+		airSpeedFull = 180.0
+
+[headphones]
+	#Wearer's gain multiplier for Aviation propulsion sounds only. 0 mutes, 1 leaves volume unchanged.
+	# Default: 0.3
+	# Range: 0.0 ~ 1.0
+	volumeMultiplier = 0.3
+	#OpenAL low-pass high-frequency gain: 0 maximally muffled, 1 disables filtering. Devices without EFX use volume reduction only.
+	# Default: 0.2
+	# Range: 0.0 ~ 1.0
+	highFrequencyGain = 0.2
+	#Seconds to fade the effect in or out when equipping/removing headphones; 0 is immediate.
+	# Default: 0.3
+	# Range: 0.0 ~ 2.0
+	transitionSeconds = 0.3

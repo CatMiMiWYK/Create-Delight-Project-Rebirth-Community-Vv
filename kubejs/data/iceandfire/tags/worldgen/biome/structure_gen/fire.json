@@ -1,0 +1,7 @@
+{
+    "replace":  true,
+    "values":  [
+                   "#northstar:mars_biomes",
+                   "#northstar:mercury_biomes"
+               ]
+}

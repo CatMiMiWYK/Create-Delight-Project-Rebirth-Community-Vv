@@ -1,0 +1,19 @@
+{
+  "slots": ["mmt_crown/crown_ring"],
+  "materialSlotCount": 1,
+  "requirement": {
+    "type": "tetra:locked",
+    "key": "tetra:mmt_curios/astral_dominion"
+  },
+  "displayType": "major",
+  "glyph": { "textureX": 176, "textureY": 48 },
+  "outcomes": [
+    {
+      "materials": ["tetra:metal/"],
+      "countFactor": 1,
+      "moduleKey": "mmt_crown/crown_ring/starter_crown",
+      "moduleVariant": "starter_crown/"
+    }
+  ],
+  "replace": true
+}

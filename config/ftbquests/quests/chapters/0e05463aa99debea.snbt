@@ -1,0 +1,32 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "0e05463aa99debea"
+	group: "7A00000000000008"
+	id: "0E05463AA99DEBEA"
+	images: [{
+		height: 2.4735162731333755d
+		id: "3E8F22C2E246F0F5"
+		image: "quest_enhance:textures/ftb/clipboard_1795155754919.png"
+		quest_enhance_exclude_from_box_selection: 0b
+		rotation: 0.0d
+		width: 8.0d
+		x: 0.0d
+		y: -2.0d
+	}]
+	order_index: 4
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [{
+		id: "488E30672C622F49"
+		quest_enhance_disable_scroll_paging: false
+		tasks: [{
+			id: "437DD6C731BF5F2A"
+			item: { count: 1, id: "minecraft:elytra" }
+			type: "item"
+		}]
+		x: 0.0d
+		y: 0.0d
+	}]
+}

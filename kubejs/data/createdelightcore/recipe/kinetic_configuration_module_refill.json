@@ -1,0 +1,17 @@
+{
+    "module":  {
+                   "id":  "createdelightcore:kinetic_configuration_module",
+                   "count":  1
+               },
+    "category":  "misc",
+    "ingredients":  [
+                        {
+                            "count":  1,
+                            "ingredient":  {
+                                               "item":  "createdelightcore:kinetic_transmission_component"
+                                           }
+                        }
+                    ],
+    "charge":  4,
+    "type":  "createdelightcore:configuration_module_refill"
+}

@@ -1,0 +1,4809 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "those_who_came_before"
+	group: "7A00000000000004"
+	icon: {
+		components: {
+			"minecraft:custom_data": {
+				"double/basic_hammer_left_material": "basic_hammer/oak"
+				"double/basic_hammer_right_material": "basic_hammer/oak"
+				"double/basic_handle_material": "basic_handle/stick"
+				"double/handle": "double/basic_handle"
+				"double/head_left": "double/basic_hammer_left"
+				"double/head_right": "double/basic_hammer_right"
+				id: "c5477c60-6266-4654-a5ef-91690731d48e"
+			}
+			"minecraft:damage": 0
+			"minecraft:max_damage": 83
+			"minecraft:tool": {
+				rules: [{
+					blocks: "#minecraft:mineable/hammer"
+					correct_for_drops: 1b
+					speed: 4.1665f
+				}]
+			}
+		}
+		id: "tetra:modular_double"
+	}
+	id: "214BED3560F53D72"
+	images: [
+		{
+			height: 1.17d
+			id: "4AF71B5BACBE5C73"
+			image: "minecraft:block/crafting_table_top"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.5d
+			y: -4.5d
+		}
+		{
+			height: 1.17d
+			id: "01C3A71A130FA2EF"
+			image: "tetra:block/crafting_table_top"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.5d
+			y: -4.5d
+		}
+		{
+			height: 1.17d
+			id: "497978731A8A1FA5"
+			image: "tetra:block/forged_schematic/earthpiercer_0_1"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: 5.5d
+		}
+		{
+			height: 1.17d
+			id: "1098ECBFC14A24B4"
+			image: "tetra:block/forged_schematic/earthpiercer_1_1"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: 5.5d
+		}
+		{
+			height: 1.17d
+			id: "074F07D0703846D0"
+			image: "tetra:block/forged_schematic/earthpiercer_0_0"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: 6.5d
+		}
+		{
+			height: 1.17d
+			id: "1520E630065C07A9"
+			image: "tetra:block/forged_schematic/earthpiercer_1_0"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: 6.5d
+		}
+		{
+			height: 1.17d
+			id: "1640B55A258ADBDC"
+			image: "minecraft:block/crafting_table_front"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.5d
+			y: -3.5d
+		}
+		{
+			height: 1.17d
+			id: "7E2D948AA9B29920"
+			image: "tetra:block/crafting_table_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.5d
+			y: -3.5d
+		}
+		{
+			height: 1.17d
+			id: "72F742E248818E23"
+			image: "minecraft:block/grass_block_snow"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: -3.5d
+		}
+		{
+			height: 1.17d
+			id: "71497D636E1AFDD0"
+			image: "minecraft:block/dirt"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: -1.5d
+		}
+		{
+			height: 1.17d
+			id: "0413C0DF7A8FE36C"
+			image: "minecraft:block/dirt"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			height: 1.17d
+			id: "02564F8CC090AFFB"
+			image: "minecraft:block/dirt"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			height: 1.17d
+			id: "3DA2A81A274645B0"
+			image: "minecraft:block/dirt"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			height: 1.17d
+			id: "359EE96213371F87"
+			image: "minecraft:block/dirt"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: -1.5d
+		}
+		{
+			height: 1.17d
+			id: "66B152FF90D8791C"
+			image: "minecraft:block/dirt"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			height: 1.17d
+			id: "69C838778400A1F4"
+			image: "minecraft:block/dirt"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			height: 1.17d
+			id: "7C53196CAD99F5C6"
+			image: "minecraft:block/dirt"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			height: 1.17d
+			id: "3BAED8F8324184DD"
+			image: "minecraft:block/dirt"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			height: 1.17d
+			id: "7FD6221AA6A933E9"
+			image: "minecraft:block/dirt"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			height: 1.17d
+			id: "3E128BA3255A0078"
+			image: "minecraft:block/dirt"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: -1.5d
+		}
+		{
+			height: 1.17d
+			id: "6DF16AE4E9AD6721"
+			image: "minecraft:block/dirt"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			height: 1.17d
+			id: "71E4D48F1F93154A"
+			image: "minecraft:block/dirt"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: -1.5d
+		}
+		{
+			height: 1.17d
+			id: "1A72DE73F4055C92"
+			image: "minecraft:block/dirt"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			height: 1.17d
+			id: "67782E08412682C5"
+			image: "minecraft:block/dirt"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: -1.5d
+		}
+		{
+			height: 1.17d
+			id: "0575638A7D0C96F7"
+			image: "minecraft:block/dirt"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			height: 1.17d
+			id: "6706AA56974976C9"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: -0.5d
+		}
+		{
+			height: 1.17d
+			id: "55D0A9283A19772F"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: -0.5d
+		}
+		{
+			height: 1.17d
+			id: "2B29623B71769390"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: -0.5d
+		}
+		{
+			height: 1.17d
+			id: "088CC684D7757FB0"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			height: 1.17d
+			id: "6BA3B1994E7EE48B"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: -0.5d
+		}
+		{
+			height: 1.17d
+			id: "518BB93C4DD4F8CA"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: -0.5d
+		}
+		{
+			height: 1.17d
+			id: "2DB58D64FB42BC20"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 4.0d
+			y: -0.5d
+		}
+		{
+			height: 1.17d
+			id: "24FBEACE0C6981AA"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 5.0d
+			y: -0.5d
+		}
+		{
+			height: 1.17d
+			id: "07992103B1FFEAC3"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			height: 1.17d
+			id: "656D9BACD7A85F58"
+			image: "minecraft:block/iron_ore"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: -0.5d
+		}
+		{
+			height: 1.17d
+			id: "72B36E71A521D8D0"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: -0.5d
+		}
+		{
+			height: 1.17d
+			id: "71CB03DBB610DCC6"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: -0.5d
+		}
+		{
+			height: 1.17d
+			id: "038DF8A706DFF4B6"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: -0.5d
+		}
+		{
+			height: 1.17d
+			id: "73E32FD118039349"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: -0.5d
+		}
+		{
+			height: 1.17d
+			id: "127A1DD2AD949AD1"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: 0.5d
+		}
+		{
+			height: 1.17d
+			id: "01C97765B9A5C328"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: 0.5d
+		}
+		{
+			height: 1.17d
+			id: "38CF15A69148B7DE"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 0.5d
+		}
+		{
+			height: 1.17d
+			id: "6CDFF71037AA5B3F"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			height: 1.17d
+			id: "5BC6F7940BF2C03B"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			height: 1.17d
+			id: "5A33D03F0D1DE010"
+			image: "minecraft:block/coal_ore"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			height: 1.17d
+			id: "506BA993FE5394CD"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 4.0d
+			y: 0.5d
+		}
+		{
+			height: 1.17d
+			id: "475F6113EBD2232B"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 5.0d
+			y: 0.5d
+		}
+		{
+			height: 1.17d
+			id: "2A2B718F91B8BA65"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: 0.5d
+		}
+		{
+			height: 1.17d
+			id: "305027628561CC7B"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 0.5d
+		}
+		{
+			height: 1.17d
+			id: "5539D2B65AF72EB9"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 0.5d
+		}
+		{
+			height: 1.17d
+			id: "703F1F86D456B981"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 0.5d
+		}
+		{
+			height: 1.17d
+			id: "7983A8B4D10C80BD"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 0.5d
+		}
+		{
+			height: 1.17d
+			id: "5A393ACC6C336376"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 0.5d
+		}
+		{
+			height: 1.17d
+			id: "1099C9076AA76EC1"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			height: 1.17d
+			id: "2CAFFC7A623DBE8D"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			height: 1.17d
+			id: "270AE9F3878C22AB"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			height: 1.17d
+			id: "5858BE04C06625E9"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			height: 1.17d
+			id: "1A835CE99F744AAA"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			height: 1.17d
+			id: "7FE914CE9D991973"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			height: 1.17d
+			id: "46ACCE8BA13B3063"
+			image: "minecraft:block/deepslate_coal_ore"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			height: 1.17d
+			id: "5ABB96ABCEFA159A"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			height: 1.17d
+			id: "1AE5D360525E86A8"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			height: 1.17d
+			id: "734A8AD69AE63866"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			height: 1.17d
+			id: "79D04D5DA8F570ED"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: 1.5d
+		}
+		{
+			height: 1.17d
+			id: "74D024B834CBC28D"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			height: 1.17d
+			id: "388F5D851B4296D9"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			height: 1.17d
+			id: "4F8658B785989936"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			height: 1.17d
+			id: "5D5FB48E79D8975B"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 1.5d
+		}
+		{
+			height: 1.17d
+			id: "25A5C36E942DD08A"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			height: 1.17d
+			id: "1243FFEFE051CF3A"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			height: 1.17d
+			id: "519CDDA74EB06BCA"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: 2.5d
+		}
+		{
+			height: 1.17d
+			id: "74A5BC727DA12FBB"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 2.5d
+		}
+		{
+			height: 1.17d
+			id: "4337508E997BB36D"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			height: 1.17d
+			id: "25C9EAD569468CE7"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 2.5d
+		}
+		{
+			height: 1.17d
+			id: "4C9317646EC1F85D"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			height: 1.17d
+			id: "05555329C07D98B1"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			height: 1.17d
+			id: "1D6C7B0C02464594"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 5.0d
+			y: 2.5d
+		}
+		{
+			height: 1.17d
+			id: "395140438325581E"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			height: 1.17d
+			id: "5028F83B5BEE2D5B"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: 2.5d
+		}
+		{
+			height: 1.17d
+			id: "7172C20E7957A6E0"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 2.5d
+		}
+		{
+			height: 1.17d
+			id: "038262180B43B11B"
+			image: "minecraft:block/deepslate_gold_ore"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 2.5d
+		}
+		{
+			height: 1.17d
+			id: "7862B3171BADAAC7"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 2.5d
+		}
+		{
+			height: 1.17d
+			id: "3CA4E8A1F76FD355"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 2.5d
+		}
+		{
+			height: 1.17d
+			id: "5994744BAAB7AB0D"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: 3.5d
+		}
+		{
+			height: 1.17d
+			id: "254972855A597AA8"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: 3.5d
+		}
+		{
+			height: 1.17d
+			id: "0E452EEC0C3FAE72"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			height: 1.17d
+			id: "44825913FF5F6CBB"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 3.5d
+		}
+		{
+			height: 1.17d
+			id: "610B6354FB66AB69"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 3.5d
+		}
+		{
+			height: 1.17d
+			id: "04658B94B554E52E"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 3.5d
+		}
+		{
+			height: 1.17d
+			id: "7961ED90ACEEF6F1"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			height: 1.17d
+			id: "2FCC2B4F4C36B858"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 5.0d
+			y: 3.5d
+		}
+		{
+			height: 1.17d
+			id: "7D2C1D50C2C42717"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			height: 1.17d
+			id: "06E52FA5DD2108A7"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: 3.5d
+		}
+		{
+			height: 1.17d
+			id: "475FFF4932DB23BA"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 3.5d
+		}
+		{
+			height: 1.17d
+			id: "1D58A47E773F26BA"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 3.5d
+		}
+		{
+			height: 1.17d
+			id: "3BBCD057C3E0905C"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 3.5d
+		}
+		{
+			height: 1.17d
+			id: "3E3F20529DD69427"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 3.5d
+		}
+		{
+			height: 1.17d
+			id: "2F2A485B73D187F2"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 3.5d
+		}
+		{
+			height: 1.17d
+			id: "6421F06F248B3CB5"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: -2.0d
+			y: 4.5d
+		}
+		{
+			height: 1.17d
+			id: "7D113D7F2E38A1F4"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			height: 1.17d
+			id: "18E43B56867890C6"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: 4.5d
+		}
+		{
+			height: 1.17d
+			id: "162C74142C93B0DD"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			height: 1.17d
+			id: "1EDE878361CA9FD7"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 4.5d
+		}
+		{
+			height: 1.17d
+			id: "4FE450A6D568531E"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 4.5d
+		}
+		{
+			height: 1.17d
+			id: "57A43D27E3213012"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 4.5d
+		}
+		{
+			height: 1.17d
+			id: "5C9525697403A321"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 4.5d
+		}
+		{
+			height: 1.17d
+			id: "374448BC39E738A8"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 5.5d
+		}
+		{
+			height: 1.17d
+			id: "671D27FA2F422202"
+			image: "minecraft:block/coal_ore"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 0.5d
+		}
+		{
+			height: 1.17d
+			id: "0DB32AC0EC6A6B7B"
+			image: "minecraft:block/coal_ore"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			height: 1.17d
+			id: "08D23ECE3706ADC7"
+			image: "minecraft:block/iron_ore"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: 0.5d
+		}
+		{
+			height: 1.17d
+			id: "6678F3C9D8E163CD"
+			image: "minecraft:block/deepslate_coal_ore"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			height: 1.17d
+			id: "437565CD2C9D4D5D"
+			image: "minecraft:block/deepslate_gold_ore"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 2.5d
+		}
+		{
+			height: 1.17d
+			id: "4F7EF2BD000D1FC3"
+			image: "minecraft:block/iron_ore"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: -0.5d
+		}
+		{
+			height: 1.17d
+			id: "4181ECAE7873C6E5"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 6.5d
+		}
+		{
+			height: 1.17d
+			id: "050F4C5686FFE92D"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 4.5d
+		}
+		{
+			height: 1.17d
+			id: "4DC3931E3AC70FA6"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 3.5d
+		}
+		{
+			height: 1.17d
+			id: "02A22F4F314BF879"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: -3.0d
+			y: 4.5d
+		}
+		{
+			height: 1.17d
+			id: "278E75FFF04B92E2"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			height: 1.17d
+			id: "50EBAAA24C714856"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 1.0d
+			y: 4.5d
+		}
+		{
+			height: 1.17d
+			id: "7C9D659285DB47BF"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			height: 1.17d
+			id: "47E2951BFAAE8668"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			height: 1.17d
+			id: "2704435E62317ECA"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			height: 1.17d
+			id: "725A15711071BF73"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			height: 1.17d
+			id: "23C55254611313CD"
+			image: "tetra:block/forged_schematic/stonecutter_0_1"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			height: 1.17d
+			id: "32FB59590A721149"
+			image: "tetra:block/forged_schematic/stonecutter_1_1"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 5.5d
+		}
+		{
+			height: 1.17d
+			id: "05BDCA2BEB84650F"
+			image: "tetra:block/forged_schematic/stonecutter_2_1"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 5.5d
+		}
+		{
+			height: 1.17d
+			id: "7D4A8C70FEBA6D05"
+			image: "tetra:block/forged_schematic/stonecutter_0_0"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			height: 1.17d
+			id: "77335648D278D4BB"
+			image: "tetra:block/forged_schematic/stonecutter_1_0"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 6.5d
+		}
+		{
+			height: 1.17d
+			id: "35D8642E59A48306"
+			image: "tetra:block/forged_schematic/stonecutter_2_0"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 6.5d
+		}
+		{
+			height: 1.17d
+			id: "55E072B903AAA133"
+			image: "tetra:block/forged_schematic/extractor_0_2"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			height: 1.17d
+			id: "5C79549217F1B894"
+			image: "tetra:block/forged_schematic/extractor_1_2"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 8.5d
+		}
+		{
+			height: 1.17d
+			id: "39D22BDDC827CC44"
+			image: "tetra:block/forged_schematic/extractor_2_2"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 8.5d
+		}
+		{
+			height: 1.17d
+			id: "0E54AAB39E40AC69"
+			image: "tetra:block/forged_schematic/extractor_0_1"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 9.5d
+		}
+		{
+			height: 1.17d
+			id: "0C6538DA52DB7BB2"
+			image: "tetra:block/forged_schematic/extractor_1_1"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 9.5d
+		}
+		{
+			height: 1.17d
+			id: "631F3782A8738F9C"
+			image: "tetra:block/forged_schematic/extractor_2_1"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 9.5d
+		}
+		{
+			height: 1.17d
+			id: "0A1C054DD7F8BFC5"
+			image: "tetra:block/forged_schematic/extractor_0_0"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			height: 1.17d
+			id: "691B777F28E31A16"
+			image: "tetra:block/forged_schematic/extractor_1_0"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 10.5d
+		}
+		{
+			height: 1.17d
+			id: "15742AA19614F737"
+			image: "tetra:block/forged_schematic/extractor_2_0"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 10.5d
+		}
+		{
+			height: 1.17d
+			id: "4EDABB37D81AC6E2"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: -3.0d
+			y: 7.5d
+		}
+		{
+			height: 1.17d
+			id: "759B7F41739F72EC"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: -2.0d
+			y: 7.5d
+		}
+		{
+			height: 1.17d
+			id: "27A55E617AB378FC"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: -1.0d
+			y: 7.5d
+		}
+		{
+			height: 1.17d
+			id: "5F79001E11132BDF"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			height: 1.17d
+			id: "381B093B0144D98C"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 1.0d
+			y: 7.5d
+		}
+		{
+			height: 1.17d
+			id: "3E1655C312439710"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 2.0d
+			y: 7.5d
+		}
+		{
+			height: 1.17d
+			id: "683CA45E5C075E2A"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 4.0d
+			y: 7.5d
+		}
+		{
+			height: 1.17d
+			id: "3A6D4E4EA81324E0"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 5.0d
+			y: 7.5d
+		}
+		{
+			height: 1.17d
+			id: "0054DD57DAE956C5"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 6.0d
+			y: 7.5d
+		}
+		{
+			height: 1.17d
+			id: "12FAC47DBFCF0632"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 7.0d
+			y: 7.5d
+		}
+		{
+			height: 1.17d
+			id: "15A7323017A1E4C2"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 5.5d
+		}
+		{
+			height: 1.17d
+			id: "7ACCE1FEFA7AFC7B"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 6.5d
+		}
+		{
+			height: 1.17d
+			id: "2DEF515BCB62C480"
+			image: "tetra:block/forged_hammer/hammer_base_socket"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 8.5d
+		}
+		{
+			height: 1.17d
+			id: "536C3084579DDB8E"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 9.5d
+		}
+		{
+			height: 1.17d
+			id: "48D77E4E22218A1A"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 10.5d
+		}
+		{
+			height: 1.17d
+			id: "6324A5F0747A6D0B"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 8.5d
+		}
+		{
+			height: 1.17d
+			id: "596C1828440902E3"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 9.5d
+		}
+		{
+			height: 1.17d
+			id: "48748A2B0E54063C"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 10.5d
+		}
+		{
+			height: 1.17d
+			id: "2FC5220F547962F5"
+			image: "tetra:block/forged_vent1"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 180.0d
+			width: 1.17d
+			x: -3.0d
+			y: 8.5d
+		}
+		{
+			height: 1.17d
+			id: "78EBE37E938429C2"
+			image: "tetra:block/forged_vent2"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 180.0d
+			width: 1.17d
+			x: -2.0d
+			y: 8.5d
+		}
+		{
+			height: 1.17d
+			id: "40BAF70FB5E20B78"
+			image: "tetra:block/forged_vent2"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: 9.5d
+		}
+		{
+			height: 1.17d
+			id: "55BF7433268A30F2"
+			image: "tetra:block/forged_vent1"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: 9.5d
+		}
+		{
+			height: 1.17d
+			id: "27016EE713AEB8B0"
+			image: "tetra:block/extractor_pipe_powered"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 7.5d
+		}
+		{
+			height: 1.17d
+			id: "741698093DE57C2B"
+			image: "tetra:block/hammer_head_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.113d
+			y: 8.7d
+		}
+		{
+			height: 1.17d
+			id: "496D36E0CC2A3B95"
+			image: "tetra:block/cell_top_charged"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.334d
+			y: 8.834d
+		}
+		{
+			height: 1.17d
+			id: "6C301FC8C0D4068D"
+			image: "tetra:block/forged_bench_top"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 3.0d
+			y: 10.0d
+		}
+		{
+			height: 1.17d
+			id: "6CC97CEA4490279F"
+			image: "tetra:block/forged_wall"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 4.0d
+			y: 5.5d
+		}
+		{
+			height: 1.17d
+			id: "74481D060E3B63DB"
+			image: "tetra:block/forged_wall_2"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 5.0d
+			y: 5.5d
+		}
+		{
+			height: 1.17d
+			id: "3583E89A64677E26"
+			image: "tetra:block/forged_wall_3"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 5.0d
+			y: 6.5d
+		}
+		{
+			height: 1.17d
+			id: "030D1AD30F687250"
+			image: "tetra:block/forged_wall"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 6.0d
+			y: 5.5d
+		}
+		{
+			height: 1.17d
+			id: "61639BCA4A3302A1"
+			image: "tetra:block/forged_wall"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 7.0d
+			y: 6.5d
+		}
+		{
+			height: 1.17d
+			id: "6E794915283C5E9A"
+			image: "tetra:block/forged_wall_2"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 4.0d
+			y: 6.5d
+		}
+		{
+			height: 1.17d
+			id: "021A32E825EABBB4"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: 6.5d
+		}
+		{
+			height: 1.17d
+			id: "41FB7118B328FABC"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: 5.5d
+		}
+		{
+			height: 1.17d
+			id: "481E1E1A9BF9F28E"
+			image: "tetra:block/forged_wall_2"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 4.0d
+			y: 8.5d
+		}
+		{
+			height: 1.17d
+			id: "59FB6F389492B230"
+			image: "tetra:block/forged_wall_3"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 5.0d
+			y: 8.5d
+		}
+		{
+			height: 1.17d
+			id: "4C022E597F6FBD22"
+			image: "tetra:block/forged_wall_3"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 5.0d
+			y: 9.5d
+		}
+		{
+			height: 1.17d
+			id: "5A2F1D92751B6AFA"
+			image: "tetra:block/forged_wall"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 4.0d
+			y: 9.5d
+		}
+		{
+			height: 1.17d
+			id: "5545CE56E423F7DE"
+			image: "tetra:block/forged_wall"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 6.0d
+			y: 8.5d
+		}
+		{
+			height: 1.17d
+			id: "106373C64F8AFC08"
+			image: "tetra:block/forged_wall"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 6.0d
+			y: 10.5d
+		}
+		{
+			height: 1.17d
+			id: "4C522D63B208AADD"
+			image: "tetra:block/forged_wall"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 8.0d
+			y: 8.5d
+		}
+		{
+			height: 1.17d
+			id: "437D4AC7D70089BC"
+			image: "tetra:block/forged_wall_3"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 5.0d
+			y: 10.5d
+		}
+		{
+			height: 1.17d
+			id: "464E9FB5CF0ED7CA"
+			image: "tetra:block/forged_wall_3"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 7.0d
+			y: 9.5d
+		}
+		{
+			height: 1.17d
+			id: "2D18115097E87599"
+			image: "tetra:block/forged_wall_2"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 6.0d
+			y: 9.5d
+		}
+		{
+			height: 1.17d
+			id: "7B3DA4D8F64CAE82"
+			image: "tetra:block/forged_wall_2"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 7.0d
+			y: 8.5d
+		}
+		{
+			height: 1.17d
+			id: "6FFC82C001280B3D"
+			image: "tetra:block/forged_wall_2"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 7.0d
+			y: 10.5d
+		}
+		{
+			height: 1.17d
+			id: "2ED54A3ECAD0D327"
+			image: "tetra:block/forged_wall_2"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 4.0d
+			y: 10.5d
+		}
+		{
+			height: 1.17d
+			id: "6BE61297D2CC5BCC"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 10.5d
+		}
+		{
+			height: 1.17d
+			id: "735520C270A8B296"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 9.5d
+		}
+		{
+			height: 1.17d
+			id: "6C8C2FEB5717E3C4"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 8.5d
+		}
+		{
+			height: 1.17d
+			id: "0BF4F7C32C4828E1"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 7.5d
+		}
+		{
+			height: 1.17d
+			id: "28EF3F9123BE0CDF"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 6.5d
+		}
+		{
+			height: 1.17d
+			id: "47C2DFC393A5197F"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 5.5d
+		}
+		{
+			height: 1.17d
+			id: "6B5CE628E871C641"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 4.5d
+		}
+		{
+			height: 1.17d
+			id: "0C48D154ED2F5E46"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 3.5d
+		}
+		{
+			height: 1.17d
+			id: "0B68945FF6C800CD"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 2.5d
+		}
+		{
+			height: 1.17d
+			id: "1EB9F6E4AEC04B8A"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 1.5d
+		}
+		{
+			height: 1.17d
+			id: "261F897DCE035FD9"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 0.5d
+		}
+		{
+			height: 1.17d
+			id: "6A3CE4381113E7A9"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: -0.5d
+		}
+		{
+			height: 1.17d
+			id: "2960A68B9F0637BF"
+			image: "minecraft:block/dirt"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: -1.5d
+		}
+		{
+			height: 1.17d
+			id: "7C4DEF12275482B0"
+			image: "minecraft:block/grass_block_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: -2.5d
+		}
+		{
+			height: 1.17d
+			id: "42C2514AFB83A49F"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 5.5d
+		}
+		{
+			height: 1.17d
+			id: "658F36F4480D7353"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 6.5d
+		}
+		{
+			height: 1.17d
+			id: "32571AFD8895F776"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 7.5d
+		}
+		{
+			height: 1.17d
+			id: "1FE2E36317CD6DDC"
+			image: "minecraft:block/deepslate_diamond_ore"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 8.5d
+		}
+		{
+			height: 1.17d
+			id: "608115CFABD658AC"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 7.5d
+		}
+		{
+			height: 1.17d
+			id: "1A342DD34647B402"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 6.5d
+		}
+		{
+			height: 1.17d
+			id: "53443911D4871F34"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 5.5d
+		}
+		{
+			height: 1.17d
+			id: "5F6389626660D7CF"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 5.5d
+		}
+		{
+			height: 1.17d
+			id: "6E8B7305E1384226"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 6.5d
+		}
+		{
+			height: 1.17d
+			id: "14B2FF65660AFB65"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 7.5d
+		}
+		{
+			height: 1.17d
+			id: "420A654F9C0C1C92"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 10.5d
+		}
+		{
+			height: 1.17d
+			id: "3B2B8E3C84473437"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 10.5d
+		}
+		{
+			height: 1.17d
+			id: "7FACF8003708AE37"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 9.5d
+		}
+		{
+			height: 1.17d
+			id: "34EC38FBB74DA4A1"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 8.5d
+		}
+		{
+			height: 1.17d
+			id: "180840343F87257D"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 7.5d
+		}
+		{
+			height: 1.17d
+			id: "6F0B6EDACBEB6D1D"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 6.5d
+		}
+		{
+			height: 1.17d
+			id: "25EB8B84DAD33820"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 5.5d
+		}
+		{
+			height: 1.17d
+			id: "2383ACCEC8E7B131"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 5.5d
+		}
+		{
+			height: 1.17d
+			id: "028B86DA7FBD1CBB"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 6.5d
+		}
+		{
+			height: 1.17d
+			id: "563E818EC5539EE2"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 7.5d
+		}
+		{
+			height: 1.17d
+			id: "3C95E9537135FE75"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 8.5d
+		}
+		{
+			height: 1.17d
+			id: "1A2C565D2846E77B"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 9.5d
+		}
+		{
+			height: 1.17d
+			id: "630C94BCE2B249EA"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 10.5d
+		}
+		{
+			height: 1.17d
+			id: "2FC7E76C503253CE"
+			image: "minecraft:block/deepslate_diamond_ore"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 8.5d
+		}
+		{
+			height: 1.17d
+			id: "030A090AEE7EBC1D"
+			image: "minecraft:block/deepslate_diamond_ore"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 9.5d
+		}
+		{
+			height: 1.17d
+			id: "7FDD70DE918F7AD9"
+			image: "tetra:block/forged_crate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 180.0d
+			width: 1.17d
+			x: 8.0d
+			y: 9.5d
+		}
+		{
+			height: 1.17d
+			id: "09E06E0CC731CD70"
+			image: "tetra:block/forged_crate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 10.5d
+		}
+		{
+			height: 1.17d
+			id: "728C02FF4A562E08"
+			image: "tetra:block/forged_crate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: -90.0d
+			width: 1.17d
+			x: 9.0d
+			y: 9.5d
+		}
+		{
+			height: 1.17d
+			id: "39ED4849F7B76C53"
+			image: "tetra:block/forged_crate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 9.0d
+			y: 10.5d
+		}
+		{
+			height: 1.17d
+			id: "693AAD20A4FFEE3A"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: -4.0d
+			y: 11.5d
+		}
+		{
+			height: 1.17d
+			id: "48F5202EDF87EA43"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: -3.0d
+			y: 11.5d
+		}
+		{
+			height: 1.17d
+			id: "45DDCDD9146348C0"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: -2.0d
+			y: 11.5d
+		}
+		{
+			height: 1.17d
+			id: "2C5F81A6DE622D98"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 11.5d
+		}
+		{
+			height: 1.17d
+			id: "6A81D43D93C7C541"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 0.0d
+			y: 11.5d
+		}
+		{
+			height: 1.17d
+			id: "425A5D576A909BB8"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 1.0d
+			y: 11.5d
+		}
+		{
+			height: 1.17d
+			id: "3B5F77F9C84E2E54"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 90.0d
+			width: 1.17d
+			x: 2.0d
+			y: 11.5d
+		}
+		{
+			height: 1.17d
+			id: "5BED15A623D8AFFE"
+			image: "tetra:block/forged_pillar_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 11.5d
+		}
+		{
+			height: 1.17d
+			id: "7916F8576666900A"
+			image: "tetra:block/forged_container/forged_container_front"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.9d
+			y: 10.9d
+		}
+		{
+			height: 1.17d
+			id: "1363B6531CDDCD92"
+			image: "tetra:block/forged_container/forged_container_lid_front"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.9d
+			y: 10.75d
+		}
+		{
+			height: 1.17d
+			id: "305B7F67A8DDCD2D"
+			image: "tetra:block/extractor_pipe"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 12.5d
+		}
+		{
+			height: 1.17d
+			id: "475133BD25CE4472"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: 13.5d
+		}
+		{
+			height: 1.17d
+			id: "322B682F03526ACD"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: 13.5d
+		}
+		{
+			height: 1.17d
+			id: "74F3520FAB647D7F"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 13.5d
+		}
+		{
+			height: 1.17d
+			id: "410D11A03D5B0191"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 13.5d
+		}
+		{
+			height: 1.17d
+			id: "3F3AFB997258191D"
+			image: "minecraft:block/deepslate_redstone_ore"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 13.5d
+		}
+		{
+			height: 1.17d
+			id: "027A15D8841CAA41"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 4.0d
+			y: 13.5d
+		}
+		{
+			height: 1.17d
+			id: "2D6BEAEA74E37366"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 5.0d
+			y: 13.5d
+		}
+		{
+			height: 1.17d
+			id: "32CD392023A02711"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: 13.5d
+		}
+		{
+			height: 1.17d
+			id: "4B525B1395EC0A63"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: 13.5d
+		}
+		{
+			height: 1.17d
+			id: "64F1336323232A52"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 13.5d
+		}
+		{
+			height: 1.17d
+			id: "471EC6F750C6BF17"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 13.5d
+		}
+		{
+			height: 1.17d
+			id: "6784FF2425AAC9F6"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 13.5d
+		}
+		{
+			height: 1.17d
+			id: "11947630DDA69C50"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 13.5d
+		}
+		{
+			height: 1.17d
+			id: "39A69BFFFC6E6E19"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 13.5d
+		}
+		{
+			height: 1.17d
+			id: "3286ABD7A19F8923"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: 12.5d
+		}
+		{
+			height: 1.17d
+			id: "2C8B7838137DEEDA"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: 12.5d
+		}
+		{
+			height: 1.17d
+			id: "709A84B44A5D9BE2"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 12.5d
+		}
+		{
+			height: 1.17d
+			id: "3F0B74BD0E65B933"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 12.5d
+		}
+		{
+			height: 1.17d
+			id: "4C7AD0CF9E0682D7"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 12.5d
+		}
+		{
+			height: 1.17d
+			id: "384F0453210D02DA"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 12.5d
+		}
+		{
+			height: 1.17d
+			id: "56D2ED5FDB3F7E50"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 4.0d
+			y: 12.5d
+		}
+		{
+			height: 1.17d
+			id: "0D2A84E2CDAFF4CA"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 5.0d
+			y: 12.5d
+		}
+		{
+			height: 1.17d
+			id: "4947D4F931D4C2A0"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: 12.5d
+		}
+		{
+			height: 1.17d
+			id: "163BB7E6CD7B6AE8"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: 12.5d
+		}
+		{
+			height: 1.17d
+			id: "74413DC35476C917"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 12.5d
+		}
+		{
+			height: 1.17d
+			id: "3EFA2DE7C2ECC5AA"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 12.5d
+		}
+		{
+			height: 1.17d
+			id: "55F0664B3C3F2112"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 12.5d
+		}
+		{
+			height: 1.17d
+			id: "0FC7D26CC00A9BDC"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 12.5d
+		}
+		{
+			height: 1.17d
+			id: "6C7DA7269DA99C0F"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 12.5d
+		}
+		{
+			height: 1.17d
+			id: "3A7BCE57BB658974"
+			image: "tetra:block/seeping_bedrock_active"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 14.5d
+		}
+		{
+			height: 1.17d
+			id: "075B32B5783ABCE3"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 15.5d
+		}
+		{
+			height: 1.17d
+			id: "1B6545C561F6E891"
+			image: "tetra:block/seeping_bedrock_inactive"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: 15.5d
+		}
+		{
+			height: 1.17d
+			id: "54A561996E577380"
+			image: "tetra:block/seeping_bedrock_active"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 16.5d
+		}
+		{
+			height: 1.17d
+			id: "3700C52CEE9C72CD"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: 16.5d
+		}
+		{
+			height: 1.17d
+			id: "429BC5C5F8971F8F"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 16.5d
+		}
+		{
+			height: 1.17d
+			id: "5E1576B048791E54"
+			image: "tetra:block/seeping_bedrock_inactive"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 16.5d
+		}
+		{
+			height: 1.17d
+			id: "066D17C3CE9C18FF"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 15.5d
+		}
+		{
+			height: 1.17d
+			id: "3788B9F69376BF2F"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 16.5d
+		}
+		{
+			height: 1.17d
+			id: "3787CDB223630694"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 14.5d
+		}
+		{
+			height: 1.17d
+			id: "7708B2983FCF3CE3"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 16.5d
+		}
+		{
+			height: 1.17d
+			id: "0B345452A9AE6FB3"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 16.5d
+		}
+		{
+			height: 1.17d
+			id: "35E33AEAB9D42D0F"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 4.0d
+			y: 16.5d
+		}
+		{
+			height: 1.17d
+			id: "0D5828D252DB6DDF"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 5.0d
+			y: 16.5d
+		}
+		{
+			height: 1.17d
+			id: "7913E11B920FEE5D"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 5.0d
+			y: 15.5d
+		}
+		{
+			height: 1.17d
+			id: "6710B9C9F8AB4F2B"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: 14.5d
+		}
+		{
+			height: 1.17d
+			id: "6BCA5515E49E6E07"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: 15.5d
+		}
+		{
+			height: 1.17d
+			id: "1B954D8E09D17D44"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: 16.5d
+		}
+		{
+			height: 1.17d
+			id: "1A1D0568085E97B9"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: 16.5d
+		}
+		{
+			height: 1.17d
+			id: "6FF4D69CBB336F30"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 16.5d
+		}
+		{
+			height: 1.17d
+			id: "7BD76C6948BF37AA"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 16.5d
+		}
+		{
+			height: 1.17d
+			id: "24D9D7971A677E40"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 16.5d
+		}
+		{
+			height: 1.17d
+			id: "25292F3051058A23"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 16.5d
+		}
+		{
+			height: 1.17d
+			id: "6ABFFE045A35295E"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 16.5d
+		}
+		{
+			height: 1.17d
+			id: "457C4F3399067939"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 15.5d
+		}
+		{
+			height: 1.17d
+			id: "3B0064708DA9F5E9"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 15.5d
+		}
+		{
+			height: 1.17d
+			id: "32180726408BD577"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 14.5d
+		}
+		{
+			height: 1.17d
+			id: "631182C8D91AB29C"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 15.5d
+		}
+		{
+			height: 1.17d
+			id: "6864C1CDA1497E32"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 14.5d
+		}
+		{
+			height: 1.17d
+			id: "1CD7ABD90ED2D1D6"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 4.0d
+			y: 14.5d
+		}
+		{
+			height: 1.17d
+			id: "606B947B503D1536"
+			image: "tetra:block/extractor_pipe_powered"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 12.5d
+		}
+		{
+			height: 1.17d
+			id: "274607AB46AB17C6"
+			image: "tetra:block/extractor_pipe_powered"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: 13.5d
+		}
+		{
+			height: 1.17d
+			id: "43B5AE0EB0413D07"
+			image: "tetra:block/extractor_pipe_powered"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 13.5d
+		}
+		{
+			height: 1.17d
+			id: "2CA5302A681AE881"
+			image: "tetra:block/extractor_pipe_powered"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 14.5d
+		}
+		{
+			height: 1.17d
+			id: "5ACC1C888FF60EE2"
+			image: "tetra:block/extractor_pipe_powered"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: 15.5d
+		}
+		{
+			height: 1.17d
+			id: "2C78D9B11511803B"
+			image: "minecraft:block/lava_still"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: 14.5d
+		}
+		{
+			height: 1.17d
+			id: "27726E4777508E8E"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 15.5d
+		}
+		{
+			height: 1.17d
+			id: "74ACF3CF678A3C7E"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 15.5d
+		}
+		{
+			height: 1.17d
+			id: "20C078F409A59CB9"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 4.0d
+			y: 15.5d
+		}
+		{
+			height: 1.17d
+			id: "6D49A44177385E30"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 5.0d
+			y: 14.5d
+		}
+		{
+			height: 1.17d
+			id: "2B8AA11BC24254EA"
+			image: "minecraft:block/deepslate_diamond_ore"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: 15.5d
+		}
+		{
+			height: 1.17d
+			id: "26A91B33C67B39B8"
+			image: "minecraft:block/deepslate_diamond_ore"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: 14.5d
+		}
+		{
+			height: 1.17d
+			id: "32BDB5752287E802"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 14.5d
+		}
+		{
+			height: 1.17d
+			id: "1110FD0EAEC5AE9D"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 15.5d
+		}
+		{
+			height: 1.17d
+			id: "0513DD78EC440A15"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 15.5d
+		}
+		{
+			height: 1.17d
+			id: "1F6CFBBF51132517"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 14.5d
+		}
+		{
+			height: 1.17d
+			id: "04155D6935B4F06D"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 14.5d
+		}
+		{
+			height: 1.17d
+			id: "0C7C3E7CB3A5FBD8"
+			image: "minecraft:block/deepslate_redstone_ore"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: 13.5d
+		}
+		{
+			height: 1.17d
+			id: "3B085AA3494597A3"
+			image: "minecraft:block/deepslate_redstone_ore"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: 14.5d
+		}
+		{
+			height: 1.17d
+			id: "032E235955153645"
+			image: "tetra:block/forged_platform_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: 10.5d
+		}
+		{
+			height: 1.17d
+			id: "485D399A91722FF0"
+			image: "tetra:block/forged_platform_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: 10.5d
+		}
+		{
+			height: 1.17d
+			id: "6E4307586FC70628"
+			image: "tetra:block/forged_platform_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 4.0d
+			y: 11.5d
+		}
+		{
+			height: 1.17d
+			id: "60115F99F8338233"
+			image: "tetra:block/forged_platform_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 5.0d
+			y: 11.5d
+		}
+		{
+			height: 1.17d
+			id: "6F7D5F688F971514"
+			image: "tetra:block/forged_platform_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: 11.5d
+		}
+		{
+			height: 1.17d
+			id: "358D2BC5F64FE63F"
+			image: "tetra:block/forged_platform_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: 11.5d
+		}
+		{
+			height: 1.17d
+			id: "442AAD8A5221FF43"
+			image: "tetra:block/forged_platform_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: 11.5d
+		}
+		{
+			height: 1.17d
+			id: "4D5AFE9D0392BEF0"
+			image: "tetra:block/forged_platform_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: 11.5d
+		}
+		{
+			height: 1.17d
+			id: "0751A84C0D37C697"
+			image: "tetra:block/forged_platform_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: 11.5d
+		}
+		{
+			height: 1.17d
+			id: "5F9E7A7015528E62"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: 11.5d
+		}
+		{
+			height: 1.17d
+			id: "78FB4F88345ED118"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: 11.5d
+		}
+		{
+			height: 1.17d
+			id: "2D2C3F5D454E46EE"
+			image: "minecraft:block/lava_still"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: 14.5d
+		}
+		{
+			height: 1.17d
+			id: "30B52F8297D14530"
+			image: "minecraft:block/lava_still"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: 15.5d
+		}
+		{
+			height: 1.17d
+			id: "36721FE55D7CB920"
+			image: "minecraft:block/lava_still"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 14.5d
+		}
+		{
+			height: 1.17d
+			id: "243F8A599FA7AEBB"
+			image: "minecraft:block/lava_still"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: 14.5d
+		}
+		{
+			height: 1.17d
+			id: "446640E1EEE4875C"
+			image: "minecraft:block/lava_still"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: 15.5d
+		}
+		{
+			height: 1.17d
+			id: "2F34E1746CA90626"
+			image: "tetra:block/seeping_bedrock_inactive"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: 16.5d
+		}
+		{
+			height: 1.17d
+			id: "2DAECDC42794E26C"
+			image: "tetra:block/forged_crate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: -90.0d
+			width: 1.17d
+			x: -2.0d
+			y: 10.5d
+		}
+		{
+			height: 1.17d
+			id: "54FDAE6162BEA1FF"
+			image: "minecraft:block/grass_block_snow"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: -3.5d
+		}
+		{
+			height: 1.17d
+			id: "6F7AB84A7902519D"
+			image: "minecraft:block/grass_block_snow"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 9.0d
+			y: -2.5d
+		}
+		{
+			height: 1.17d
+			id: "0205CEED799F15E9"
+			image: "minecraft:block/grass_block_snow"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -3.0d
+			y: -2.5d
+		}
+		{
+			height: 1.17d
+			id: "1A30A36CDE8E2ADC"
+			image: "minecraft:block/grass_block_snow"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 2.0d
+			y: -2.5d
+		}
+		{
+			height: 1.17d
+			id: "26E15730B1A34A90"
+			image: "minecraft:block/grass_block_snow"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 5.0d
+			y: -2.5d
+		}
+		{
+			height: 1.17d
+			id: "5FCE79087C19E632"
+			image: "minecraft:block/grass_block_snow"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			height: 1.17d
+			id: "313593887BDF2640"
+			image: "minecraft:block/grass_block_snow"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 7.0d
+			y: -2.5d
+		}
+		{
+			height: 1.17d
+			id: "15D43B051C74FC80"
+			image: "minecraft:block/grass_block_snow"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 8.0d
+			y: -2.5d
+		}
+		{
+			height: 1.17d
+			id: "7B3E7103B0A2F5EC"
+			image: "minecraft:block/grass_block_snow"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 3.0d
+			y: -2.5d
+		}
+		{
+			height: 1.17d
+			id: "1190A5F9BCEC8080"
+			image: "minecraft:block/grass_block_snow"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			height: 1.17d
+			id: "5132B8EA5110473B"
+			image: "minecraft:block/grass_block_snow"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 1.0d
+			y: -2.5d
+		}
+		{
+			height: 1.17d
+			id: "40CE01D6D80EAED9"
+			image: "minecraft:block/grass_block_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 11.0d
+			y: -2.5d
+		}
+		{
+			height: 1.17d
+			id: "441AD6C67756FA19"
+			image: "minecraft:block/grass_block_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 10.0d
+			y: -2.5d
+		}
+		{
+			height: 1.17d
+			id: "6169126757B5B97C"
+			image: "minecraft:block/grass_block_snow"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			height: 1.17d
+			id: "420ADA9DFEE41A39"
+			image: "minecraft:block/grass_block_snow"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: -2.5d
+		}
+		{
+			height: 1.17d
+			id: "201CFE922D6AFEE2"
+			image: "minecraft:block/dirt"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -2.0d
+			y: -2.5d
+		}
+		{
+			height: 1.17d
+			id: "22AC912CBA3A58D7"
+			image: "minecraft:block/dirt"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			id: "6672850D8A43B725"
+			image: "eclipticseasons:block/snowy_tall_grass_top"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.0d
+			y: -4.5d
+		}
+		{
+			height: 1.17d
+			id: "7E5DDAE3DA1860E5"
+			image: "minecraft:block/grass_block_side"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: 12.0d
+			y: -2.5d
+		}
+		{
+			height: 1.17d
+			id: "394DBFB13B2762BA"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 1.5d
+		}
+		{
+			height: 1.17d
+			id: "786602F71264D7AE"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			height: 1.17d
+			id: "6EA8FC1611AA7806"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 3.5d
+		}
+		{
+			height: 1.17d
+			id: "0FCFAD25C0EE8955"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 4.5d
+		}
+		{
+			height: 1.17d
+			id: "22851995A39FA2CB"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 5.5d
+		}
+		{
+			height: 1.17d
+			id: "0A14E691891042BB"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 6.5d
+		}
+		{
+			height: 1.17d
+			id: "1AD8ABA84B0CA249"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 7.5d
+		}
+		{
+			height: 1.17d
+			id: "360C8072D8E5C9BE"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 8.5d
+		}
+		{
+			height: 1.17d
+			id: "21656995158299A5"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 9.5d
+		}
+		{
+			height: 1.17d
+			id: "0F4776D73D2DB3EE"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 10.5d
+		}
+		{
+			height: 1.17d
+			id: "19F8E714F08E1EA5"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 11.5d
+		}
+		{
+			height: 1.17d
+			id: "4F957B4FB2897197"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 12.5d
+		}
+		{
+			height: 1.17d
+			id: "5E16CBD51D6364B2"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 13.5d
+		}
+		{
+			height: 1.17d
+			id: "25278CB6A91F3D0D"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 14.5d
+		}
+		{
+			height: 1.17d
+			id: "00E67162861D86DE"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 0.5d
+		}
+		{
+			height: 1.17d
+			id: "5FC40029B107D410"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 1.5d
+		}
+		{
+			height: 1.17d
+			id: "049AE459C0C9B9FF"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 2.0d
+		}
+		{
+			height: 1.17d
+			id: "7F1812D0684C5481"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 3.0d
+		}
+		{
+			height: 1.17d
+			id: "1F66AF7CF370ADC6"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 3.5d
+		}
+		{
+			height: 1.17d
+			id: "6D09E0F6C9A8A83E"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 4.5d
+		}
+		{
+			height: 1.17d
+			id: "222E67D9236C2757"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 5.5d
+		}
+		{
+			height: 1.17d
+			id: "19DD9ECD89C0F88D"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 6.5d
+		}
+		{
+			height: 1.17d
+			id: "2E4016528E5A6010"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 7.5d
+		}
+		{
+			height: 1.17d
+			id: "42842D10A2E4F834"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 8.5d
+		}
+		{
+			height: 1.17d
+			id: "11F502E5666F7293"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 9.5d
+		}
+		{
+			height: 1.17d
+			id: "4FB7B92F633117A6"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 10.5d
+		}
+		{
+			height: 1.17d
+			id: "318A25DB9B59C1AE"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 11.5d
+		}
+		{
+			height: 1.17d
+			id: "6601CC00E5017758"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 12.5d
+		}
+		{
+			height: 1.17d
+			id: "53F43CC2EAA8D423"
+			image: "minecraft:block/deepslate"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 13.5d
+		}
+		{
+			height: 1.17d
+			id: "48B7F01508FE5F13"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: -0.5d
+		}
+		{
+			height: 1.17d
+			id: "6A04A64F0DDC9614"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 0.5d
+		}
+		{
+			height: 1.17d
+			id: "25C861B66F333F0D"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -4.0d
+			y: -0.5d
+		}
+		{
+			height: 1.17d
+			id: "38F3F92F87B490D4"
+			image: "minecraft:textures/gui/advancements/backgrounds/stone.png"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: -0.5d
+		}
+		{
+			height: 1.17d
+			id: "2CC89839B1E63E90"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 14.5d
+		}
+		{
+			height: 1.17d
+			id: "7E09F6F5E1A84CC9"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 15.5d
+		}
+		{
+			height: 1.17d
+			id: "7B77005914AD0D63"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: 16.5d
+		}
+		{
+			height: 1.17d
+			id: "3EB8A68836EC1DC0"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 15.5d
+		}
+		{
+			height: 1.17d
+			id: "4DC204D43CE0B2D4"
+			image: "minecraft:block/bedrock"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: 16.5d
+		}
+		{
+			height: 1.17d
+			id: "7C703D531BB9611F"
+			image: "minecraft:block/grass_block_snow"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: -2.5d
+		}
+		{
+			height: 1.17d
+			id: "309C459868E74FC2"
+			image: "minecraft:block/grass_block_snow"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: -2.5d
+		}
+		{
+			height: 1.17d
+			id: "590426329D304459"
+			image: "minecraft:block/dirt"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -5.0d
+			y: -1.5d
+		}
+		{
+			height: 1.17d
+			id: "078313AA9C59ACF5"
+			image: "minecraft:block/dirt"
+			quest_enhance_exclude_from_box_selection: 0b
+			rotation: 0.0d
+			width: 1.17d
+			x: -6.0d
+			y: -1.5d
+		}
+	]
+	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"70988A6AD2A847CC"
+				"15227B34FECD8131"
+			]
+			dependency_requirement: "one_started"
+			icon: {
+				id: "tetra:hammer_base"
+			}
+			id: "5A6D79DE721FDC09"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "539ABAA53C57393B"
+				item: {
+					count: 1
+					id: "minecraft:leather"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "tetra:upgrades/hammer_2"
+				criterion: ""
+				id: "6DDFFF37A49F007A"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["57CB54C976B1A7F3"]
+			icon: {
+				id: "tetra:basic_workbench"
+			}
+			id: "0B417F149D8B4ED5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "17BE1094E5770D56"
+				item: {
+					count: 1
+					id: "minecraft:iron_ingot"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				advancement: "tetra:upgrades/workbench"
+				criterion: ""
+				id: "0F9C8EB8462A64F8"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"15227B34FECD8131"
+				"5A6D79DE721FDC09"
+			]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "tetra:hammer_base"
+			}
+			id: "6CE10FD43D4FB06A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "0D29D3CBA2595116"
+				item: {
+					count: 1
+					id: "minecraft:rabbit_hide"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "tetra:upgrades/hammer_3"
+				criterion: ""
+				id: "6E4994A19AC34E1A"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["16D02C3A2328C706"]
+			icon: {
+				id: "tetra:forged_workbench"
+			}
+			id: "22948EA51ED44E63"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "779B6EB632C88FEF"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [{
+				advancement: "tetra:spelunking/ancient_ruins"
+				criterion: ""
+				id: "5B6D3DAF73A0BA4C"
+				type: "advancement"
+			}]
+			x: 3.75d
+			y: 1.5d
+		}
+		{
+			dependencies: ["22948EA51ED44E63"]
+			icon: {
+				id: "tetra:forged_platform"
+			}
+			id: "5555DB0FF8A6282C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2BA1684444FD1BC2"
+				type: "checkmark"
+			}]
+			x: 3.75d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"22948EA51ED44E63"
+				"6993F7FC751ADB38"
+			]
+			icon: {
+				id: "tetra:forged_workbench"
+			}
+			id: "7A9DBC659CF9F16A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "39EFA74EFC240BF0"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "pentagon"
+			size: 1.5d
+			tasks: [
+				{
+					icon: {
+						id: "tetra:hammer_base"
+					}
+					id: "7DC56C8752CA872B"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "tetra:hammer_base"
+					type: "observation"
+				}
+				{
+					id: "70A196F18D882403"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "tetra:forged_workbench"
+					type: "observation"
+				}
+			]
+			x: 3.75d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"5E1DB9E0E6D42440"
+				"0277D08366772667"
+			]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:obsidian"
+			}
+			id: "2C45BF71BECF6F56"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				advancement: "tetra:upgrades/hammer_5"
+				criterion: ""
+				id: "36E7FDB2A97F5702"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["761964547C5C2C6E"]
+			icon: {
+				id: "tetra:planar_stabilizer"
+			}
+			id: "3D81F66FE42EDF81"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1B002C8D2BDF2E55"
+				item: { count: 1, id: "tetra:planar_stabilizer" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["22948EA51ED44E63"]
+			icon: {
+				id: "tetra:forged_container"
+			}
+			id: "5CACDF74C673B52A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "14031F8F0DEDA3AE"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "tetra:forged_container"
+				type: "observation"
+			}]
+			x: 5.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"5E1DB9E0E6D42440"
+				"2C45BF71BECF6F56"
+				"0277D08366772667"
+			]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "tetra:hammer_base"
+			}
+			id: "108873A7A16C93A3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "522FCF4811A60BE5"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				advancement: "tetra:upgrades/hammer_6"
+				criterion: ""
+				id: "41E16E8D6AFF8CBF"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["15227B34FECD8131"]
+			icon: {
+				id: "tetra:basic_workbench"
+			}
+			id: "57CB54C976B1A7F3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6EF22C89F214545A"
+				item: {
+					count: 1
+					id: "minecraft:crafting_table"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3429C2F55FB054F0"
+				item: { count: 1, id: "tetra:holo" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7A9DBC659CF9F16A"]
+			icon: {
+				id: "tetra:seeping_bedrock"
+			}
+			id: "57F16658F8B7E80A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					icon: {
+						id: "tetra:extractor_pipe"
+					}
+					id: "5B83ECBFF9F100CE"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "tetra:extractor_pipe"
+					type: "observation"
+				}
+				{
+					icon: {
+						id: "tetra:core_extractor"
+					}
+					id: "3C38809622B6A5F2"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "tetra:core_extractor"
+					type: "observation"
+				}
+				{
+					id: "090E62CE4639D985"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "tetra:transfer_unit"
+					type: "observation"
+				}
+			]
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["761964547C5C2C6E"]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "tetra:chthonic_extractor"
+			}
+			id: "6993F7FC751ADB38"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "05CABEC9AA03DA4A"
+				item: {
+					count: 1
+					id: "tetra:thermal_cell"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4E8F27853059502E"
+				item: { count: 1, id: "tetra:thermal_cell" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["22948EA51ED44E63"]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "tetra:metal_scrap"
+			}
+			id: "19BD9F83352F0561"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "5A6504FE2ECCF954"
+				item: {
+					count: 1
+					id: "tetra:metal_scrap"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5A5CA460580E7CE6"
+				item: { count: 1, id: "tetra:metal_scrap" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0B417F149D8B4ED5"]
+			icon: {
+				id: "tetra:geode"
+			}
+			id: "4E731D351D54D91E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6AB98E103D8BA605"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "2122470CF0D19464"
+				item: { count: 1, id: "tetra:geode" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["108873A7A16C93A3"]
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "299E2462A3710039"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "12EF78D217264A3D"
+				item: {
+					count: 1
+					id: "minecraft:nether_star"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				id: "64C3AB864E49B83C"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"15227B34FECD8131"
+				"5A6D79DE721FDC09"
+				"6CE10FD43D4FB06A"
+			]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "minecraft:blackstone"
+			}
+			id: "0277D08366772667"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "4F9451F577F050DB"
+				item: {
+					count: 1
+					id: "minecraft:twisting_vines"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "tetra:upgrades/hammer_4"
+				criterion: ""
+				id: "5C094015C742DF4F"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"0277D08366772667"
+				"6CE10FD43D4FB06A"
+				"1CB33EA048068637"
+				"15227B34FECD8131"
+				"5A6D79DE721FDC09"
+			]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "tetra:forged_wall"
+			}
+			id: "16D02C3A2328C706"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4B5640E32F21C931"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["22948EA51ED44E63"]
+			icon: {
+				id: "tetra:forged_crate"
+			}
+			id: "761964547C5C2C6E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "55F704AB765008DD"
+				observation_type: "block"
+				observe_type: 0
+				timer: 0L
+				to_observe: "tetra:forged_crate"
+				type: "observation"
+			}]
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7A9DBC659CF9F16A"]
+			icon: {
+				id: "tetra:quick_latch"
+			}
+			id: "1863FD9872645EA2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				advancement: "tetra:spelunking/hammer_jam"
+				criterion: ""
+				id: "5720F34CB41ADE54"
+				type: "advancement"
+			}]
+			x: 3.75d
+			y: 6.0d
+		}
+		{
+			dependencies: ["19BD9F83352F0561"]
+			icon: {
+				id: "tetra:geode"
+			}
+			id: "582C8B77BF5BCD41"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "198C3642FE0C87F6"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "7BD8367E6A244C1B"
+				item: { count: 1, id: "northstar:martian_steel_ingot" }
+				type: "item"
+			}]
+			x: 7.75d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3D81F66FE42EDF81"]
+			icon: {
+				id: "minecraft:enchanted_book"
+			}
+			id: "20B30D10E08EB159"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "441FA4C794562470"
+				type: "checkmark"
+			}]
+			x: 11.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0B417F149D8B4ED5"]
+			icon: {
+				id: "minecraft:iron_sword"
+			}
+			id: "550A19B72855B474"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			tasks: [{
+				advancement: "tetra:upgrades/sword_upgrade"
+				criterion: ""
+				id: "4FEE77EA5652A0E2"
+				type: "advancement"
+			}]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0B417F149D8B4ED5"]
+			icon: {
+				id: "tetra:rack"
+			}
+			id: "65E6A1004A7DA27C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "4F8A0D75503A37AE"
+				item: {
+					count: 1
+					id: "minecraft:iron_ingot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "72284E9C0902A143"
+				item: { count: 1, id: "tetra:rack" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["0B417F149D8B4ED5"]
+			icon: {
+				id: "minecraft:shield"
+			}
+			id: "033BB60A13DEFD81"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			tasks: [
+				{
+					advancement: "tetra:upgrades/shield_upgrade"
+					criterion: ""
+					id: "5CAC1F9A7F7DE439"
+					type: "advancement"
+				}
+				{
+					id: "2A359DF75F809166"
+					item: { count: 1, id: "minecraft:shield" }
+					type: "item"
+				}
+			]
+			x: 5.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0B417F149D8B4ED5"]
+			icon: {
+				id: "minecraft:bow"
+			}
+			id: "2E8CD8B82C5838AF"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			tasks: [{
+				advancement: "tetra:upgrades/bow_upgrade"
+				criterion: ""
+				id: "2E0276B54F810535"
+				type: "advancement"
+			}]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0B417F149D8B4ED5"]
+			icon: {
+				id: "minecraft:iron_pickaxe"
+			}
+			id: "0E917414701F0C6C"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			tasks: [{
+				advancement: "tetra:upgrades/tool_upgrade"
+				criterion: ""
+				id: "3008A0DAD5B5D32B"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0B417F149D8B4ED5"]
+			icon: {
+				id: "minecraft:iron_shovel"
+			}
+			id: "7BBABE05EF8C8B93"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			tasks: [{
+				id: "78D44D2A8E17C55C"
+				item: { components: { "ftbfiltersystem:filter": "or(item_tag(c:tools/shovels))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0B417F149D8B4ED5"]
+			icon: {
+				id: "cataclysm:belt_of_beginner"
+			}
+			id: "48F3DF24DC2E2149"
+			quest_enhance_disable_scroll_paging: false
+			shape: "rsquare"
+			tasks: [
+				{
+					advancement: "tetra:upgrades/toolbelt"
+					criterion: ""
+					id: "07B1E68993BB26BB"
+					type: "advancement"
+				}
+				{
+					id: "6BB6416EE4AC1595"
+					item: { count: 1, id: "tetra:modular_toolbelt" }
+					type: "item"
+				}
+			]
+			x: 6.5d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "createdieselgenerators:hammer"
+			}
+			id: "70988A6AD2A847CC"
+			quest_enhance_disable_scroll_paging: false
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "3208097EC7AE20C3"
+				type: "checkmark"
+			}]
+			x: -2.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["70988A6AD2A847CC"]
+			dependency_requirement: "one_started"
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						"double/basic_hammer_left_material": "basic_hammer/oak"
+						"double/basic_hammer_right_material": "basic_hammer/oak"
+						"double/basic_handle_material": "basic_handle/stick"
+						"double/handle": "double/basic_handle"
+						"double/head_left": "double/basic_hammer_left"
+						"double/head_right": "double/basic_hammer_right"
+						id: "c5477c60-6266-4654-a5ef-91690731d48e"
+					}
+					"minecraft:damage": 0
+					"minecraft:max_damage": 83
+					"minecraft:tool": {
+						rules: [{
+							blocks: "#minecraft:mineable/hammer"
+							correct_for_drops: 1b
+							speed: 4.1665f
+						}]
+					}
+				}
+				id: "tetra:modular_double"
+			}
+			id: "15227B34FECD8131"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "4503D977B994C415"
+				item: {
+					count: 1
+					id: "minecraft:vine"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				advancement: "tetra:upgrades/root"
+				criterion: ""
+				id: "44EF0352DF71CFBD"
+				type: "advancement"
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["761964547C5C2C6E"]
+			icon: {
+				id: "tetra:combustion_chamber"
+			}
+			id: "33FD5DECA1F87303"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6DA4FB9F66C8A35F"
+				item: { count: 1, id: "tetra:combustion_chamber" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["761964547C5C2C6E"]
+			icon: {
+				id: "tetra:thermal_cell"
+			}
+			id: "657C5D95A638CF1B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "58805C0F2F8C0DFD"
+				item: { count: 1, id: "tetra:vent_plate" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["761964547C5C2C6E"]
+			icon: {
+				id: "tetra:extractor_pipe"
+			}
+			id: "3CDC7D6108B39DBE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5215D651B4CC103F"
+				item: { count: 1, id: "tetra:lubricant_dispenser" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["7A9DBC659CF9F16A"]
+			icon: {
+				id: "tetra:forged_workbench"
+			}
+			id: "5E1DB9E0E6D42440"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "3836568F9E633036"
+					item: { count: 1, id: "tetra:forged_workbench" }
+					type: "item"
+				}
+				{
+					id: "327BA9E80CA79E54"
+					item: { count: 1, id: "tetra:hammer_base" }
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["70988A6AD2A847CC"]
+			icon: {
+				id: "minecraft:diamond_sword"
+			}
+			id: "776CD960DD534AE1"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 1.0d
+			tasks: [{
+				id: "23F3F082B15B1623"
+				type: "checkmark"
+			}]
+			x: -2.25d
+			y: -1.5d
+		}
+	]
+}

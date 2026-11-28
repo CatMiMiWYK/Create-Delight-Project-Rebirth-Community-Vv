@@ -1,0 +1,35 @@
+{
+    "criteria":  {
+                     "ice":  {
+                                 "trigger":  "minecraft:location",
+                                 "conditions":  {
+                                                    "player":  {
+                                                                   "location":  {
+                                                                                    "structure":  "totw_modded:ice"
+                                                                                }
+                                                               }
+                                                }
+                             }
+                 },
+    "parent":  "totw_modded:root",
+    "display":  {
+                    "announce_to_chat":  true,
+                    "description":  {
+                                        "translate":  "totw_modded.advancement.ice_tower.description"
+                                    },
+                    "icon":  {
+                                 "item":  "minecraft:blue_ice"
+                             },
+                    "show_toast":  true,
+                    "frame":  "task",
+                    "hidden":  false,
+                    "title":  {
+                                  "translate":  "totw_modded.advancement.ice_tower.title"
+                              }
+                },
+    "requirements":  [
+                         [
+                             "ice"
+                         ]
+                     ]
+}

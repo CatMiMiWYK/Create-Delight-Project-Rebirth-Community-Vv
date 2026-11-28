@@ -1,0 +1,13 @@
+name = "MidnightLib 1.10.0 - Neoforge 1.21.1"
+filename = "midnightlib-neoforge-1.10.0+1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "540612caebec8a02a8774488e03982488b6bbba9"
+url = "https://cdn.modrinth.com/data/codAaoxh/versions/vcVnfiCM/midnightlib-neoforge-1.10.0%2B1.21.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "codAaoxh"
+version = "vcVnfiCM"

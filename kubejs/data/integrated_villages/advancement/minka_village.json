@@ -1,0 +1,43 @@
+{
+    "criteria":  {
+                     "in_minka_village":  {
+                                              "trigger":  "minecraft:location",
+                                              "conditions":  {
+                                                                 "player":  [
+                                                                                {
+                                                                                    "condition":  "minecraft:entity_properties",
+                                                                                    "entity":  "this",
+                                                                                    "predicate":  {
+                                                                                                      "location":  {
+                                                                                                                       "structure":  "integrated_villages:quark/minka_village"
+                                                                                                                   }
+                                                                                                  }
+                                                                                }
+                                                                            ]
+                                                             }
+                                          }
+                 },
+    "parent":  "integrated_villages:integrated_villages_root",
+    "display":  {
+                    "announce_to_chat":  true,
+                    "description":  {
+                                        "translate":  "integrated_villages.advancements.minka_village.description"
+                                    },
+                    "show_toast":  true,
+                    "icon":  {
+                                 "item":  "minecraft:pink_petals"
+                             },
+                    "hidden":  false,
+                    "title":  {
+                                  "translate":  "integrated_villages.advancements.minka_village.title"
+                              }
+                },
+    "requirements":  [
+                         [
+                             "in_minka_village"
+                         ]
+                     ],
+    "rewards":  {
+                    "experience":  100
+                }
+}

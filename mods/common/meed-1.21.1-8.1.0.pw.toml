@@ -1,0 +1,13 @@
+name = "MEED-1.21.1-8.1.0 (Brazilian Expansion Update)"
+filename = "meed-1.21.1-8.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e5585c526506b2634f7e59a89563f77821e58095"
+url = "https://cdn.modrinth.com/data/1dxbxzCg/versions/bEXmd5py/meed-1.21.1-8.1.0.jar"
+
+[update]
+[update.modrinth]
+mod-id = "1dxbxzCg"
+version = "bEXmd5py"

@@ -1,0 +1,19 @@
+{
+  "slots": ["mmt_ring/inlay"],
+  "materialSlotCount": 1,
+  "requirement": {
+    "type": "tetra:locked",
+    "key": "tetra:mmt_curios/magnetic_precision"
+  },
+  "displayType": "major",
+  "glyph": { "textureX": 176, "textureY": 48 },
+  "outcomes": [
+    {
+      "materials": [],
+      "countFactor": 1,
+      "moduleKey": "mmt_ring/inlay/tracking",
+      "moduleVariant": "inlay/tracking"
+    }
+  ],
+  "replace": true
+}

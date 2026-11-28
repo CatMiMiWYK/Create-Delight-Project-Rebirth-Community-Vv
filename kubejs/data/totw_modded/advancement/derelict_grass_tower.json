@@ -1,0 +1,35 @@
+{
+    "criteria":  {
+                     "derelict_grass":  {
+                                            "trigger":  "minecraft:location",
+                                            "conditions":  {
+                                                               "player":  {
+                                                                              "location":  {
+                                                                                               "structure":  "totw_modded:derelict_grass"
+                                                                                           }
+                                                                          }
+                                                           }
+                                        }
+                 },
+    "parent":  "totw_modded:root",
+    "display":  {
+                    "announce_to_chat":  true,
+                    "description":  {
+                                        "translate":  "totw_modded.advancement.derelict_grass_tower.description"
+                                    },
+                    "icon":  {
+                                 "item":  "minecraft:mossy_cobblestone"
+                             },
+                    "show_toast":  true,
+                    "frame":  "task",
+                    "hidden":  false,
+                    "title":  {
+                                  "translate":  "totw_modded.advancement.derelict_grass_tower.title"
+                              }
+                },
+    "requirements":  [
+                         [
+                             "derelict_grass"
+                         ]
+                     ]
+}

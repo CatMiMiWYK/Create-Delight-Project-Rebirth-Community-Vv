@@ -1,0 +1,3124 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create_interiors"
+	group: "7A00000000000001"
+	icon: {
+		id: "create:red_seat"
+	}
+	id: "68AA10D59C4E7CEB"
+	images: [ ]
+	order_index: 10
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0B3E3CDFD6607DE0"]
+			id: "787735334C76F312"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "0DFEF2B44A359B81"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "157AD2746E42AE34"
+					type: "random"
+				}
+				{
+					id: "54E0E8A518D698E6"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "66A8D8842DA14B1E"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "0739C6FF05E9D445"
+				item: { count: 1, id: "create:white_seat" }
+				type: "item"
+			}]
+			x: 9.625d
+			y: 0.0d
+		}
+		{
+			dependencies: ["46D3B104FDA42E44"]
+			id: "2B78716AFA762871"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "202EEB25656DEBD1"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7800A3F1EAF60565"
+					type: "random"
+				}
+				{
+					id: "1C79EFBF73E35FBE"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "38611F040A8CB783"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "66BFA52F1957B981"
+				item: { count: 1, id: "create:red_seat" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0CFCA0E2A5DAC0EF"]
+			id: "707D6AB682807C7A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "3FD328C1CA77B1E3"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "47FB3969C991FD56"
+					type: "random"
+				}
+				{
+					id: "5B89BA564DBD4BEE"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "75F67F1C8875ABE6"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "490C293D779437D2"
+				item: { count: 1, id: "create:orange_seat" }
+				type: "item"
+			}]
+			x: -9.625d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0057091087F93369"]
+			id: "4546E59E305FA58C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "7DAE7FC62574D591"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1355C9FACCF129D6"
+					type: "random"
+				}
+				{
+					id: "404EE54EA84667D7"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6F5E9E06B1D054AD"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "75375D1C6625CCEE"
+				item: { count: 1, id: "create:magenta_seat" }
+				type: "item"
+			}]
+			x: 1.375d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4F99F8D62C2E9D33"]
+			id: "6F79A45B3B7C7922"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "63159AA2CA41FEAC"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "38EC31BE9E05DA54"
+					type: "random"
+				}
+				{
+					id: "3E306BFB98CEDD4F"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "15746548429731A3"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "450261A22DD865B1"
+				item: { count: 1, id: "create:light_blue_seat" }
+				type: "item"
+			}]
+			x: -2.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C50C3A24410BC3C"]
+			id: "6072830A6998AA20"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "4C4BC42AB275DFE9"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "22CDF2BEFA60F8EE"
+					type: "random"
+				}
+				{
+					id: "31B86A6D66CEF6F3"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "448BCEF4980E493E"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "0C2B439713DDF61B"
+				item: { count: 1, id: "create:yellow_seat" }
+				type: "item"
+			}]
+			x: -8.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["204DC04BB63BE796"]
+			id: "67E3DE0BBB66C30B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "3CB6F76034AC3B5F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4E53D2F4A616DA51"
+					type: "random"
+				}
+				{
+					id: "2230743F3F56B8E5"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "2149CF432521444D"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "2A0255266EBA87ED"
+				item: { count: 1, id: "create:lime_seat" }
+				type: "item"
+			}]
+			x: -6.875d
+			y: 0.0d
+		}
+		{
+			dependencies: ["00D9CE4397D427BC"]
+			id: "11C4A42A7CF3ECC5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "2C8BBBF0CBB8E7FF"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2347A357ABBCB5B4"
+					type: "random"
+				}
+				{
+					id: "4BDB2C27CBD94DF2"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4AF2F1B856DD078E"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "1089395987059D07"
+				item: { count: 1, id: "create:pink_seat" }
+				type: "item"
+			}]
+			x: 2.75d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6C02188DA80AEDAD"]
+			id: "519F769CD09D01B1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "65326CCB809D6794"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "39FA309A5C817369"
+					type: "random"
+				}
+				{
+					id: "5ADECC4F87031914"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0CE5A15C219D4831"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "031079591FE7D563"
+				item: { count: 1, id: "create:gray_seat" }
+				type: "item"
+			}]
+			x: 6.875d
+			y: 0.0d
+		}
+		{
+			dependencies: ["021AF20A6B63F0B0"]
+			id: "03C35DD849D39960"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "506C06387D7A6347"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "11A93DDB9359DC52"
+					type: "random"
+				}
+				{
+					id: "5C558380237BBD23"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6078F55197A05699"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "27AA8FBDA346F1F9"
+				item: { count: 1, id: "create:light_gray_seat" }
+				type: "item"
+			}]
+			x: 8.25d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64CF1354946D22B8"]
+			id: "0164D7D89151BAC5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "2DC2EC1096C7DEF9"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5392BBC2038C5C62"
+					type: "random"
+				}
+				{
+					id: "52D8D95216DC4772"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "1D73D61751244851"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "400DEBD3617C3042"
+				item: { count: 1, id: "create:cyan_seat" }
+				type: "item"
+			}]
+			x: -4.125d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5722DD2B679A479E"]
+			id: "4B151EB06E665C09"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "48DD89376E4EBB4F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0067CA6768F7E374"
+					type: "random"
+				}
+				{
+					id: "03E7C250301B4852"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "06E80E4D4C1355A5"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "39B4C860B4A5EB9D"
+				item: { count: 1, id: "create:purple_seat" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4E5BFAA7E55C6A83"]
+			id: "7D8A6959DA3F5E94"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "3FF78EB55B61C8A0"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "58B12C41499FC2A6"
+					type: "random"
+				}
+				{
+					id: "3577B7D8D6DA4306"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "092C7DCAA33A4CDC"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "4BCD91B1E3FB8C34"
+				item: { count: 1, id: "create:blue_seat" }
+				type: "item"
+			}]
+			x: -1.375d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3843E8F66DE41E4A"]
+			id: "75383CA7EADFA8F5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "330B39665CED6DB3"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3AD9C7CF1F7D5C67"
+					type: "random"
+				}
+				{
+					id: "0BBE6557C1A4F77F"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "665290761F6ABBAB"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "375CA15BCD554D06"
+				item: { count: 1, id: "create:brown_seat" }
+				type: "item"
+			}]
+			x: 4.125d
+			y: 0.0d
+		}
+		{
+			dependencies: ["134B26C2E1C8A942"]
+			id: "07E534217E6F57AD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "1954448436C11443"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "442F4D889FD3C2F7"
+					type: "random"
+				}
+				{
+					id: "6F01CC22491D580E"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "068E2A2D5C66410A"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "696F35D74C885DD5"
+				item: { count: 1, id: "create:green_seat" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["56B5C0FE19AAEF4B"]
+			id: "434A32B75ADC9EDA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "0F6919D0F51538D5"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "69B2228AF8378350"
+					type: "random"
+				}
+				{
+					id: "39C00850B16F99B2"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "29D5B78E459F4580"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "21DDFA28D0A7045C"
+				item: { count: 1, id: "create:black_seat" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B78716AFA762871"]
+			id: "6DFDDCD9C698FB1D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "77D24BC49A6DB828"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "615B34EEC15A1983"
+					type: "random"
+				}
+				{
+					id: "0194C99B19584FB0"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "62831FCD473A4977"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "03C24F5A692B6F33"
+				item: { count: 1, id: "interiors:red_floor_chair" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["707D6AB682807C7A"]
+			id: "07CD5DFEA3D079F7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "7AEE95085733862F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3D6B6DEBE325DFEB"
+					type: "random"
+				}
+				{
+					id: "7099748BC46E4E77"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "435182EAB576B1A3"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "745834DF6160DEFF"
+				item: { count: 1, id: "interiors:orange_floor_chair" }
+				type: "item"
+			}]
+			x: -9.625d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6072830A6998AA20"]
+			id: "75DDDB65930D90BB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "35B90F345923EF0D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "08EBD3D161B3804B"
+					type: "random"
+				}
+				{
+					id: "6A84ACFF3DD27475"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "09F6B153DE0E974F"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "1D51D43BEE880B90"
+				item: { count: 1, id: "interiors:yellow_floor_chair" }
+				type: "item"
+			}]
+			x: -8.25d
+			y: 1.5d
+		}
+		{
+			dependencies: ["67E3DE0BBB66C30B"]
+			id: "76E15279798C3BBB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "3BDBCF76CEEDD49A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "575B98F04FC6DF34"
+					type: "random"
+				}
+				{
+					id: "15309C5148CC482B"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6FC95ED616FC76E7"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "5593745FFA1327C5"
+				item: { count: 1, id: "interiors:lime_floor_chair" }
+				type: "item"
+			}]
+			x: -6.875d
+			y: 1.5d
+		}
+		{
+			dependencies: ["07E534217E6F57AD"]
+			id: "46F87864666E33F0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "2FD67560C658766F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0BE3312A8E40259A"
+					type: "random"
+				}
+				{
+					id: "7D3BF7ED4DE64D92"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3834C989ACCA3708"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "6AA877E07F205EBF"
+				item: { count: 1, id: "interiors:green_floor_chair" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0164D7D89151BAC5"]
+			id: "7FB9E9293C962C34"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "15AB8B03FA930939"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7262D52124390D66"
+					type: "random"
+				}
+				{
+					id: "4ACF54E452264404"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "28A444C697A94FF1"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "0295A7E1F3EC4A10"
+				item: { count: 1, id: "interiors:cyan_floor_chair" }
+				type: "item"
+			}]
+			x: -4.125d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6F79A45B3B7C7922"]
+			id: "398BA75CFB6FB80E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "2529E421F832D41C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "76377CAA20BCFF30"
+					type: "random"
+				}
+				{
+					id: "58BC03A31E219483"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "378AFA4BA2F3B961"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "007B3BD2DAA6AD82"
+				item: { count: 1, id: "interiors:light_blue_floor_chair" }
+				type: "item"
+			}]
+			x: -2.75d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7D8A6959DA3F5E94"]
+			id: "37744FC6B3FEC91C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5348A2E7E959C8D8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "11821967352BAC5B"
+					type: "random"
+				}
+				{
+					id: "7A6C45BD0EDD59CB"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "490595CD951F3264"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "388E17F6F17C8119"
+				item: { count: 1, id: "interiors:blue_floor_chair" }
+				type: "item"
+			}]
+			x: -1.375d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4B151EB06E665C09"]
+			id: "756E05D2EDB0D69E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5F35D14D2D59811C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "001581FF8040BEA3"
+					type: "random"
+				}
+				{
+					id: "2F6B00782AD7405C"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3EA86423B2D64C74"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "2F2595612108783C"
+				item: { count: 1, id: "interiors:purple_floor_chair" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["4546E59E305FA58C"]
+			id: "3170383261F4ED60"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "64B90BD595E14956"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5A89BBA80D5C9C3D"
+					type: "random"
+				}
+				{
+					id: "21D9F6F36DB44D1C"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "10026E74CC2048FC"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "594475EBE3B20A43"
+				item: { count: 1, id: "interiors:magenta_floor_chair" }
+				type: "item"
+			}]
+			x: 1.375d
+			y: 1.5d
+		}
+		{
+			dependencies: ["11C4A42A7CF3ECC5"]
+			id: "1DE518F08CA41569"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "307D4162297627D8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "79A48B2E94199022"
+					type: "random"
+				}
+				{
+					id: "40DC7368E7AD8DC3"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "115FB0B788DBF568"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "53B41E5D8B40FA41"
+				item: { count: 1, id: "interiors:pink_floor_chair" }
+				type: "item"
+			}]
+			x: 2.75d
+			y: 1.5d
+		}
+		{
+			dependencies: ["75383CA7EADFA8F5"]
+			id: "7ECADAFE1A8EE5DF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "090B0283ED58D79D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "119587604D8BA33E"
+					type: "random"
+				}
+				{
+					id: "58DCD29ED3779C8B"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7D573A5E6D9B5B97"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "75BE975FEC06B5EF"
+				item: { count: 1, id: "interiors:brown_floor_chair" }
+				type: "item"
+			}]
+			x: 4.125d
+			y: 1.5d
+		}
+		{
+			dependencies: ["434A32B75ADC9EDA"]
+			id: "3C8DB1D9EFD2D61C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "40663EE692B5C7BA"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4F614433B3B9B937"
+					type: "random"
+				}
+				{
+					id: "597564763CD4CE92"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6770E6C9DBBC233E"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "1AC027E9FF02D5AA"
+				item: { count: 1, id: "interiors:black_floor_chair" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["519F769CD09D01B1"]
+			id: "513D6027ECB7D891"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "434F989F71B1DF31"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4A05B99688DE98E5"
+					type: "random"
+				}
+				{
+					id: "1C022F70B3BCC20C"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "1A047FA27F5B4451"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "577FB4E3FBA13049"
+				item: { count: 1, id: "interiors:gray_floor_chair" }
+				type: "item"
+			}]
+			x: 6.875d
+			y: 1.5d
+		}
+		{
+			dependencies: ["03C35DD849D39960"]
+			id: "17E2FDDC3AF13ED1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "494E78B7B836F11E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "61B6510A0F55C509"
+					type: "random"
+				}
+				{
+					id: "4795C4BB765DA22D"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "00B9DEFEA66AC331"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "4408416F32DFF367"
+				item: { count: 1, id: "interiors:light_gray_floor_chair" }
+				type: "item"
+			}]
+			x: 8.25d
+			y: 1.5d
+		}
+		{
+			dependencies: ["787735334C76F312"]
+			id: "2479F1DB0C7B4227"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "6625FB1169BA80C7"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "56C96F41B24B7A56"
+					type: "random"
+				}
+				{
+					id: "361C04C551E0C2F2"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "25F21447EDEF248E"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "7E017AB3B96C807F"
+				item: { count: 1, id: "interiors:white_floor_chair" }
+				type: "item"
+			}]
+			x: 9.625d
+			y: 1.5d
+		}
+		{
+			id: "46D3B104FDA42E44"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "3A4C72F88A15458C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4C2D78C5151CC51C"
+					type: "random"
+				}
+				{
+					count: 3
+					id: "27B1F7F35F444CA4"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "44AD397C851843A9"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "79998E8531A9B146"
+				item: { count: 1, id: "minecraft:red_wool" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: -1.75d
+		}
+		{
+			dependencies: ["6DFDDCD9C698FB1D"]
+			id: "13709C8FE062A3E8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "377346C8EF45188C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "72A6B457B5F2E416"
+					type: "random"
+				}
+				{
+					id: "21F7FCC2F914F6E0"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "166F99089AA053AB"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "4B0D3B7FC6CD5EB6"
+				item: { count: 1, id: "interiors:red_chair" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 2.875d
+		}
+		{
+			dependencies: ["07CD5DFEA3D079F7"]
+			id: "4B900A64C051C07F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "71E87524F740200E"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "37A681D1BA1DBFD6"
+					type: "random"
+				}
+				{
+					id: "538E261295CA48BC"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "41181E4D281B4D31"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "16727640F8D86BBC"
+				item: { count: 1, id: "interiors:orange_chair" }
+				type: "item"
+			}]
+			x: -9.625d
+			y: 2.875d
+		}
+		{
+			dependencies: ["75DDDB65930D90BB"]
+			id: "0D2A68789BF0E3E2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "53E1C6665869337C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "331787E6741BB72F"
+					type: "random"
+				}
+				{
+					id: "11B0113618F9135A"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "1EC4E372E8F8471E"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "6C82C3EB894B3F05"
+				item: { count: 1, id: "interiors:yellow_chair" }
+				type: "item"
+			}]
+			x: -8.25d
+			y: 2.875d
+		}
+		{
+			dependencies: ["76E15279798C3BBB"]
+			id: "36C7A185BBD7793F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "6F47209EF0DA2DB8"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "396B127739DEB5D4"
+					type: "random"
+				}
+				{
+					id: "119D7D32D6AAFA1C"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7B1E2BD094E93AED"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "660469E95401E228"
+				item: { count: 1, id: "interiors:lime_chair" }
+				type: "item"
+			}]
+			x: -6.875d
+			y: 2.875d
+		}
+		{
+			dependencies: ["46F87864666E33F0"]
+			id: "08181F01FCC216B0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "3B0D3FB379DFD23A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "316D323032B00353"
+					type: "random"
+				}
+				{
+					id: "52CCFF52BC9C4595"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7D1D1553D62745A1"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "1639A5285F46D338"
+				item: { count: 1, id: "interiors:green_floor_chair" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 2.875d
+		}
+		{
+			dependencies: ["398BA75CFB6FB80E"]
+			id: "45389293F537AB71"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "47E84E07CC2AC2EB"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "24461B8701C179B6"
+					type: "random"
+				}
+				{
+					id: "480861AA506CEAF2"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "67B9F79EBC4F4801"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "2A44000A386861B2"
+				item: { count: 1, id: "interiors:light_blue_chair" }
+				type: "item"
+			}]
+			x: -2.75d
+			y: 2.875d
+		}
+		{
+			dependencies: ["7FB9E9293C962C34"]
+			id: "6E4549AB2029BB05"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "7713F00A542D820A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "58DAA48D71C20194"
+					type: "random"
+				}
+				{
+					id: "185CE29C203840F1"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6A02D4B73B730C8C"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "6E3F274FD878B884"
+				item: { count: 1, id: "interiors:cyan_chair" }
+				type: "item"
+			}]
+			x: -4.125d
+			y: 2.875d
+		}
+		{
+			dependencies: ["37744FC6B3FEC91C"]
+			id: "105F557611E5A1B2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "3724C7755FDB9AEB"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "412671080F050DA1"
+					type: "random"
+				}
+				{
+					id: "6A554616D73B1C57"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6D3162288AF2830F"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "13184402BC630D4F"
+				item: { count: 1, id: "interiors:blue_chair" }
+				type: "item"
+			}]
+			x: -1.375d
+			y: 2.875d
+		}
+		{
+			dependencies: ["756E05D2EDB0D69E"]
+			id: "0862532B03A09F0A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "227B335E3A6089DE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "73C6CFDB52DD5305"
+					type: "random"
+				}
+				{
+					id: "5F278811530149BD"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "709FB213BD7E496E"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "4A9D9664D85642FF"
+				item: { count: 1, id: "interiors:purple_floor_chair" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.875d
+		}
+		{
+			dependencies: ["3170383261F4ED60"]
+			id: "0FEE05D17B88BAA0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5FD0646F8A7007B6"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4F1DE62D16047CEB"
+					type: "random"
+				}
+				{
+					id: "271BBA02936CE20A"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "5840AB7F62CD4C39"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "6386D4125ECC5C96"
+				item: { count: 1, id: "interiors:magenta_chair" }
+				type: "item"
+			}]
+			x: 1.375d
+			y: 2.875d
+		}
+		{
+			dependencies: ["1DE518F08CA41569"]
+			id: "380EAB5C20B79421"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "14194580D956AFE3"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7072EC9A97D9B0A8"
+					type: "random"
+				}
+				{
+					id: "5E73641454D5417C"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "30043EDCDB84A176"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "21F4E60A6FFFC901"
+				item: { count: 1, id: "interiors:pink_chair" }
+				type: "item"
+			}]
+			x: 2.75d
+			y: 2.875d
+		}
+		{
+			dependencies: ["7ECADAFE1A8EE5DF"]
+			id: "53FD572EEA1B8583"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "1843C18E745CB42A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "22DDDA89CB784217"
+					type: "random"
+				}
+				{
+					id: "27CFA66AC08489E7"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0407B9920A7CD27D"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "765D1BAFE944C233"
+				item: { count: 1, id: "interiors:brown_chair" }
+				type: "item"
+			}]
+			x: 4.125d
+			y: 2.875d
+		}
+		{
+			dependencies: ["3C8DB1D9EFD2D61C"]
+			id: "5C2CF0E0CC94347D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "24A8073A8648DD5A"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "71CF0BE01D390837"
+					type: "random"
+				}
+				{
+					id: "15E7936670D3C0B9"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "302910A2FFFEE6FD"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "0C9837C82732275A"
+				item: { count: 1, id: "interiors:black_chair" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 2.875d
+		}
+		{
+			dependencies: ["513D6027ECB7D891"]
+			id: "459E24BD2F3DB8C7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "04FE0EABF6C77190"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "689C38A156D64E60"
+					type: "random"
+				}
+				{
+					id: "560E031A8FCB41FE"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0A4E9E8776A65DD3"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "3D1F9E34E3A2BF64"
+				item: { count: 1, id: "interiors:gray_chair" }
+				type: "item"
+			}]
+			x: 6.875d
+			y: 2.875d
+		}
+		{
+			dependencies: ["17E2FDDC3AF13ED1"]
+			id: "5111785DAB2ECFB9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "36A6857131B18190"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3D2352C33B2E0964"
+					type: "random"
+				}
+				{
+					id: "5B42600A1837482C"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "35F00ECB99771952"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "302373558302CB0D"
+				item: { count: 1, id: "interiors:light_gray_chair" }
+				type: "item"
+			}]
+			x: 8.25d
+			y: 2.875d
+		}
+		{
+			dependencies: ["2479F1DB0C7B4227"]
+			id: "700F7947C77D45D5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "4A28F0CFA4893A42"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "782CD120D794202D"
+					type: "random"
+				}
+				{
+					id: "586D91ACD3E96F36"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "296D2CAD10C2414D"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "59010FEEF4D29689"
+				item: { count: 1, id: "interiors:white_chair" }
+				type: "item"
+			}]
+			x: 9.625d
+			y: 2.875d
+		}
+		{
+			dependencies: ["3F928475DABA6343"]
+			id: "5B057D497F07981D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "6E0F118553FC5625"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "534262FEA86130F7"
+					type: "random"
+				}
+				{
+					id: "79E01369C3D24F10"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4044B42DE6144A98"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "55FE2F21D30AE048"
+				item: { count: 1, id: "interiors:kelp_seat" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5B057D497F07981D"]
+			id: "5CCAE584BC13C4E3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "60E8DA1581AF8B92"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "300D58973ADC1823"
+					type: "random"
+				}
+				{
+					id: "1BC9B119582452BB"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3D1CA2A3DF724C6A"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "7085336D4165B8B1"
+				item: { count: 1, id: "interiors:kelp_floor_chair" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5CCAE584BC13C4E3"]
+			id: "4581823B7CB90873"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5610405BB1AA386F"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "147EB09BF3DEBF6B"
+					type: "random"
+				}
+				{
+					id: "010E2B6CDDD63A3E"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7BF78120B6358E86"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "56ED047E3614F213"
+				item: { count: 1, id: "interiors:kelp_chair" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 2.875d
+		}
+		{
+			id: "0CFCA0E2A5DAC0EF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "67B73F4C26B38770"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "51B46E544173166C"
+					type: "random"
+				}
+				{
+					count: 3
+					id: "3167D5DCA44F582F"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "76BF895D92624089"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "017DC1066A0EEA40"
+				item: { count: 1, id: "minecraft:orange_wool" }
+				type: "item"
+			}]
+			x: -9.625d
+			y: -1.75d
+		}
+		{
+			id: "3C50C3A24410BC3C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "71E965648E35D051"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "64301A5FDF89DFA8"
+					type: "random"
+				}
+				{
+					count: 3
+					id: "7CD7961A94D34B3A"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7DEE6785259CDFC0"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "0F73D7FE93FEC1F2"
+				item: { count: 1, id: "minecraft:yellow_wool" }
+				type: "item"
+			}]
+			x: -8.25d
+			y: -1.75d
+		}
+		{
+			id: "204DC04BB63BE796"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "346D93191A689723"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "107503E7807AECEC"
+					type: "random"
+				}
+				{
+					count: 3
+					id: "4B4747E9235F46EB"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "62839FC9AA7A5158"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "457C7B03F4739489"
+				item: { count: 1, id: "minecraft:lime_wool" }
+				type: "item"
+			}]
+			x: -6.875d
+			y: -1.75d
+		}
+		{
+			id: "134B26C2E1C8A942"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "79E615B9302C14A4"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3F9A723D35BCC6E6"
+					type: "random"
+				}
+				{
+					count: 3
+					id: "25051D9AD02143EB"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4B779443E2AB44F1"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "7B9063FD2DBFA4D5"
+				item: { count: 1, id: "minecraft:green_wool" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -1.75d
+		}
+		{
+			id: "64CF1354946D22B8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "6FD8674E947454CE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2B702EF2F993111D"
+					type: "random"
+				}
+				{
+					count: 3
+					id: "210FEDDBB2FA43B6"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7D96FA45E236419C"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "4CD8700A564C035D"
+				item: { count: 1, id: "minecraft:cyan_wool" }
+				type: "item"
+			}]
+			x: -4.125d
+			y: -1.75d
+		}
+		{
+			id: "4F99F8D62C2E9D33"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "7CFA60123970BF43"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "47766D05A11FD87D"
+					type: "random"
+				}
+				{
+					count: 3
+					id: "655264B0FD6694DE"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "01E8B802466B3FFF"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "30AB2245E28DF6EE"
+				item: { count: 1, id: "minecraft:light_blue_wool" }
+				type: "item"
+			}]
+			x: -2.75d
+			y: -1.75d
+		}
+		{
+			id: "4E5BFAA7E55C6A83"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "73E97A854F04C8B1"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "403435B9A5DB9EBD"
+					type: "random"
+				}
+				{
+					count: 3
+					id: "708EF1F0508A4B9B"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "7D792FB97CCD4A37"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "77229EAD980C0453"
+				item: { count: 1, id: "minecraft:blue_wool" }
+				type: "item"
+			}]
+			x: -1.375d
+			y: -1.75d
+		}
+		{
+			id: "5722DD2B679A479E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "0B6796D41C3C06B1"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0BD930C4A6532AD9"
+					type: "random"
+				}
+				{
+					count: 3
+					id: "41B4A5299D3F45E4"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "04A12B2DC0BFDD54"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "2BCACD0FE85D6B2F"
+				item: { count: 1, id: "minecraft:purple_wool" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.75d
+		}
+		{
+			id: "0057091087F93369"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "30E5FA5E3B0AAD29"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4537E1A4146AA258"
+					type: "random"
+				}
+				{
+					count: 3
+					id: "358BAF0D34C35597"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "62394100EBDB34FE"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "02539C1721235F45"
+				item: { count: 1, id: "minecraft:magenta_wool" }
+				type: "item"
+			}]
+			x: 1.375d
+			y: -1.75d
+		}
+		{
+			id: "00D9CE4397D427BC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "140FA9ABBDED1004"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2B3F47C3B60AE176"
+					type: "random"
+				}
+				{
+					count: 3
+					id: "18F1F1E4DEC24E94"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6343DC2EDB0E480F"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "335B4A3104945A49"
+				item: { count: 1, id: "minecraft:pink_wool" }
+				type: "item"
+			}]
+			x: 2.75d
+			y: -1.75d
+		}
+		{
+			id: "3843E8F66DE41E4A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "1BADAC76B0416072"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2F256D197BF899DF"
+					type: "random"
+				}
+				{
+					count: 3
+					id: "7AD03A17BCED9EED"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6D359C5DA50A48F8"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "644B0547B5FA9B6A"
+				item: { count: 1, id: "minecraft:brown_wool" }
+				type: "item"
+			}]
+			x: 4.125d
+			y: -1.75d
+		}
+		{
+			id: "56B5C0FE19AAEF4B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "337672B63EC16301"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5F0BA1BE91A83AD0"
+					type: "random"
+				}
+				{
+					count: 3
+					id: "1EEEB122DEF8A092"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3D2FAB7528224037"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "2E80E0E1C32734F5"
+				item: { count: 1, id: "minecraft:black_wool" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -1.75d
+		}
+		{
+			id: "6C02188DA80AEDAD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "6AB735D05305ED0C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2150D377BB8E6506"
+					type: "random"
+				}
+				{
+					count: 3
+					id: "354C0B53F6694A8A"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "20C547A6D9C71589"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "178ABDC9434E6FB6"
+				item: { count: 1, id: "minecraft:gray_wool" }
+				type: "item"
+			}]
+			x: 6.875d
+			y: -1.75d
+		}
+		{
+			id: "021AF20A6B63F0B0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "1B310AE7799C4E72"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "315393926DDBB9F0"
+					type: "random"
+				}
+				{
+					count: 3
+					id: "1D4F48C932084AD7"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "67ECD788B3014E70"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "6BEEA501D2A50ACA"
+				item: { count: 1, id: "minecraft:light_gray_wool" }
+				type: "item"
+			}]
+			x: 8.25d
+			y: -1.75d
+		}
+		{
+			id: "0B3E3CDFD6607DE0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "6249BB0B9DDEBEFE"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "128090705641D4C2"
+					type: "random"
+				}
+				{
+					count: 3
+					id: "1243E795D6BD4B02"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "4D588F6A2504E334"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "7CA216D1F3AAB4D4"
+				item: { count: 1, id: "minecraft:white_wool" }
+				type: "item"
+			}]
+			x: 9.625d
+			y: -1.75d
+		}
+		{
+			id: "3F928475DABA6343"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "2F945E9423E074BF"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "200616A21BF405B7"
+					type: "random"
+				}
+				{
+					id: "481382B522C64165"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "08F0FD26E92A42F3"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "7AAE7A330DFCF08F"
+				item: { count: 1, id: "minecraft:dried_kelp" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: -1.75d
+		}
+		{
+			dependencies: ["46D3B104FDA42E44"]
+			id: "07439BFD3361B311"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5552E485F11C4831"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "55C5C3D8DD971957"
+					type: "random"
+				}
+				{
+					id: "5BD1514C57464053"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "20A3DE90C2F6684A"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "505CB0E56EAADC93"
+				item: { count: 1, id: "interiors:red_cushion" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0CFCA0E2A5DAC0EF"]
+			id: "4154C3D38114568D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "0D12F7D086C51FC3"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "30B4D794DFAC6989"
+					type: "random"
+				}
+				{
+					id: "485C3A45754507C6"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "44040D81AB9D9684"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "7848F5C4D6DD4FA1"
+				item: { count: 1, id: "interiors:orange_cushion" }
+				type: "item"
+			}]
+			x: -9.625d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3C50C3A24410BC3C"]
+			id: "6B589BB205485486"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "6EAA0667BA5089A3"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "28393B102C55481A"
+					type: "random"
+				}
+				{
+					id: "15C77615EE9F1B27"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "203718A7422C40A0"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "3755C4694E61DB51"
+				item: { count: 1, id: "interiors:yellow_cushion" }
+				type: "item"
+			}]
+			x: -8.25d
+			y: -3.5d
+		}
+		{
+			dependencies: ["204DC04BB63BE796"]
+			id: "7993CF479F55FB32"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "2133DB8BC94C7A76"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "63E4AAC24C696A91"
+					type: "random"
+				}
+				{
+					id: "5F4E6653D60F4E6C"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "40BEF4558300F850"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "29C8E5851F68A02B"
+				item: { count: 1, id: "interiors:lime_cushion" }
+				type: "item"
+			}]
+			x: -6.875d
+			y: -3.5d
+		}
+		{
+			dependencies: ["134B26C2E1C8A942"]
+			id: "2BAB0966D120FD5B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "28B74CE5C2E6AA20"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2A41D5375965DD46"
+					type: "random"
+				}
+				{
+					id: "6397450469B7B7EB"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "705F96552E594805"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "320ED8714BE48FC5"
+				item: { count: 1, id: "interiors:green_cushion" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["64CF1354946D22B8"]
+			id: "297D9D3AFF54F578"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "7588C277AFC4F703"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4B9202842CF5F269"
+					type: "random"
+				}
+				{
+					id: "315A856EC1D82D33"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "3F83A9557D2E400E"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "329F339CB9CDC836"
+				item: { count: 1, id: "interiors:cyan_cushion" }
+				type: "item"
+			}]
+			x: -4.125d
+			y: -3.5d
+		}
+		{
+			dependencies: ["4F99F8D62C2E9D33"]
+			id: "2098E696235F3F72"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "04D55CA8EA7D3871"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "47E2805B50D34BE3"
+					type: "random"
+				}
+				{
+					id: "0BF7C46C8EC24050"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "34CF7797549E497C"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "5DE0F15350CD2AF0"
+				item: { count: 1, id: "interiors:light_blue_cushion" }
+				type: "item"
+			}]
+			x: -2.75d
+			y: -3.5d
+		}
+		{
+			dependencies: ["4E5BFAA7E55C6A83"]
+			id: "0F38A68481CF104F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "056357C39709AC9D"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "79A3A9AADEB6A42C"
+					type: "random"
+				}
+				{
+					id: "399138AA4D97BAB9"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6DD95F58F378E092"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "19AA0C478685A669"
+				item: { count: 1, id: "interiors:blue_cushion" }
+				type: "item"
+			}]
+			x: -1.375d
+			y: -3.5d
+		}
+		{
+			dependencies: ["5722DD2B679A479E"]
+			id: "516292716B400BDB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "616C03E8DD1CFB0C"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2656619C51E42655"
+					type: "random"
+				}
+				{
+					id: "1558C94C794FF14A"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "6468E33F84424761"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "14795AE8AEFA2441"
+				item: { count: 1, id: "interiors:purple_cushion" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0057091087F93369"]
+			id: "36D68FE6D787432A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "7730DFCE13E39F33"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2F1E5E4CB0F09CEA"
+					type: "random"
+				}
+				{
+					id: "0599CA721DB7B698"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "0DC7639D4685D18A"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "7427CD28BFE474BA"
+				item: { count: 1, id: "interiors:magenta_cushion" }
+				type: "item"
+			}]
+			x: 1.375d
+			y: -3.5d
+		}
+		{
+			dependencies: ["00D9CE4397D427BC"]
+			id: "3A5BF29CC2D01DCF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "2DDCE86D73945F91"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6118F3E21C8B6976"
+					type: "random"
+				}
+				{
+					id: "2479958F9843B6F7"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "51975B434FEE5989"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "76722A8B827AE5D3"
+				item: { count: 1, id: "interiors:pink_cushion" }
+				type: "item"
+			}]
+			x: 2.75d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3843E8F66DE41E4A"]
+			id: "01B70D4768B7450D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "29C4C9E58944D8D0"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2A2CDEDD244FFB86"
+					type: "random"
+				}
+				{
+					id: "5D7C44222FC54F27"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "475E186D7F174CCD"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "0DE56FED03573FDF"
+				item: { count: 1, id: "interiors:brown_cushion" }
+				type: "item"
+			}]
+			x: 4.125d
+			y: -3.5d
+		}
+		{
+			dependencies: ["56B5C0FE19AAEF4B"]
+			id: "0B9964971081961A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "629F0BE1560E4174"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4FB7AE077406CD68"
+					type: "random"
+				}
+				{
+					id: "6DD0CF817D144C00"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "57B03AF56A41D2E4"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "24027C1C6536732C"
+				item: { count: 1, id: "interiors:black_cushion" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["021AF20A6B63F0B0"]
+			id: "0DDFA97B2CCEC0B5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "68A7A6436F500EEF"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "505564E08D7F9B55"
+					type: "random"
+				}
+				{
+					id: "2D9D94A566EE0751"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "11447AB320354860"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "7A377ADFC429B266"
+				item: { count: 1, id: "interiors:light_gray_cushion" }
+				type: "item"
+			}]
+			x: 8.25d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6C02188DA80AEDAD"]
+			id: "0F350D71442844CC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "1941292557467917"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2A8DFC66349D1FD9"
+					type: "random"
+				}
+				{
+					id: "10AD511E13959940"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "04D4A3A45F44299A"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "4F8666B6DACBC81E"
+				item: { count: 1, id: "interiors:gray_cushion" }
+				type: "item"
+			}]
+			x: 6.875d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0B3E3CDFD6607DE0"]
+			id: "4E8EE0AB4FC2C8D6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "54F71D8857F51F7B"
+					type: "xp_levels"
+					xp_levels: 1
+				}
+				{
+					exclude_from_claim_all: true
+					id: "770B6DB3C9070DEB"
+					type: "random"
+				}
+				{
+					id: "14E5A8D0994FA77C"
+					item: {
+						count: 1
+						id: "createdelightcore:copper_coin"
+					}
+					type: "item"
+				}
+				{
+					id: "23E5C7ACC9B84C64"
+					type: "xp"
+					xp: 5
+				}
+			]
+			tasks: [{
+				id: "137BD0798668ACAF"
+				item: { count: 1, id: "interiors:white_cushion" }
+				type: "item"
+			}]
+			x: 9.625d
+			y: -3.5d
+		}
+	]
+}

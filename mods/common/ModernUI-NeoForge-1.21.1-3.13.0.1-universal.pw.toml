@@ -1,0 +1,13 @@
+name = "Modern UI 3.13.0.1 (NeoForge)"
+filename = "ModernUI-NeoForge-1.21.1-3.13.0.1-universal.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d6dc4131595f6b38274e5c16ef13895ab2125010"
+url = "https://cdn.modrinth.com/data/3sjzyvGR/versions/eMf1VSQd/ModernUI-NeoForge-1.21.1-3.13.0.1-universal.jar"
+
+[update]
+[update.modrinth]
+mod-id = "3sjzyvGR"
+version = "eMf1VSQd"

@@ -1,0 +1,9 @@
+name = "Mutil"
+filename = "mutil-1.21.1-7.0.0.jar"
+side = "both"
+
+[download]
+url = "https://logistics.aisaveworld.tech/d/share/maven/mutil-1.21.1-7.0.0.jar"
+hash-format = "sha256"
+hash = "843c00dda313f9180ddf4347bff6669822ca12bdb75d00cc8fff98b633e9f388"
+mode = "url"

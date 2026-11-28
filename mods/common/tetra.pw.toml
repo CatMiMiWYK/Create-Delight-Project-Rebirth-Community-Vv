@@ -1,0 +1,9 @@
+name = "Tetra"
+filename = "tetra-1.21.1-7.0.0.jar"
+side = "both"
+
+[download]
+url = "https://logistics.aisaveworld.tech/d/share/maven/tetra-1.21.1-7.0.0.jar"
+hash-format = "sha256"
+hash = "585f3583aaf972874e45ac7c042ff8d00fe6af64d3959fc6e4ec8f054f5ee90c"
+mode = "url"

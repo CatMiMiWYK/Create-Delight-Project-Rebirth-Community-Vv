@@ -1,0 +1,13 @@
+name = "Create: Solar Powered 1.2.7"
+filename = "createsolar-1.2.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9fc6214441b7294a127e3d9a3817f7f2e3ffaa24"
+url = "https://cdn.modrinth.com/data/X6JWoJ2m/versions/mvAuvXi9/createsolar-1.2.7.jar"
+
+[update]
+[update.modrinth]
+mod-id = "X6JWoJ2m"
+version = "mvAuvXi9"

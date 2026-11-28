@@ -1,0 +1,13 @@
+name = "TrueUUID 1.0.4"
+filename = "[正版离线共存] trueuuid-1.0.4-neoforge1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "58c3d98ebb6baf27aa54d8d495c26b9117d6176b"
+url = "https://cdn.modrinth.com/data/fMgRLYNA/versions/yMirho5H/trueuuid-1.0.4-neoforge1.21.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "fMgRLYNA"
+version = "yMirho5H"

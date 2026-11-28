@@ -1,0 +1,15 @@
+name = "Create: Northstar - Redux"
+filename = "Northstar-0.6.1+1.21.1.jar"
+side = "both"
+
+pin = true
+
+[download]
+hash-format = "sha1"
+hash = "1f588a45611ad29a0434fff235e187d925374252"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8307391
+project-id = 1318310

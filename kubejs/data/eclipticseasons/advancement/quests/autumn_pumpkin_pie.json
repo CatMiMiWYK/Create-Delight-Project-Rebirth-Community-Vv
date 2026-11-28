@@ -1,0 +1,52 @@
+{
+    "criteria":  {
+                     "parent_need":  {
+                                         "trigger":  "eclipticseasons:parent",
+                                         "conditions":  {
+                                                            "parent":  "eclipticseasons:quests/autumn_start"
+                                                        }
+                                     },
+                     "core_require":  {
+                                          "trigger":  "minecraft:inventory_changed",
+                                          "conditions":  {
+                                                             "items":  [
+                                                                           {
+                                                                               "items":  [
+                                                                                             "minecraft:pumpkin_pie"
+                                                                                         ]
+                                                                           }
+                                                                       ]
+                                                         }
+                                      }
+                 },
+    "parent":  "eclipticseasons:quests/autumn_start",
+    "rewards":  {
+                    "loot":  [
+                                 "eclipticseasons:gifts/autumn_greenhouse_essence"
+                             ]
+                },
+    "display":  {
+                    "announce_to_chat":  true,
+                    "description":  {
+                                        "translate":  "advancement.eclipticseasons.autumn_pumpkin_pie.desc"
+                                    },
+                    "icon":  {
+                                 "item":  "minecraft:pumpkin_pie"
+                             },
+                    "show_toast":  false,
+                    "frame":  "task",
+                    "title":  {
+                                  "translate":  "advancement.eclipticseasons.autumn_pumpkin_pie"
+                              },
+                    "hidden":  false
+                },
+    "requirements":  [
+                         [
+                             "parent_need"
+                         ],
+                         [
+                             "core_require"
+                         ]
+                     ],
+    "sends_telemetry_event":  true
+}

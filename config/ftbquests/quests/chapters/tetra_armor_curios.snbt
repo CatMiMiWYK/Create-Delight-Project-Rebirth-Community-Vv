@@ -1,0 +1,4778 @@
+{
+	autofocus_id: "4F4B89AF71FA7538"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tetra_armor_curios"
+	group: "7A00000000000004"
+	icon: {
+		components: {
+			"minecraft:custom_data": {
+				Damage: 0
+				"armor/chest/elytra_material": "elytra/elytra"
+				"armor/chest/harness_material": "harness/makeshift"
+				"armor/chest/shoulderguards_material": "shoulderguards/netherite"
+				"chest/arms": "armor/chest/shoulderguards"
+				"chest/inner": "armor/chest/harness"
+				"chest/outer": "armor/chest/elytra"
+				id: "f9d35748-5e5d-5aaf-b9d1-19bc358f8c16"
+			}
+			"minecraft:max_damage": 635
+		}
+		id: "tetrawear:modular_chest"
+	}
+	id: "4ED32291AEAD9E7F"
+	images: [ ]
+	order_index: 3
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/chest/elytra_material": "elytra/elytra"
+						"armor/chest/harness_material": "harness/makeshift"
+						"armor/chest/shoulderguards_material": "shoulderguards/netherite"
+						"chest/arms": "armor/chest/shoulderguards"
+						"chest/inner": "armor/chest/harness"
+						"chest/outer": "armor/chest/elytra"
+						id: "f9d35748-5e5d-5aaf-b9d1-19bc358f8c16"
+					}
+					"minecraft:max_damage": 635
+				}
+				id: "tetrawear:modular_chest"
+			}
+			id: "4F4B89AF71FA7538"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 3.0d
+			tasks: [{
+				id: "6408F995587E240E"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4F4B89AF71FA7538"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/helmet/diving_cap_material": "diving_cap/turtle_scute"
+						"armor/helmet/standard_lining_material": "helmet/standard_lining/makeshift"
+						"helmet/cover": "armor/helmet/diving_cap"
+						"helmet/lining": "armor/helmet/standard_lining"
+						id: "c28799d1-359e-502c-b7a8-ae7982cf7387"
+					}
+					"minecraft:max_damage": 295
+				}
+				id: "tetrawear:modular_helmet"
+			}
+			id: "2EA468C04A5F96E2"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 2.5d
+			tasks: [{
+				id: "7BF835E562A31BA1"
+				type: "checkmark"
+			}]
+			x: -19.65d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2EA468C04A5F96E2"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/helmet/diving_cap_material": "diving_cap/turtle_scute"
+						"armor/helmet/standard_lining_material": "helmet/standard_lining/makeshift"
+						"helmet/cover": "armor/helmet/diving_cap"
+						"helmet/lining": "armor/helmet/standard_lining"
+						id: "89f80c3a-a601-5f51-9087-e2fb8a4f8922"
+					}
+					"minecraft:max_damage": 295
+				}
+				id: "tetrawear:modular_helmet"
+			}
+			id: "358E3E08807EB29D"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 2.5d
+			tasks: [{
+				id: "17B276C43B709FAD"
+				type: "checkmark"
+			}]
+			x: -29.3d
+			y: -5.0d
+		}
+		{
+			dependencies: ["358E3E08807EB29D"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/helmet/diving_cap_material": "diving_cap/turtle_scute"
+						"armor/helmet/standard_lining_material": "helmet/standard_lining/makeshift"
+						"helmet/attachment": "armor/helmet/guise"
+						"helmet/cover": "armor/helmet/diving_cap"
+						"helmet/lining": "armor/helmet/standard_lining"
+						id: "caf6736e-84b2-5672-904a-56d987f6c346"
+					}
+					"minecraft:max_damage": 327
+				}
+				id: "tetrawear:modular_helmet"
+			}
+			id: "1C1923D6875E014B"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "6FAD60ADA9A4D538"
+				type: "checkmark"
+			}]
+			x: -33.05d
+			y: -9.0d
+		}
+		{
+			dependencies: ["1C1923D6875E014B"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/helmet/diving_cap_material": "diving_cap/turtle_scute"
+						"armor/helmet/standard_lining_material": "helmet/standard_lining/makeshift"
+						"helmet/attachment": "armor/helmet/guise"
+						"helmet/cover": "armor/helmet/diving_cap"
+						"helmet/lining": "armor/helmet/standard_lining"
+						id: "742f2bd0-3baa-5eed-8bc7-ad7e57947a23"
+					}
+					"minecraft:max_damage": 327
+				}
+				id: "tetrawear:modular_helmet"
+			}
+			id: "67DBF7F3436BB718"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "61E3C7753BBA5EB7"
+				type: "checkmark"
+			}]
+			x: -33.05d
+			y: -11.7d
+		}
+		{
+			dependencies: ["358E3E08807EB29D"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/helmet/diving_cap_material": "diving_cap/turtle_scute"
+						"armor/helmet/standard_lining_material": "helmet/standard_lining/makeshift"
+						"helmet/cover": "armor/helmet/diving_cap"
+						"helmet/lining": "armor/helmet/standard_lining"
+						id: "778cfed5-7c9f-5d6d-8c5d-78346a9f21f1"
+					}
+					"minecraft:max_damage": 295
+				}
+				id: "tetrawear:modular_helmet"
+			}
+			id: "751437A06FBE4D39"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "0013DD6B2F103DF7"
+				type: "checkmark"
+			}]
+			x: -25.55d
+			y: -9.0d
+		}
+		{
+			dependencies: ["751437A06FBE4D39"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/helmet/diving_cap_material": "diving_cap/turtle_scute"
+						"armor/helmet/standard_lining_material": "helmet/standard_lining/makeshift"
+						"helmet/cover": "armor/helmet/diving_cap"
+						"helmet/lining": "armor/helmet/standard_lining"
+						id: "492be2d6-c716-507f-8329-8fac1f5a61b0"
+					}
+					"minecraft:max_damage": 295
+				}
+				id: "tetrawear:modular_helmet"
+			}
+			id: "3753850032BA3348"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "4F76CB3BD8A6D9E4"
+				type: "checkmark"
+			}]
+			x: -26.72d
+			y: -11.7d
+		}
+		{
+			dependencies: ["751437A06FBE4D39"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/helmet/diving_cap_material": "diving_cap/turtle_scute"
+						"armor/helmet/sallet_material": "sallet/iron"
+						"armor/helmet/standard_lining_material": "helmet/standard_lining/makeshift"
+						"helmet/cover": "armor/helmet/sallet"
+						"helmet/lining": "armor/helmet/standard_lining"
+						id: "01e711fd-2c75-5f70-be41-d9aa80ae663b"
+					}
+					"minecraft:max_damage": 158
+				}
+				id: "tetrawear:modular_helmet"
+			}
+			id: "36B95ABB0167C834"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "0EB41D629C6418EA"
+				type: "checkmark"
+			}]
+			x: -24.37d
+			y: -11.7d
+		}
+		{
+			dependencies: ["751437A06FBE4D39"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/helmet/cap_material": "cap/leather"
+						"armor/helmet/diving_cap_material": "diving_cap/turtle_scute"
+						"armor/helmet/standard_lining_material": "helmet/standard_lining/makeshift"
+						"helmet/cover": "armor/helmet/cap"
+						"helmet/lining": "armor/helmet/standard_lining"
+						id: "7d17eb80-e12b-5b5e-a8e8-b5b389756ff7"
+					}
+					"minecraft:max_damage": 55
+				}
+				id: "tetrawear:modular_helmet"
+			}
+			id: "3F95367DF3ABE4F6"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "4394E4F705F7EDA0"
+				type: "checkmark"
+			}]
+			x: -26.72d
+			y: -13.8d
+		}
+		{
+			dependencies: ["358E3E08807EB29D"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/helmet/diving_cap_material": "diving_cap/turtle_scute"
+						"armor/helmet/standard_lining_material": "helmet/standard_lining/wool"
+						"helmet/cover": "armor/helmet/diving_cap"
+						"helmet/lining": "armor/helmet/standard_lining"
+						id: "cbc2b614-7b85-5ac1-9445-af1720d33257"
+					}
+					"minecraft:max_damage": 295
+				}
+				id: "tetrawear:modular_helmet"
+			}
+			id: "36472E2FDE160820"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "060842EF61DC804A"
+				type: "checkmark"
+			}]
+			x: -33.05d
+			y: -16.6d
+		}
+		{
+			dependencies: ["36472E2FDE160820"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/helmet/diving_cap_material": "diving_cap/turtle_scute"
+						"armor/helmet/standard_lining_material": "helmet/standard_lining/wool"
+						"helmet/cover": "armor/helmet/diving_cap"
+						"helmet/lining": "armor/helmet/standard_lining"
+						id: "803de474-d4a1-57da-a57d-50c608bb4163"
+					}
+					"minecraft:max_damage": 295
+				}
+				id: "tetrawear:modular_helmet"
+			}
+			id: "0734DB923E24A9E3"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "588693721AE46FD3"
+				type: "checkmark"
+			}]
+			x: -33.05d
+			y: -19.3d
+		}
+		{
+			dependencies: ["2EA468C04A5F96E2"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/chest/elytra_material": "elytra/elytra"
+						"armor/chest/harness_material": "harness/makeshift"
+						"armor/chest/shoulderguards_material": "shoulderguards/netherite"
+						"chest/arms": "armor/chest/shoulderguards"
+						"chest/inner": "armor/chest/harness"
+						"chest/outer": "armor/chest/elytra"
+						id: "bf099696-1394-513b-92ec-17fa33b9223b"
+					}
+					"minecraft:max_damage": 635
+				}
+				id: "tetrawear:modular_chest"
+			}
+			id: "79A8E7A7D6717C3B"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 2.5d
+			tasks: [{
+				id: "1A49A4E2BE858990"
+				type: "checkmark"
+			}]
+			x: -11.15d
+			y: -5.0d
+		}
+		{
+			dependencies: ["79A8E7A7D6717C3B"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/chest/elytra_material": "elytra/elytra"
+						"armor/chest/harness_material": "harness/makeshift"
+						"armor/chest/shoulderguards_material": "shoulderguards/iron"
+						"chest/arms": "armor/chest/shoulderguards"
+						"chest/inner": "armor/chest/harness"
+						"chest/outer": "armor/chest/elytra"
+						id: "6c8e200b-8ab2-5d11-a431-706bd42b9907"
+					}
+					"minecraft:max_damage": 457
+				}
+				id: "tetrawear:modular_chest"
+			}
+			id: "42D81D7504ACA399"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "52F7A9A7BE2FB1FF"
+				type: "checkmark"
+			}]
+			x: -14.9d
+			y: -9.0d
+		}
+		{
+			dependencies: ["42D81D7504ACA399"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/chest/elytra_material": "elytra/elytra"
+						"armor/chest/harness_material": "harness/makeshift"
+						"armor/chest/shoulderguards_material": "shoulderguards/iron"
+						"chest/arms": "armor/chest/shoulderguards"
+						"chest/inner": "armor/chest/harness"
+						"chest/outer": "armor/chest/elytra"
+						id: "fea111c6-9edf-535c-a310-e59de99d01de"
+					}
+					"minecraft:max_damage": 457
+				}
+				id: "tetrawear:modular_chest"
+			}
+			id: "6A85C83C922954B6"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "78053956AE35AA75"
+				type: "checkmark"
+			}]
+			x: -17.25d
+			y: -11.7d
+		}
+		{
+			dependencies: ["42D81D7504ACA399"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/chest/elytra_material": "elytra/elytra"
+						"armor/chest/harness_material": "harness/makeshift"
+						"armor/chest/poncho_material": "poncho/wool"
+						"armor/chest/shoulderguards_material": "shoulderguards/netherite"
+						"chest/arms": "armor/chest/poncho"
+						"chest/inner": "armor/chest/harness"
+						"chest/outer": "armor/chest/elytra"
+						id: "20b0bbbb-0f3e-57c3-ba2f-eb5f7c87cb7b"
+					}
+					"minecraft:max_damage": 452
+				}
+				id: "tetrawear:modular_chest"
+			}
+			id: "397EED5D552AA0B1"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "1C33C9C54F52E46B"
+				type: "checkmark"
+			}]
+			x: -14.9d
+			y: -11.7d
+		}
+		{
+			dependencies: ["42D81D7504ACA399"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/chest/armwraps_material": "armwraps/wool"
+						"armor/chest/elytra_material": "elytra/elytra"
+						"armor/chest/harness_material": "harness/makeshift"
+						"armor/chest/shoulderguards_material": "shoulderguards/netherite"
+						"chest/arms": "armor/chest/armwraps"
+						"chest/inner": "armor/chest/harness"
+						"chest/outer": "armor/chest/elytra"
+						id: "fc5f794c-9e6a-5d6a-aa67-b8b5864bc13f"
+					}
+					"minecraft:max_damage": 452
+				}
+				id: "tetrawear:modular_chest"
+			}
+			id: "027C23211AAC6E54"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "0670928C0634A651"
+				type: "checkmark"
+			}]
+			x: -12.55d
+			y: -11.7d
+		}
+		{
+			dependencies: ["42D81D7504ACA399"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/chest/elytra_material": "elytra/elytra"
+						"armor/chest/harness_material": "harness/makeshift"
+						"armor/chest/heavy_shoulderguards_curved_material": "heavy_shoulderguards/leather"
+						"armor/chest/shoulderguards_material": "shoulderguards/netherite"
+						"chest/arms": "armor/chest/heavy_shoulderguards_curved"
+						"chest/inner": "armor/chest/harness"
+						"chest/outer": "armor/chest/elytra"
+						id: "58b0870f-b665-56e7-9b36-247b663cd9c7"
+					}
+					"minecraft:max_damage": 514
+				}
+				id: "tetrawear:modular_chest"
+			}
+			id: "11B0C849828D029B"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "008DB38A77565748"
+				type: "checkmark"
+			}]
+			x: -17.25d
+			y: -13.8d
+		}
+		{
+			dependencies: ["42D81D7504ACA399"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/chest/elytra_material": "elytra/elytra"
+						"armor/chest/harness_material": "harness/makeshift"
+						"armor/chest/heavy_shoulderguards_flat_material": "heavy_shoulderguards/iron"
+						"armor/chest/shoulderguards_material": "shoulderguards/netherite"
+						"chest/arms": "armor/chest/heavy_shoulderguards_flat"
+						"chest/inner": "armor/chest/harness"
+						"chest/outer": "armor/chest/elytra"
+						id: "13f3511e-7498-5955-8c2f-1b48b25c40c1"
+					}
+					"minecraft:max_damage": 510
+				}
+				id: "tetrawear:modular_chest"
+			}
+			id: "7E765C793B4CD094"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "6E5066535423FC47"
+				type: "checkmark"
+			}]
+			x: -14.9d
+			y: -13.8d
+		}
+		{
+			dependencies: ["42D81D7504ACA399"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/chest/elytra_material": "elytra/elytra"
+						"armor/chest/harness_material": "harness/makeshift"
+						"armor/chest/heavy_shoulderguards_vent_material": "heavy_shoulderguards/vent_plate"
+						"armor/chest/shoulderguards_material": "shoulderguards/netherite"
+						"chest/arms": "armor/chest/heavy_shoulderguards_vent"
+						"chest/inner": "armor/chest/harness"
+						"chest/outer": "armor/chest/elytra"
+						id: "525f669f-1bd6-5713-86dc-6092a907e827"
+					}
+					"minecraft:max_damage": 602
+				}
+				id: "tetrawear:modular_chest"
+			}
+			id: "0C5C54D148A90158"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "452BC00413A6A117"
+				type: "checkmark"
+			}]
+			x: -12.55d
+			y: -13.8d
+		}
+		{
+			dependencies: ["42D81D7504ACA399"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/chest/elytra_material": "elytra/elytra"
+						"armor/chest/harness_material": "harness/makeshift"
+						"armor/chest/shoulderguards_material": "shoulderguards/netherite"
+						"armor/chest/shroud_material": "shroud/wool"
+						"chest/arms": "armor/chest/shroud"
+						"chest/inner": "armor/chest/harness"
+						"chest/outer": "armor/chest/elytra"
+						id: "38838fa0-9c3c-5d65-814b-5d8d7f9b8fbc"
+					}
+					"minecraft:max_damage": 492
+				}
+				id: "tetrawear:modular_chest"
+			}
+			id: "15D814487EFB129D"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "584B0C082441F0E5"
+				type: "checkmark"
+			}]
+			x: -17.25d
+			y: -15.9d
+		}
+		{
+			dependencies: ["79A8E7A7D6717C3B"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/chest/elytra_material": "elytra/elytra"
+						"armor/chest/harness_material": "harness/makeshift"
+						"armor/chest/shoulderguards_material": "shoulderguards/netherite"
+						"armor/chest/undercoat_material": "undercoat/wool"
+						"chest/arms": "armor/chest/shoulderguards"
+						"chest/inner": "armor/chest/undercoat"
+						"chest/outer": "armor/chest/elytra"
+						id: "dee97170-b6a1-54d7-b1dc-1832f1b18ca4"
+					}
+					"minecraft:max_damage": 657
+				}
+				id: "tetrawear:modular_chest"
+			}
+			id: "3D3473F03AC960AB"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "267DB609E0DD290D"
+				type: "checkmark"
+			}]
+			x: -6.25d
+			y: -9.0d
+		}
+		{
+			dependencies: ["3D3473F03AC960AB"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/chest/elytra_material": "elytra/elytra"
+						"armor/chest/harness_material": "harness/makeshift"
+						"armor/chest/shoulderguards_material": "shoulderguards/netherite"
+						"armor/chest/undercoat_material": "undercoat/wool"
+						"chest/arms": "armor/chest/shoulderguards"
+						"chest/inner": "armor/chest/undercoat"
+						"chest/outer": "armor/chest/elytra"
+						id: "13797b35-0d53-5fb4-9abf-121ccf14d256"
+					}
+					"minecraft:max_damage": 657
+				}
+				id: "tetrawear:modular_chest"
+			}
+			id: "6D0C0A2D92AC92DC"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "1A362D6246D17B15"
+				type: "checkmark"
+			}]
+			x: -7.42d
+			y: -11.7d
+		}
+		{
+			dependencies: ["3D3473F03AC960AB"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/chest/elytra_material": "elytra/elytra"
+						"armor/chest/harness_material": "harness/leather"
+						"armor/chest/shoulderguards_material": "shoulderguards/netherite"
+						"chest/arms": "armor/chest/shoulderguards"
+						"chest/inner": "armor/chest/harness"
+						"chest/outer": "armor/chest/elytra"
+						id: "2e656477-7a96-576e-a148-e78f39695def"
+					}
+					"minecraft:max_damage": 635
+				}
+				id: "tetrawear:modular_chest"
+			}
+			id: "797CCA4BBCDBF822"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "30010E5CF1B596DB"
+				type: "checkmark"
+			}]
+			x: -5.07d
+			y: -11.7d
+		}
+		{
+			dependencies: ["79A8E7A7D6717C3B"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/chest/elytra_material": "elytra/elytra"
+						"armor/chest/harness_material": "harness/makeshift"
+						"armor/chest/shoulderguards_material": "shoulderguards/netherite"
+						"armor/chest/vest_material": "vest/leather"
+						"chest/arms": "armor/chest/shoulderguards"
+						"chest/inner": "armor/chest/harness"
+						"chest/outer": "armor/chest/vest"
+						id: "f97e03c7-2ef1-56fa-9be2-2d5b52a8ddbb"
+					}
+					"minecraft:max_damage": 361
+				}
+				id: "tetrawear:modular_chest"
+			}
+			id: "635CA8FDE6B93F99"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "533D0B52FB22CE20"
+				type: "checkmark"
+			}]
+			x: -6.25d
+			y: -16.6d
+		}
+		{
+			dependencies: ["635CA8FDE6B93F99"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/chest/elytra_material": "elytra/elytra"
+						"armor/chest/harness_material": "harness/makeshift"
+						"armor/chest/shoulderguards_material": "shoulderguards/netherite"
+						"armor/chest/vest_material": "vest/leather"
+						"chest/arms": "armor/chest/shoulderguards"
+						"chest/inner": "armor/chest/harness"
+						"chest/outer": "armor/chest/vest"
+						id: "eef8cc0b-c943-5abb-9246-3387236f3f6e"
+					}
+					"minecraft:max_damage": 361
+				}
+				id: "tetrawear:modular_chest"
+			}
+			id: "7B47FD0ABFE56E48"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "655DEB049FA5A696"
+				type: "checkmark"
+			}]
+			x: -7.42d
+			y: -19.3d
+		}
+		{
+			dependencies: ["635CA8FDE6B93F99"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/chest/cuirass_material": "cuirass/iron"
+						"armor/chest/elytra_material": "elytra/elytra"
+						"armor/chest/harness_material": "harness/makeshift"
+						"armor/chest/shoulderguards_material": "shoulderguards/netherite"
+						"chest/arms": "armor/chest/shoulderguards"
+						"chest/inner": "armor/chest/harness"
+						"chest/outer": "armor/chest/cuirass"
+						id: "58b30267-65cf-5938-826c-c4e67467c5db"
+					}
+					"minecraft:max_damage": 403
+				}
+				id: "tetrawear:modular_chest"
+			}
+			id: "7AB4958B83999B4F"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "3BF03F17E736620B"
+				type: "checkmark"
+			}]
+			x: -5.07d
+			y: -19.3d
+		}
+		{
+			dependencies: ["2EA468C04A5F96E2"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/leggings/legplates_material": "legplates/netherite"
+						"armor/leggings/underpants_material": "underpants/makeshift"
+						id: "e24ccfcb-e103-5b28-b312-bb9bfa4d7dd5"
+						"leggings/cover": "armor/leggings/legplates"
+						"leggings/lining": "armor/leggings/underpants"
+					}
+					"minecraft:max_damage": 1625
+				}
+				id: "tetrawear:modular_leggings"
+			}
+			id: "6AE111829BE06AE2"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 2.5d
+			tasks: [{
+				id: "4D458056C8D06FB3"
+				type: "checkmark"
+			}]
+			x: -28.15d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6AE111829BE06AE2"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/leggings/legplates_material": "legplates/iron"
+						"armor/leggings/underpants_material": "underpants/makeshift"
+						id: "eb13bb27-3a85-5f9a-be92-fceaa4747579"
+						"leggings/cover": "armor/leggings/legplates"
+						"leggings/lining": "armor/leggings/underpants"
+					}
+					"minecraft:max_damage": 200
+				}
+				id: "tetrawear:modular_leggings"
+			}
+			id: "7552F4FB614608FC"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "15AD26108BE86640"
+				type: "checkmark"
+			}]
+			x: -31.9d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7552F4FB614608FC"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/leggings/legplates_material": "legplates/iron"
+						"armor/leggings/underpants_material": "underpants/makeshift"
+						id: "6b3a696b-09cf-5980-aedd-ffabb72f0331"
+						"leggings/cover": "armor/leggings/legplates"
+						"leggings/lining": "armor/leggings/underpants"
+					}
+					"minecraft:max_damage": 200
+				}
+				id: "tetrawear:modular_leggings"
+			}
+			id: "4879DA01FD242A10"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "2C45A0C8AD46543C"
+				type: "checkmark"
+			}]
+			x: -33.07d
+			y: 11.7d
+		}
+		{
+			dependencies: ["7552F4FB614608FC"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/leggings/heavy_legplates_plate_material": "heavy_legplates/iron"
+						"armor/leggings/legplates_material": "legplates/netherite"
+						"armor/leggings/underpants_material": "underpants/makeshift"
+						id: "acaeac22-730e-58c8-9f62-24b8da27d2e4"
+						"leggings/cover": "armor/leggings/heavy_legplates_plate"
+						"leggings/lining": "armor/leggings/underpants"
+					}
+					"minecraft:max_damage": 200
+				}
+				id: "tetrawear:modular_leggings"
+			}
+			id: "2F28C5F0F31F2DB9"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "54E73F4384279742"
+				type: "checkmark"
+			}]
+			x: -30.72d
+			y: 11.7d
+		}
+		{
+			dependencies: ["7552F4FB614608FC"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/leggings/heavy_legplates_skirt_material": "heavy_legplates/leather"
+						"armor/leggings/legplates_material": "legplates/netherite"
+						"armor/leggings/underpants_material": "underpants/makeshift"
+						id: "12e884d9-2856-5762-9ce1-3cf0b5c922fd"
+						"leggings/cover": "armor/leggings/heavy_legplates_skirt"
+						"leggings/lining": "armor/leggings/underpants"
+					}
+					"minecraft:max_damage": 222
+				}
+				id: "tetrawear:modular_leggings"
+			}
+			id: "57C8E59C244FE404"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "159BDCFA7894F507"
+				type: "checkmark"
+			}]
+			x: -33.07d
+			y: 13.8d
+		}
+		{
+			dependencies: ["7552F4FB614608FC"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/leggings/heavy_legplates_vent_material": "heavy_legplates/vent_plate"
+						"armor/leggings/legplates_material": "legplates/netherite"
+						"armor/leggings/underpants_material": "underpants/makeshift"
+						id: "057587b4-a8bc-5cb4-b516-d1e4d0b7fd50"
+						"leggings/cover": "armor/leggings/heavy_legplates_vent"
+						"leggings/lining": "armor/leggings/underpants"
+					}
+					"minecraft:max_damage": 600
+				}
+				id: "tetrawear:modular_leggings"
+			}
+			id: "6A24D1C296C97942"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "7262AB6BD4A0057C"
+				type: "checkmark"
+			}]
+			x: -30.72d
+			y: 13.8d
+		}
+		{
+			dependencies: ["6AE111829BE06AE2"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/leggings/legplates_material": "legplates/netherite"
+						"armor/leggings/pants_material": "pants/leather"
+						"armor/leggings/underpants_material": "underpants/makeshift"
+						id: "8d134d6e-bf28-5310-9ace-a329a93a3576"
+						"leggings/cover": "armor/leggings/legplates"
+						"leggings/lining": "armor/leggings/pants"
+					}
+					"minecraft:max_damage": 1743
+				}
+				id: "tetrawear:modular_leggings"
+			}
+			id: "1CB4BDD307B3F0A3"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "5A1024BF47C76C98"
+				type: "checkmark"
+			}]
+			x: -24.4d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1CB4BDD307B3F0A3"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/leggings/legplates_material": "legplates/netherite"
+						"armor/leggings/pants_material": "pants/leather"
+						"armor/leggings/underpants_material": "underpants/makeshift"
+						id: "3c5b3b1f-bb6f-5b07-b413-90d26215412c"
+						"leggings/cover": "armor/leggings/legplates"
+						"leggings/lining": "armor/leggings/pants"
+					}
+					"minecraft:max_damage": 1743
+				}
+				id: "tetrawear:modular_leggings"
+			}
+			id: "76A1EEB804477B34"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "66A141CA85D39848"
+				type: "checkmark"
+			}]
+			x: -25.57d
+			y: 11.7d
+		}
+		{
+			dependencies: ["1CB4BDD307B3F0A3"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/leggings/legplates_material": "legplates/netherite"
+						"armor/leggings/underpants_material": "underpants/wool"
+						id: "06f4bcb5-4732-511a-8001-d44abe29a39c"
+						"leggings/cover": "armor/leggings/legplates"
+						"leggings/lining": "armor/leggings/underpants"
+					}
+					"minecraft:max_damage": 1625
+				}
+				id: "tetrawear:modular_leggings"
+			}
+			id: "03203B1E3F2A96CA"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "090E9177B98F1F5E"
+				type: "checkmark"
+			}]
+			x: -23.22d
+			y: 11.7d
+		}
+		{
+			dependencies: ["2EA468C04A5F96E2"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/boots/makeshift_sole_material": "makeshift_sole/netherite"
+						"armor/boots/plate_body_material": "plate_body/netherite"
+						"armor/boots/standard_lining_material": "standard_lining/makeshift"
+						"boots/body": "armor/boots/plate_body"
+						"boots/lining": "armor/boots/standard_lining"
+						"boots/sole": "armor/boots/makeshift_sole"
+						id: "8bbc9e08-d9df-5e25-8d7b-96c45c602e5e"
+					}
+					"minecraft:max_damage": 514
+				}
+				id: "tetrawear:modular_boots"
+			}
+			id: "244D797723DEC1F8"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 2.5d
+			tasks: [{
+				id: "283A8E52E9BDE04C"
+				type: "checkmark"
+			}]
+			x: -11.15d
+			y: 5.0d
+		}
+		{
+			dependencies: ["244D797723DEC1F8"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/boots/lacing_material": "lacing/string"
+						"armor/boots/makeshift_sole_material": "makeshift_sole/netherite"
+						"armor/boots/plate_body_material": "plate_body/netherite"
+						"armor/boots/standard_lining_material": "standard_lining/makeshift"
+						"boots/attachment": "armor/boots/lacing"
+						"boots/body": "armor/boots/plate_body"
+						"boots/lining": "armor/boots/standard_lining"
+						"boots/sole": "armor/boots/makeshift_sole"
+						id: "279bdc6e-6090-58ff-9400-0c62266e322f"
+					}
+					"minecraft:max_damage": 534
+				}
+				id: "tetrawear:modular_boots"
+			}
+			id: "1917B35D0B018CF9"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "5DCD276E35E6CBD5"
+				type: "checkmark"
+			}]
+			x: -14.9d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1917B35D0B018CF9"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/boots/lacing_material": "lacing/string"
+						"armor/boots/makeshift_sole_material": "makeshift_sole/netherite"
+						"armor/boots/plate_body_material": "plate_body/netherite"
+						"armor/boots/standard_lining_material": "standard_lining/makeshift"
+						"boots/attachment": "armor/boots/lacing"
+						"boots/body": "armor/boots/plate_body"
+						"boots/lining": "armor/boots/standard_lining"
+						"boots/sole": "armor/boots/makeshift_sole"
+						id: "f853b1dd-af4e-5676-8ccd-dbf004650491"
+					}
+					"minecraft:max_damage": 534
+				}
+				id: "tetrawear:modular_boots"
+			}
+			id: "4E5540B38BC8BFA2"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "514977CC65863458"
+				type: "checkmark"
+			}]
+			x: -14.9d
+			y: 11.7d
+		}
+		{
+			dependencies: ["244D797723DEC1F8"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/boots/makeshift_sole_material": "makeshift_sole/netherite"
+						"armor/boots/plate_body_material": "plate_body/iron"
+						"armor/boots/standard_lining_material": "standard_lining/makeshift"
+						"boots/body": "armor/boots/plate_body"
+						"boots/lining": "armor/boots/standard_lining"
+						"boots/sole": "armor/boots/makeshift_sole"
+						id: "bda5c796-cc01-5d01-aea1-52a713a1c7c5"
+					}
+					"minecraft:max_damage": 247
+				}
+				id: "tetrawear:modular_boots"
+			}
+			id: "7C429DAA88774E63"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "7494080FE9E15878"
+				type: "checkmark"
+			}]
+			x: -7.4d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7C429DAA88774E63"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/boots/makeshift_sole_material": "makeshift_sole/netherite"
+						"armor/boots/plate_body_material": "plate_body/iron"
+						"armor/boots/standard_lining_material": "standard_lining/makeshift"
+						"boots/body": "armor/boots/plate_body"
+						"boots/lining": "armor/boots/standard_lining"
+						"boots/sole": "armor/boots/makeshift_sole"
+						id: "e4fe1661-4a65-58a9-a7e5-008fb79a68cd"
+					}
+					"minecraft:max_damage": 247
+				}
+				id: "tetrawear:modular_boots"
+			}
+			id: "36FF6371BF3A72B8"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "2BDB9379C2673998"
+				type: "checkmark"
+			}]
+			x: -8.57d
+			y: 11.7d
+		}
+		{
+			dependencies: ["7C429DAA88774E63"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/boots/makeshift_sole_material": "makeshift_sole/netherite"
+						"armor/boots/plate_body_material": "plate_body/netherite"
+						"armor/boots/standard_body_material": "standard_body/leather"
+						"armor/boots/standard_lining_material": "standard_lining/makeshift"
+						"boots/body": "armor/boots/standard_body"
+						"boots/lining": "armor/boots/standard_lining"
+						"boots/sole": "armor/boots/makeshift_sole"
+						id: "28f875ff-029a-5ab3-ada1-d26b8571170c"
+					}
+					"minecraft:max_damage": 133
+				}
+				id: "tetrawear:modular_boots"
+			}
+			id: "67CFA3F0EEC60E77"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "6147CFA6B323EF25"
+				type: "checkmark"
+			}]
+			x: -6.22d
+			y: 11.7d
+		}
+		{
+			dependencies: ["244D797723DEC1F8"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/boots/makeshift_sole_material": "makeshift_sole/netherite"
+						"armor/boots/plate_body_material": "plate_body/netherite"
+						"armor/boots/standard_lining_material": "standard_lining/wool"
+						"boots/body": "armor/boots/plate_body"
+						"boots/lining": "armor/boots/standard_lining"
+						"boots/sole": "armor/boots/makeshift_sole"
+						id: "a9160f14-694b-5332-9f14-f355f62b3e7e"
+					}
+					"minecraft:max_damage": 514
+				}
+				id: "tetrawear:modular_boots"
+			}
+			id: "5C3ABC59DF3F008E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "59B37723C7D84434"
+				type: "checkmark"
+			}]
+			x: -14.9d
+			y: 16.6d
+		}
+		{
+			dependencies: ["5C3ABC59DF3F008E"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/boots/makeshift_sole_material": "makeshift_sole/netherite"
+						"armor/boots/plate_body_material": "plate_body/netherite"
+						"armor/boots/standard_lining_material": "standard_lining/wool"
+						"boots/body": "armor/boots/plate_body"
+						"boots/lining": "armor/boots/standard_lining"
+						"boots/sole": "armor/boots/makeshift_sole"
+						id: "f499deb8-0a7c-5d75-a61e-650fe16ac014"
+					}
+					"minecraft:max_damage": 514
+				}
+				id: "tetrawear:modular_boots"
+			}
+			id: "525C29C3F8EE5DF6"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "15F0AC752B31A4AD"
+				type: "checkmark"
+			}]
+			x: -14.9d
+			y: 19.3d
+		}
+		{
+			dependencies: ["244D797723DEC1F8"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/boots/hiking_sole_material": "hiking_sole/leather"
+						"armor/boots/makeshift_sole_material": "makeshift_sole/netherite"
+						"armor/boots/plate_body_material": "plate_body/netherite"
+						"armor/boots/standard_lining_material": "standard_lining/makeshift"
+						"boots/body": "armor/boots/plate_body"
+						"boots/lining": "armor/boots/standard_lining"
+						"boots/sole": "armor/boots/hiking_sole"
+						id: "94666928-8d33-5025-85bb-9b77b145ace7"
+					}
+					"minecraft:max_damage": 446
+				}
+				id: "tetrawear:modular_boots"
+			}
+			id: "542A211756A3D517"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "3F4186995245F69C"
+				type: "checkmark"
+			}]
+			x: -7.4d
+			y: 16.6d
+		}
+		{
+			dependencies: ["542A211756A3D517"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/boots/hiking_sole_material": "hiking_sole/leather"
+						"armor/boots/makeshift_sole_material": "makeshift_sole/netherite"
+						"armor/boots/plate_body_material": "plate_body/netherite"
+						"armor/boots/standard_lining_material": "standard_lining/makeshift"
+						"boots/body": "armor/boots/plate_body"
+						"boots/lining": "armor/boots/standard_lining"
+						"boots/sole": "armor/boots/hiking_sole"
+						id: "c8d26d40-5a86-57dc-8cb5-47310243184c"
+					}
+					"minecraft:max_damage": 446
+				}
+				id: "tetrawear:modular_boots"
+			}
+			id: "4E0FD74CA7C51834"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "6ED03ED44A27FD6F"
+				type: "checkmark"
+			}]
+			x: -8.57d
+			y: 19.3d
+		}
+		{
+			dependencies: ["542A211756A3D517"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/boots/featherstep_sole_material": "featherstep_sole/leather"
+						"armor/boots/makeshift_sole_material": "makeshift_sole/netherite"
+						"armor/boots/plate_body_material": "plate_body/netherite"
+						"armor/boots/standard_lining_material": "standard_lining/makeshift"
+						"boots/body": "armor/boots/plate_body"
+						"boots/lining": "armor/boots/standard_lining"
+						"boots/sole": "armor/boots/featherstep_sole"
+						id: "c260ecbd-64ed-5c08-9c60-6b806886a391"
+					}
+					"minecraft:max_damage": 446
+				}
+				id: "tetrawear:modular_boots"
+			}
+			id: "4AA06EF7AF6254C6"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "0847306AA8C61A98"
+				type: "checkmark"
+			}]
+			x: -6.22d
+			y: 19.3d
+		}
+		{
+			dependencies: ["542A211756A3D517"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						"armor/boots/makeshift_sole_material": "makeshift_sole/netherite"
+						"armor/boots/plate_body_material": "plate_body/netherite"
+						"armor/boots/snowwalker_sole_material": "snowwalker_sole/leather"
+						"armor/boots/standard_lining_material": "standard_lining/makeshift"
+						"boots/body": "armor/boots/plate_body"
+						"boots/lining": "armor/boots/standard_lining"
+						"boots/sole": "armor/boots/snowwalker_sole"
+						id: "bd3b0bf7-9b32-594b-8920-5a983ad06993"
+					}
+					"minecraft:max_damage": 446
+				}
+				id: "tetrawear:modular_boots"
+			}
+			id: "5D8CB4F8066805C4"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "1B3CC6E87274B84E"
+				type: "checkmark"
+			}]
+			x: -8.57d
+			y: 21.4d
+		}
+		{
+			dependencies: ["4F4B89AF71FA7538"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "5bb857dc-cf6d-5d5b-bd08-c523bad238d9"
+						"mmt_ring/base_ring": "mmt_ring/base_ring/starter_ring"
+						"mmt_ring/base_ring/starter_ring_material": "starter_ring/iron"
+						"mmt_ring/inlay": "mmt_ring/inlay/gem"
+						"mmt_ring/inlay/gem_material": "gem/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_ring"
+			}
+			id: "439778E0ACC0CD94"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 2.5d
+			tasks: [{
+				id: "1700D04DB479B002"
+				type: "checkmark"
+			}]
+			x: 36.65d
+			y: 0.0d
+		}
+		{
+			dependencies: ["439778E0ACC0CD94"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "6858627c-9e07-5020-a6f0-be75a327c4b4"
+						"mmt_ring/base_ring": "mmt_ring/base_ring/starter_ring"
+						"mmt_ring/base_ring/starter_ring_material": "starter_ring/iron"
+						"mmt_ring/inlay": "mmt_ring/inlay/gem"
+						"mmt_ring/inlay/gem_material": "gem/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_ring"
+			}
+			id: "03B3618351B75174"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 2.5d
+			tasks: [{
+				id: "3C94D82F971A8C0C"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["03B3618351B75174"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "55ee7d5b-c0ab-5548-844a-efbcbc54f48a"
+						"mmt_ring/base_ring": "mmt_ring/base_ring/guard_ring"
+						"mmt_ring/base_ring/guard_ring_material": "guard_ring/bone"
+						"mmt_ring/base_ring/starter_ring_material": "starter_ring/iron"
+						"mmt_ring/inlay": "mmt_ring/inlay/gem"
+						"mmt_ring/inlay/gem_material": "gem/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_ring"
+			}
+			id: "231CD82801FF0BAF"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "4E40474B1DF7608F"
+				type: "checkmark"
+			}]
+			x: 6.25d
+			y: -9.0d
+		}
+		{
+			dependencies: ["231CD82801FF0BAF"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "42c389ab-0e60-51fe-aea3-bb3fa0a1cc18"
+						"mmt_ring/base_ring": "mmt_ring/base_ring/guard_ring"
+						"mmt_ring/base_ring/guard_ring_material": "guard_ring/bone"
+						"mmt_ring/base_ring/starter_ring_material": "starter_ring/iron"
+						"mmt_ring/inlay": "mmt_ring/inlay/gem"
+						"mmt_ring/inlay/gem_material": "gem/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_ring"
+			}
+			id: "127C72E7FB480A9D"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "1064FFFB456C79D4"
+				type: "checkmark"
+			}]
+			x: 5.08d
+			y: -11.7d
+		}
+		{
+			dependencies: ["231CD82801FF0BAF"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "f881c586-e50d-5980-8307-a4c4758c61c0"
+						"mmt_ring/base_ring": "mmt_ring/base_ring/critical_strike_ring"
+						"mmt_ring/base_ring/critical_strike_ring_material": "critical_strike_ring/bone"
+						"mmt_ring/base_ring/starter_ring_material": "starter_ring/iron"
+						"mmt_ring/inlay": "mmt_ring/inlay/gem"
+						"mmt_ring/inlay/gem_material": "gem/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_ring"
+			}
+			id: "492F33B59D200011"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "60AD2BA060995D33"
+				type: "checkmark"
+			}]
+			x: 7.42d
+			y: -11.7d
+		}
+		{
+			dependencies: ["231CD82801FF0BAF"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "d1945966-0c34-5ca4-907b-3a761f2ba159"
+						"mmt_ring/base_ring": "mmt_ring/base_ring/jank_ring"
+						"mmt_ring/base_ring/jank_ring_material": "jank_ring/bone"
+						"mmt_ring/base_ring/starter_ring_material": "starter_ring/iron"
+						"mmt_ring/inlay": "mmt_ring/inlay/gem"
+						"mmt_ring/inlay/gem_material": "gem/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_ring"
+			}
+			id: "64550D2AC1386B8A"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "62DE3D48A78BDA39"
+				type: "checkmark"
+			}]
+			x: 5.08d
+			y: -13.8d
+		}
+		{
+			dependencies: ["03B3618351B75174"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "4c946e54-f021-591e-a1ee-26d834a9a0b5"
+						"mmt_ring/base_ring": "mmt_ring/base_ring/starter_ring"
+						"mmt_ring/base_ring/starter_ring_material": "starter_ring/iron"
+						"mmt_ring/inlay": "mmt_ring/inlay/cooldown_gem"
+						"mmt_ring/inlay/cooldown_gem_material": "cooldown_gem/amethyst"
+						"mmt_ring/inlay/gem_material": "gem/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_ring"
+			}
+			id: "6002F6CCA139B9E6"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "2E9AA84DC6AFF004"
+				type: "checkmark"
+			}]
+			x: 13.75d
+			y: -9.0d
+		}
+		{
+			dependencies: ["6002F6CCA139B9E6"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "248b3bf6-fc47-54f1-9107-ad6ce9792913"
+						"mmt_ring/base_ring": "mmt_ring/base_ring/starter_ring"
+						"mmt_ring/base_ring/starter_ring_material": "starter_ring/iron"
+						"mmt_ring/inlay": "mmt_ring/inlay/cooldown_gem"
+						"mmt_ring/inlay/cooldown_gem_material": "cooldown_gem/amethyst"
+						"mmt_ring/inlay/gem_material": "gem/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_ring"
+			}
+			id: "59507034A0DD6BBB"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "39E92B354AFF4CDA"
+				type: "checkmark"
+			}]
+			x: 12.57d
+			y: -11.7d
+		}
+		{
+			dependencies: ["6002F6CCA139B9E6"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "20245eb8-230a-5482-abf1-21f7e16c938d"
+						"mmt_ring/base_ring": "mmt_ring/base_ring/starter_ring"
+						"mmt_ring/base_ring/starter_ring_material": "starter_ring/iron"
+						"mmt_ring/inlay": "mmt_ring/inlay/tracking"
+						"mmt_ring/inlay/gem_material": "gem/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_ring"
+			}
+			id: "2E9A359C498A15A4"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "3E0EE0B634E88BCC"
+				type: "checkmark"
+			}]
+			x: 14.93d
+			y: -11.7d
+		}
+		{
+			dependencies: ["6002F6CCA139B9E6"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "7e0ba2c4-a781-5f58-a1f9-909c2cb5567c"
+						"mmt_ring/base_ring": "mmt_ring/base_ring/starter_ring"
+						"mmt_ring/base_ring/starter_ring_material": "starter_ring/iron"
+						"mmt_ring/inlay": "mmt_ring/inlay/cast_time_gem"
+						"mmt_ring/inlay/cast_time_gem_material": "cast_time_gem/amethyst"
+						"mmt_ring/inlay/gem_material": "gem/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_ring"
+			}
+			id: "3849C3890001D50D"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "3042397F3E8435B8"
+				type: "checkmark"
+			}]
+			x: 12.57d
+			y: -13.8d
+		}
+		{
+			dependencies: ["6002F6CCA139B9E6"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "285ec6db-ffa9-50e3-808e-8c9d9a52d86a"
+						"mmt_ring/base_ring": "mmt_ring/base_ring/starter_ring"
+						"mmt_ring/base_ring/starter_ring_material": "starter_ring/iron"
+						"mmt_ring/inlay": "mmt_ring/inlay/gem"
+						"mmt_ring/inlay/gem_material": "gem/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_ring"
+			}
+			id: "532D5F49600C3E78"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "14FEBCB30FA1E8DA"
+				type: "checkmark"
+			}]
+			x: 14.93d
+			y: -13.8d
+		}
+		{
+			dependencies: ["439778E0ACC0CD94"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "82db62c3-256e-552a-a275-4ee29fab573c"
+						"mmt_bracelet/base_bracelet": "mmt_bracelet/base_bracelet/starter_bracelet"
+						"mmt_bracelet/base_bracelet/starter_bracelet_material": "starter_bracelet/iron"
+						"mmt_bracelet/inlay": "mmt_bracelet/inlay/gem"
+						"mmt_bracelet/inlay/gem_material": "gem/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_bracelet"
+			}
+			id: "48E6F54DA1D7073A"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 2.5d
+			tasks: [{
+				id: "1FD8386F29E769E6"
+				type: "checkmark"
+			}]
+			x: 27.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["48E6F54DA1D7073A"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "453cd2e9-51f2-5302-b6cc-dae684f6ad09"
+						"mmt_bracelet/base_bracelet": "mmt_bracelet/base_bracelet/protect_bracelet"
+						"mmt_bracelet/base_bracelet/protect_bracelet_material": "protect_bracelet/bone"
+						"mmt_bracelet/base_bracelet/starter_bracelet_material": "starter_bracelet/iron"
+						"mmt_bracelet/inlay": "mmt_bracelet/inlay/gem"
+						"mmt_bracelet/inlay/gem_material": "gem/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_bracelet"
+			}
+			id: "439665285E4CDD1E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "4472922DEF1CF014"
+				type: "checkmark"
+			}]
+			x: 23.25d
+			y: -9.0d
+		}
+		{
+			dependencies: ["439665285E4CDD1E"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "a4d83e08-b150-5c4f-b702-63105133faf4"
+						"mmt_bracelet/base_bracelet": "mmt_bracelet/base_bracelet/protect_bracelet"
+						"mmt_bracelet/base_bracelet/protect_bracelet_material": "protect_bracelet/bone"
+						"mmt_bracelet/base_bracelet/starter_bracelet_material": "starter_bracelet/iron"
+						"mmt_bracelet/inlay": "mmt_bracelet/inlay/gem"
+						"mmt_bracelet/inlay/gem_material": "gem/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_bracelet"
+			}
+			id: "4FA1676749F2A433"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "4F1A3FCE29B18178"
+				type: "checkmark"
+			}]
+			x: 22.07d
+			y: -11.7d
+		}
+		{
+			dependencies: ["439665285E4CDD1E"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "1ebe801d-8e4f-54c6-ad4e-bd5e7e20aec8"
+						"mmt_bracelet/base_bracelet": "mmt_bracelet/base_bracelet/critical_strike_bracelet"
+						"mmt_bracelet/base_bracelet/critical_strike_bracelet_material": "critical_strike_bracelet/bone"
+						"mmt_bracelet/base_bracelet/starter_bracelet_material": "starter_bracelet/iron"
+						"mmt_bracelet/inlay": "mmt_bracelet/inlay/gem"
+						"mmt_bracelet/inlay/gem_material": "gem/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_bracelet"
+			}
+			id: "7F227303A4DF15C2"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "11810154A95DBC22"
+				type: "checkmark"
+			}]
+			x: 24.43d
+			y: -11.7d
+		}
+		{
+			dependencies: ["439665285E4CDD1E"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "9d27a134-6011-5c1e-a8c5-6dbc6de7c850"
+						"mmt_bracelet/base_bracelet": "mmt_bracelet/base_bracelet/cyclone_bracelet"
+						"mmt_bracelet/base_bracelet/cyclone_bracelet_material": "cyclone_bracelet/bone"
+						"mmt_bracelet/base_bracelet/starter_bracelet_material": "starter_bracelet/iron"
+						"mmt_bracelet/inlay": "mmt_bracelet/inlay/gem"
+						"mmt_bracelet/inlay/gem_material": "gem/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_bracelet"
+			}
+			id: "63A790DCF73C76AC"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "1FFC8C58E97211FE"
+				type: "checkmark"
+			}]
+			x: 22.07d
+			y: -13.8d
+		}
+		{
+			dependencies: ["48E6F54DA1D7073A"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "c5299768-9ce9-5c8a-aff7-c51edff9f9a2"
+						"mmt_bracelet/base_bracelet": "mmt_bracelet/base_bracelet/starter_bracelet"
+						"mmt_bracelet/base_bracelet/starter_bracelet_material": "starter_bracelet/iron"
+						"mmt_bracelet/inlay": "mmt_bracelet/inlay/gem"
+						"mmt_bracelet/inlay/gem_material": "gem/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_bracelet"
+			}
+			id: "41A3F9C49C679552"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "0CC665C041E37BB1"
+				type: "checkmark"
+			}]
+			x: 30.75d
+			y: -9.0d
+		}
+		{
+			dependencies: ["41A3F9C49C679552"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "3d48b679-6685-5fed-94a7-ec454f0a25c9"
+						"mmt_bracelet/base_bracelet": "mmt_bracelet/base_bracelet/starter_bracelet"
+						"mmt_bracelet/base_bracelet/starter_bracelet_material": "starter_bracelet/iron"
+						"mmt_bracelet/inlay": "mmt_bracelet/inlay/gem"
+						"mmt_bracelet/inlay/gem_material": "gem/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_bracelet"
+			}
+			id: "24E16AD241211026"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "54E70A8A37086183"
+				type: "checkmark"
+			}]
+			x: 30.75d
+			y: -11.7d
+		}
+		{
+			dependencies: ["439778E0ACC0CD94"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "92b1e7d7-6309-51be-b96b-5ba0bfef1b54"
+						"mmt_necklace/chain": "mmt_necklace/chain/base_chain"
+						"mmt_necklace/chain/base_chain_material": "base_chain/iron"
+						"mmt_necklace/pendant": "mmt_necklace/pendant/starter_pendant"
+						"mmt_necklace/pendant/starter_pendant_material": "starter_pendant/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_necklace"
+			}
+			id: "2108DBFD5617ACD6"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 2.5d
+			tasks: [{
+				id: "7E813D4FE8E99AC5"
+				type: "checkmark"
+			}]
+			x: 45.15d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2108DBFD5617ACD6"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "c34f42fe-5f0d-5007-8cf3-a7c459bb9863"
+						"mmt_necklace/chain": "mmt_necklace/chain/base_chain"
+						"mmt_necklace/chain/base_chain_material": "base_chain/iron"
+						"mmt_necklace/pendant": "mmt_necklace/pendant/starter_pendant"
+						"mmt_necklace/pendant/starter_pendant_material": "starter_pendant/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_necklace"
+			}
+			id: "3F5244CD2671EBCD"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "185C5E1A0E60E41F"
+				type: "checkmark"
+			}]
+			x: 40.25d
+			y: -9.0d
+		}
+		{
+			dependencies: ["3F5244CD2671EBCD"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "3ce373b9-f66c-5423-8f3e-1ba130ced3f5"
+						"mmt_necklace/chain": "mmt_necklace/chain/base_chain"
+						"mmt_necklace/chain/base_chain_material": "base_chain/iron"
+						"mmt_necklace/pendant": "mmt_necklace/pendant/starter_pendant"
+						"mmt_necklace/pendant/starter_pendant_material": "starter_pendant/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_necklace"
+			}
+			id: "3615A13C29D8AEA8"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "685A3511DB78A0BD"
+				type: "checkmark"
+			}]
+			x: 39.08d
+			y: -11.7d
+		}
+		{
+			dependencies: ["3F5244CD2671EBCD"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "7cb32bce-7cd6-5899-be89-5175dacfae07"
+						"mmt_necklace/chain": "mmt_necklace/chain/thick_chain"
+						"mmt_necklace/chain/base_chain_material": "base_chain/iron"
+						"mmt_necklace/chain/thick_chain_material": "thick_chain/iron"
+						"mmt_necklace/pendant": "mmt_necklace/pendant/starter_pendant"
+						"mmt_necklace/pendant/starter_pendant_material": "starter_pendant/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_necklace"
+			}
+			id: "78AA57A573ADDFCB"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "58373BA9371D62DF"
+				type: "checkmark"
+			}]
+			x: 41.42d
+			y: -11.7d
+		}
+		{
+			dependencies: ["3F5244CD2671EBCD"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "b80cc206-1f49-536a-a08c-64c552c8f4ea"
+						"mmt_necklace/chain": "mmt_necklace/chain/thin_chain"
+						"mmt_necklace/chain/base_chain_material": "base_chain/iron"
+						"mmt_necklace/chain/thin_chain_material": "thin_chain/iron"
+						"mmt_necklace/pendant": "mmt_necklace/pendant/starter_pendant"
+						"mmt_necklace/pendant/starter_pendant_material": "starter_pendant/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_necklace"
+			}
+			id: "00E7CA639CCF532C"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "2C63901BB98B501D"
+				type: "checkmark"
+			}]
+			x: 39.08d
+			y: -13.8d
+		}
+		{
+			dependencies: ["2108DBFD5617ACD6"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "32e465fb-3439-5115-9662-d833212a17c4"
+						"mmt_necklace/chain": "mmt_necklace/chain/base_chain"
+						"mmt_necklace/chain/base_chain_material": "base_chain/iron"
+						"mmt_necklace/pendant": "mmt_necklace/pendant/cross"
+						"mmt_necklace/pendant/cross_material": "cross/iron"
+						"mmt_necklace/pendant/starter_pendant_material": "starter_pendant/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_necklace"
+			}
+			id: "4009EC8FF2311EEC"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "4DFF7A79D7CB58CD"
+				type: "checkmark"
+			}]
+			x: 48.9d
+			y: -9.0d
+		}
+		{
+			dependencies: ["4009EC8FF2311EEC"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "102f58d4-993b-5235-a153-b543dab4f288"
+						"mmt_necklace/chain": "mmt_necklace/chain/base_chain"
+						"mmt_necklace/chain/base_chain_material": "base_chain/iron"
+						"mmt_necklace/pendant": "mmt_necklace/pendant/cross"
+						"mmt_necklace/pendant/cross_material": "cross/iron"
+						"mmt_necklace/pendant/starter_pendant_material": "starter_pendant/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_necklace"
+			}
+			id: "6D101577C61AFF9D"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "0BECEABDF56D1C6C"
+				type: "checkmark"
+			}]
+			x: 46.55d
+			y: -11.7d
+		}
+		{
+			dependencies: ["4009EC8FF2311EEC"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "eb64575e-c862-5db7-ba42-cc719b9075ff"
+						"mmt_necklace/chain": "mmt_necklace/chain/base_chain"
+						"mmt_necklace/chain/base_chain_material": "base_chain/iron"
+						"mmt_necklace/pendant": "mmt_necklace/pendant/shield"
+						"mmt_necklace/pendant/shield_material": "shield/stone"
+						"mmt_necklace/pendant/starter_pendant_material": "starter_pendant/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_necklace"
+			}
+			id: "31B7CD93CCAAF240"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "25FF8A00E5E08126"
+				type: "checkmark"
+			}]
+			x: 48.9d
+			y: -11.7d
+		}
+		{
+			dependencies: ["4009EC8FF2311EEC"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "ac0d8359-4e14-5e4b-8ef2-124bf9c0fcde"
+						"mmt_necklace/chain": "mmt_necklace/chain/base_chain"
+						"mmt_necklace/chain/base_chain_material": "base_chain/iron"
+						"mmt_necklace/pendant": "mmt_necklace/pendant/arcane"
+						"mmt_necklace/pendant/arcane_material": "arcane/amethyst"
+						"mmt_necklace/pendant/starter_pendant_material": "starter_pendant/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_necklace"
+			}
+			id: "2D5B221BCAE09DC1"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "721D1C86D0CC5C46"
+				type: "checkmark"
+			}]
+			x: 51.25d
+			y: -11.7d
+		}
+		{
+			dependencies: ["4009EC8FF2311EEC"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "0ef99b7a-6f76-57a2-ab9b-9ae72bef7e8c"
+						"mmt_necklace/chain": "mmt_necklace/chain/base_chain"
+						"mmt_necklace/chain/base_chain_material": "base_chain/iron"
+						"mmt_necklace/pendant": "mmt_necklace/pendant/fang"
+						"mmt_necklace/pendant/fang_material": "fang/bone"
+						"mmt_necklace/pendant/starter_pendant_material": "starter_pendant/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_necklace"
+			}
+			id: "011F51F3AB5A13B9"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "43CDBD59DA2B7376"
+				type: "checkmark"
+			}]
+			x: 46.55d
+			y: -13.8d
+		}
+		{
+			dependencies: ["4009EC8FF2311EEC"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "7563b616-1f17-5f86-afeb-4b5fd86cae7c"
+						"mmt_necklace/chain": "mmt_necklace/chain/base_chain"
+						"mmt_necklace/chain/base_chain_material": "base_chain/iron"
+						"mmt_necklace/pendant": "mmt_necklace/pendant/heart"
+						"mmt_necklace/pendant/heart_material": "heart/bone"
+						"mmt_necklace/pendant/starter_pendant_material": "starter_pendant/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_necklace"
+			}
+			id: "46E74F43CF4E6E14"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "3ADA4705B881CB75"
+				type: "checkmark"
+			}]
+			x: 48.9d
+			y: -13.8d
+		}
+		{
+			dependencies: ["439778E0ACC0CD94"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "b1b4fa34-9ee0-5fd3-aa7a-ff0916a36e92"
+						"mmt_glove/base_glove": "mmt_glove/base_glove/starter_glove"
+						"mmt_glove/base_glove/starter_glove_material": "starter_glove/leather"
+						"mmt_glove/wristband": "mmt_glove/wristband/hard_wristband"
+						"mmt_glove/wristband/hard_wristband_material": "hard_wristband/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_glove"
+			}
+			id: "24C70DE59CE45EA5"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 2.5d
+			tasks: [{
+				id: "12A3F4B2C897FAF3"
+				type: "checkmark"
+			}]
+			x: 63.3d
+			y: -5.0d
+		}
+		{
+			dependencies: ["24C70DE59CE45EA5"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "e10c6b49-62d6-5524-b1e6-bc6c086ecc66"
+						"mmt_glove/base_glove": "mmt_glove/base_glove/hard_glove"
+						"mmt_glove/base_glove/hard_glove_material": "hard_glove/bone"
+						"mmt_glove/base_glove/starter_glove_material": "starter_glove/leather"
+						"mmt_glove/wristband": "mmt_glove/wristband/hard_wristband"
+						"mmt_glove/wristband/hard_wristband_material": "hard_wristband/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_glove"
+			}
+			id: "0A5675DB81D5781A"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "36B5F69752A2E25D"
+				type: "checkmark"
+			}]
+			x: 59.55d
+			y: -9.0d
+		}
+		{
+			dependencies: ["0A5675DB81D5781A"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "53fc4255-db90-551d-981c-4ecb036e6ca6"
+						"mmt_glove/base_glove": "mmt_glove/base_glove/hard_glove"
+						"mmt_glove/base_glove/hard_glove_material": "hard_glove/bone"
+						"mmt_glove/base_glove/starter_glove_material": "starter_glove/leather"
+						"mmt_glove/wristband": "mmt_glove/wristband/hard_wristband"
+						"mmt_glove/wristband/hard_wristband_material": "hard_wristband/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_glove"
+			}
+			id: "3FF2A613B198166F"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "7448D4128F440E9E"
+				type: "checkmark"
+			}]
+			x: 58.38d
+			y: -11.7d
+		}
+		{
+			dependencies: ["0A5675DB81D5781A"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "a1d610fc-a86f-5926-aa1d-c26cd0f653a9"
+						"mmt_glove/base_glove": "mmt_glove/base_glove/soft_glove"
+						"mmt_glove/base_glove/soft_glove_material": "soft_glove/bone"
+						"mmt_glove/base_glove/starter_glove_material": "starter_glove/leather"
+						"mmt_glove/wristband": "mmt_glove/wristband/hard_wristband"
+						"mmt_glove/wristband/hard_wristband_material": "hard_wristband/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_glove"
+			}
+			id: "5491A2556462B339"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "3674F1C213928802"
+				type: "checkmark"
+			}]
+			x: 60.72d
+			y: -11.7d
+		}
+		{
+			dependencies: ["24C70DE59CE45EA5"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "d507467a-373a-59cc-81b4-44c210a0a0bd"
+						"mmt_glove/base_glove": "mmt_glove/base_glove/starter_glove"
+						"mmt_glove/base_glove/starter_glove_material": "starter_glove/leather"
+						"mmt_glove/wristband": "mmt_glove/wristband/hard_wristband"
+						"mmt_glove/wristband/hard_wristband_material": "hard_wristband/bone"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_glove"
+			}
+			id: "2748AA8115578AFD"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "5F8C2D8DA148FD90"
+				type: "checkmark"
+			}]
+			x: 67.05d
+			y: -9.0d
+		}
+		{
+			dependencies: ["2748AA8115578AFD"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "6fa8f0df-cb29-57d8-8b63-fd5e8660d9bd"
+						"mmt_glove/base_glove": "mmt_glove/base_glove/starter_glove"
+						"mmt_glove/base_glove/starter_glove_material": "starter_glove/leather"
+						"mmt_glove/wristband": "mmt_glove/wristband/hard_wristband"
+						"mmt_glove/wristband/hard_wristband_material": "hard_wristband/bone"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_glove"
+			}
+			id: "18F28E1E651591FC"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "380251500DD32D3E"
+				type: "checkmark"
+			}]
+			x: 65.88d
+			y: -11.7d
+		}
+		{
+			dependencies: ["2748AA8115578AFD"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "1ac9bd01-9ca3-57d9-a290-f434dfd32890"
+						"mmt_glove/base_glove": "mmt_glove/base_glove/starter_glove"
+						"mmt_glove/base_glove/starter_glove_material": "starter_glove/leather"
+						"mmt_glove/wristband": "mmt_glove/wristband/heavy_wristband"
+						"mmt_glove/wristband/hard_wristband_material": "hard_wristband/iron"
+						"mmt_glove/wristband/heavy_wristband_material": "heavy_wristband/bone"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_glove"
+			}
+			id: "7A8E658DBD7D65CB"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "0092ECE6F3378FF6"
+				type: "checkmark"
+			}]
+			x: 68.22d
+			y: -11.7d
+		}
+		{
+			dependencies: ["2748AA8115578AFD"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "f5570ca5-3022-5839-a9d1-dfd85ee3a2e1"
+						"mmt_glove/base_glove": "mmt_glove/base_glove/starter_glove"
+						"mmt_glove/base_glove/starter_glove_material": "starter_glove/leather"
+						"mmt_glove/wristband": "mmt_glove/wristband/swift_wristband"
+						"mmt_glove/wristband/hard_wristband_material": "hard_wristband/iron"
+						"mmt_glove/wristband/swift_wristband_material": "swift_wristband/bone"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_glove"
+			}
+			id: "0FD35A7A88827532"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "34EA4C6448E46DA0"
+				type: "checkmark"
+			}]
+			x: 65.88d
+			y: -13.8d
+		}
+		{
+			dependencies: ["439778E0ACC0CD94"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "762cdb50-0c5b-5f6e-bad0-492c7e0aa053"
+						"mmt_shoes/sole": "mmt_shoes/sole/flat_sole"
+						"mmt_shoes/sole/flat_sole_material": "flat_sole/iron"
+						"mmt_shoes/upper": "mmt_shoes/upper/starter_boots"
+						"mmt_shoes/upper/starter_boots_material": "starter_boots/leather"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_shoes"
+			}
+			id: "2691D35FB3C8D235"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 2.5d
+			tasks: [{
+				id: "258A77C6AEE0CBD2"
+				type: "checkmark"
+			}]
+			x: 18.5d
+			y: -24.7d
+		}
+		{
+			dependencies: ["2691D35FB3C8D235"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "48f55525-14ab-50b9-b679-0d94b46930ef"
+						"mmt_shoes/sole": "mmt_shoes/sole/platform_shoes"
+						"mmt_shoes/sole/flat_sole_material": "flat_sole/iron"
+						"mmt_shoes/sole/platform_shoes_material": "platform_shoes/bone"
+						"mmt_shoes/upper": "mmt_shoes/upper/starter_boots"
+						"mmt_shoes/upper/starter_boots_material": "starter_boots/leather"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_shoes"
+			}
+			id: "0A2914E62079AE6D"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "03AC9C980D0FCBE5"
+				type: "checkmark"
+			}]
+			x: 14.75d
+			y: -28.7d
+		}
+		{
+			dependencies: ["0A2914E62079AE6D"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "c5fd204f-ac33-5f7c-9796-eddcd8dfb301"
+						"mmt_shoes/sole": "mmt_shoes/sole/platform_shoes"
+						"mmt_shoes/sole/flat_sole_material": "flat_sole/iron"
+						"mmt_shoes/sole/platform_shoes_material": "platform_shoes/bone"
+						"mmt_shoes/upper": "mmt_shoes/upper/starter_boots"
+						"mmt_shoes/upper/starter_boots_material": "starter_boots/leather"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_shoes"
+			}
+			id: "48ADF44CE0045515"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "68A033F62681C804"
+				type: "checkmark"
+			}]
+			x: 13.57d
+			y: -31.4d
+		}
+		{
+			dependencies: ["0A2914E62079AE6D"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "af43dc22-37b2-5de1-bfff-2744df0d78aa"
+						"mmt_shoes/sole": "mmt_shoes/sole/flat_sole"
+						"mmt_shoes/sole/flat_sole_material": "flat_sole/bone"
+						"mmt_shoes/upper": "mmt_shoes/upper/starter_boots"
+						"mmt_shoes/upper/starter_boots_material": "starter_boots/leather"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_shoes"
+			}
+			id: "2F19A53815478F4F"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "21E9688E42397572"
+				type: "checkmark"
+			}]
+			x: 15.93d
+			y: -31.4d
+		}
+		{
+			dependencies: ["0A2914E62079AE6D"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "801520f5-848c-5233-ac0a-7178bde78219"
+						"mmt_shoes/sole": "mmt_shoes/sole/spiked_shoes"
+						"mmt_shoes/sole/flat_sole_material": "flat_sole/iron"
+						"mmt_shoes/sole/spiked_shoes_material": "spiked_shoes/bone"
+						"mmt_shoes/upper": "mmt_shoes/upper/starter_boots"
+						"mmt_shoes/upper/starter_boots_material": "starter_boots/leather"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_shoes"
+			}
+			id: "7793DF575058F689"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "28EDBD4A790FC604"
+				type: "checkmark"
+			}]
+			x: 13.57d
+			y: -33.5d
+		}
+		{
+			dependencies: ["0A2914E62079AE6D"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "e5685620-6c00-5f43-a966-c05f3aa7a57d"
+						"mmt_shoes/sole": "mmt_shoes/sole/block_sole"
+						"mmt_shoes/sole/block_sole_material": "block_sole/acacia_planks"
+						"mmt_shoes/sole/flat_sole_material": "flat_sole/iron"
+						"mmt_shoes/upper": "mmt_shoes/upper/starter_boots"
+						"mmt_shoes/upper/starter_boots_material": "starter_boots/leather"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_shoes"
+			}
+			id: "7C5BF1B0E6FC52C0"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "7546BA3C9B9A0F61"
+				type: "checkmark"
+			}]
+			x: 15.93d
+			y: -33.5d
+		}
+		{
+			dependencies: ["2691D35FB3C8D235"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "bc6c6227-a545-57d7-9171-b99c6f5eab74"
+						"mmt_shoes/sole": "mmt_shoes/sole/flat_sole"
+						"mmt_shoes/sole/flat_sole_material": "flat_sole/iron"
+						"mmt_shoes/upper": "mmt_shoes/upper/short_boots"
+						"mmt_shoes/upper/short_boots_material": "short_boots/leather"
+						"mmt_shoes/upper/starter_boots_material": "starter_boots/leather"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_shoes"
+			}
+			id: "69F8F96CC7FA20D9"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "754A130AE40D832D"
+				type: "checkmark"
+			}]
+			x: 22.25d
+			y: -28.7d
+		}
+		{
+			dependencies: ["69F8F96CC7FA20D9"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "baa90bea-e463-5803-8bc5-ac00eb222f15"
+						"mmt_shoes/sole": "mmt_shoes/sole/flat_sole"
+						"mmt_shoes/sole/flat_sole_material": "flat_sole/iron"
+						"mmt_shoes/upper": "mmt_shoes/upper/short_boots"
+						"mmt_shoes/upper/short_boots_material": "short_boots/leather"
+						"mmt_shoes/upper/starter_boots_material": "starter_boots/leather"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_shoes"
+			}
+			id: "168963EBE8235BEA"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "318FD501963F1E55"
+				type: "checkmark"
+			}]
+			x: 21.07d
+			y: -31.4d
+		}
+		{
+			dependencies: ["69F8F96CC7FA20D9"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "5743fb3b-55eb-505f-80bc-41f04780f070"
+						"mmt_shoes/sole": "mmt_shoes/sole/flat_sole"
+						"mmt_shoes/sole/flat_sole_material": "flat_sole/iron"
+						"mmt_shoes/upper": "mmt_shoes/upper/sports_shoes"
+						"mmt_shoes/upper/sports_shoes_material": "sports_shoes/leather"
+						"mmt_shoes/upper/starter_boots_material": "starter_boots/leather"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_shoes"
+			}
+			id: "6EF02023D042EC8E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "4E07F619FD4CA5A5"
+				type: "checkmark"
+			}]
+			x: 23.43d
+			y: -31.4d
+		}
+		{
+			dependencies: ["69F8F96CC7FA20D9"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "19d88c30-b694-570d-a3aa-8b71d78b99ae"
+						"mmt_shoes/sole": "mmt_shoes/sole/flat_sole"
+						"mmt_shoes/sole/flat_sole_material": "flat_sole/iron"
+						"mmt_shoes/upper": "mmt_shoes/upper/long_boots"
+						"mmt_shoes/upper/long_boots_material": "long_boots/leather"
+						"mmt_shoes/upper/starter_boots_material": "starter_boots/leather"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_shoes"
+			}
+			id: "2DD34D97288CAEF9"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "2EA5E2AF017F37F1"
+				type: "checkmark"
+			}]
+			x: 21.07d
+			y: -33.5d
+		}
+		{
+			dependencies: ["439778E0ACC0CD94"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "816af386-dbee-5f29-8a41-f5969e7210d5"
+						"mmt_heart_protecting_mirror/base": "mmt_heart_protecting_mirror/base/starter_base"
+						"mmt_heart_protecting_mirror/base/starter_base_material": "starter_base/iron"
+						"mmt_heart_protecting_mirror/core": "mmt_heart_protecting_mirror/core/health_core"
+						"mmt_heart_protecting_mirror/core/health_core_material": "health_core/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_heart_protecting_mirror"
+			}
+			id: "5F6422E3F41535C6"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 2.5d
+			tasks: [{
+				id: "306DBF0BFD40F1AC"
+				type: "checkmark"
+			}]
+			x: 35.5d
+			y: -24.7d
+		}
+		{
+			dependencies: ["5F6422E3F41535C6"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "6572f41a-e5ac-5552-8434-701326353ed5"
+						"mmt_heart_protecting_mirror/base": "mmt_heart_protecting_mirror/base/hard_base"
+						"mmt_heart_protecting_mirror/base/hard_base_material": "hard_base/bone"
+						"mmt_heart_protecting_mirror/base/starter_base_material": "starter_base/iron"
+						"mmt_heart_protecting_mirror/core": "mmt_heart_protecting_mirror/core/health_core"
+						"mmt_heart_protecting_mirror/core/health_core_material": "health_core/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_heart_protecting_mirror"
+			}
+			id: "0DC2D714220B09CE"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "22799D8308A276D9"
+				type: "checkmark"
+			}]
+			x: 31.75d
+			y: -28.7d
+		}
+		{
+			dependencies: ["0DC2D714220B09CE"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "ea09197a-afcb-5a07-b61a-e794f209698e"
+						"mmt_heart_protecting_mirror/base": "mmt_heart_protecting_mirror/base/hard_base"
+						"mmt_heart_protecting_mirror/base/hard_base_material": "hard_base/bone"
+						"mmt_heart_protecting_mirror/base/starter_base_material": "starter_base/iron"
+						"mmt_heart_protecting_mirror/core": "mmt_heart_protecting_mirror/core/health_core"
+						"mmt_heart_protecting_mirror/core/health_core_material": "health_core/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_heart_protecting_mirror"
+			}
+			id: "3FCAD432A639DA2E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "382752B263659AFB"
+				type: "checkmark"
+			}]
+			x: 30.57d
+			y: -31.4d
+		}
+		{
+			dependencies: ["0DC2D714220B09CE"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "cdc7a4a5-10b0-56c7-a961-3d5cc2d2ecd3"
+						"mmt_heart_protecting_mirror/base": "mmt_heart_protecting_mirror/base/soft_base"
+						"mmt_heart_protecting_mirror/base/soft_base_material": "soft_base/bone"
+						"mmt_heart_protecting_mirror/base/starter_base_material": "starter_base/iron"
+						"mmt_heart_protecting_mirror/core": "mmt_heart_protecting_mirror/core/health_core"
+						"mmt_heart_protecting_mirror/core/health_core_material": "health_core/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_heart_protecting_mirror"
+			}
+			id: "3FB16BA157C44223"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "530C5AF62F6D1E57"
+				type: "checkmark"
+			}]
+			x: 32.92d
+			y: -31.4d
+		}
+		{
+			dependencies: ["5F6422E3F41535C6"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "29a67c97-eed6-571b-b668-eda70bef7242"
+						"mmt_heart_protecting_mirror/base": "mmt_heart_protecting_mirror/base/starter_base"
+						"mmt_heart_protecting_mirror/base/starter_base_material": "starter_base/iron"
+						"mmt_heart_protecting_mirror/core": "mmt_heart_protecting_mirror/core/health_core"
+						"mmt_heart_protecting_mirror/core/health_core_material": "health_core/oak"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_heart_protecting_mirror"
+			}
+			id: "1D162022E6341F2A"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "20981737FBF3BF40"
+				type: "checkmark"
+			}]
+			x: 39.25d
+			y: -28.7d
+		}
+		{
+			dependencies: ["1D162022E6341F2A"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "bb8e2c31-5bdc-5eb1-aece-96e44894769c"
+						"mmt_heart_protecting_mirror/base": "mmt_heart_protecting_mirror/base/starter_base"
+						"mmt_heart_protecting_mirror/base/starter_base_material": "starter_base/iron"
+						"mmt_heart_protecting_mirror/core": "mmt_heart_protecting_mirror/core/health_core"
+						"mmt_heart_protecting_mirror/core/health_core_material": "health_core/oak"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_heart_protecting_mirror"
+			}
+			id: "38B298EBC77172EF"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "72420741ED0E5F31"
+				type: "checkmark"
+			}]
+			x: 39.25d
+			y: -31.4d
+		}
+		{
+			dependencies: ["439778E0ACC0CD94"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "f653faa6-4ff9-5488-af0e-bf8c26deb53c"
+						"mmt_emblem/emblem_ring": "mmt_emblem/emblem_ring/base_ring"
+						"mmt_emblem/emblem_ring/base_ring_material": "base_ring/iron"
+						"mmt_emblem/emblem_type": "mmt_emblem/emblem_type/blank_emblem"
+						"mmt_emblem/emblem_type/blank_emblem_material": "blank_emblem/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_emblem"
+			}
+			id: "2D7E51A2AF31AD4D"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 2.5d
+			tasks: [{
+				id: "2CA5FA61D1B17585"
+				type: "checkmark"
+			}]
+			x: 53.65d
+			y: -24.7d
+		}
+		{
+			dependencies: ["2D7E51A2AF31AD4D"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "b1062a25-941b-589f-9ec7-bad6a642ebe6"
+						"mmt_emblem/emblem_ring": "mmt_emblem/emblem_ring/base_ring"
+						"mmt_emblem/emblem_ring/base_ring_material": "base_ring/bone"
+						"mmt_emblem/emblem_type": "mmt_emblem/emblem_type/blank_emblem"
+						"mmt_emblem/emblem_type/blank_emblem_material": "blank_emblem/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_emblem"
+			}
+			id: "03ED6B5B86D25A6E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "2CC6ABF0BE9F927B"
+				type: "checkmark"
+			}]
+			x: 48.75d
+			y: -28.7d
+		}
+		{
+			dependencies: ["03ED6B5B86D25A6E"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "61c68d64-e7fb-550f-8ad9-cb785c0ca876"
+						"mmt_emblem/emblem_ring": "mmt_emblem/emblem_ring/base_ring"
+						"mmt_emblem/emblem_ring/base_ring_material": "base_ring/bone"
+						"mmt_emblem/emblem_type": "mmt_emblem/emblem_type/blank_emblem"
+						"mmt_emblem/emblem_type/blank_emblem_material": "blank_emblem/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_emblem"
+			}
+			id: "4E36DF433B7EBFE4"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "4179D7E912C49231"
+				type: "checkmark"
+			}]
+			x: 48.75d
+			y: -31.4d
+		}
+		{
+			dependencies: ["2D7E51A2AF31AD4D"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "a6446026-cd89-5403-99cd-7de70bf89ffb"
+						"mmt_emblem/emblem_ring": "mmt_emblem/emblem_ring/base_ring"
+						"mmt_emblem/emblem_ring/base_ring_material": "base_ring/iron"
+						"mmt_emblem/emblem_type": "mmt_emblem/emblem_type/avenger_emblem"
+						"mmt_emblem/emblem_type/avenger_emblem_material": "avenger_emblem/bone"
+						"mmt_emblem/emblem_type/blank_emblem_material": "blank_emblem/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_emblem"
+			}
+			id: "2FEBC3A5262B1975"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "26F06A4CDA8C8169"
+				type: "checkmark"
+			}]
+			x: 57.4d
+			y: -28.7d
+		}
+		{
+			dependencies: ["2FEBC3A5262B1975"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "16e64878-c26b-589a-a965-738deb68d1f0"
+						"mmt_emblem/emblem_ring": "mmt_emblem/emblem_ring/base_ring"
+						"mmt_emblem/emblem_ring/base_ring_material": "base_ring/iron"
+						"mmt_emblem/emblem_type": "mmt_emblem/emblem_type/avenger_emblem"
+						"mmt_emblem/emblem_type/avenger_emblem_material": "avenger_emblem/bone"
+						"mmt_emblem/emblem_type/blank_emblem_material": "blank_emblem/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_emblem"
+			}
+			id: "7DD494295398C5F3"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "5F263310DAC1F1A4"
+				type: "checkmark"
+			}]
+			x: 55.05d
+			y: -31.4d
+		}
+		{
+			dependencies: ["2FEBC3A5262B1975"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "2d686ca7-fbb2-5ab7-a7cf-90273b8aaf3d"
+						"mmt_emblem/emblem_ring": "mmt_emblem/emblem_ring/base_ring"
+						"mmt_emblem/emblem_ring/base_ring_material": "base_ring/iron"
+						"mmt_emblem/emblem_type": "mmt_emblem/emblem_type/sorcerer_emblem"
+						"mmt_emblem/emblem_type/blank_emblem_material": "blank_emblem/iron"
+						"mmt_emblem/emblem_type/sorcerer_emblem_material": "sorcerer_emblem/bone"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_emblem"
+			}
+			id: "0E29F41B0CFBC0D2"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "15845AFA4675F337"
+				type: "checkmark"
+			}]
+			x: 57.4d
+			y: -31.4d
+		}
+		{
+			dependencies: ["2FEBC3A5262B1975"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "225d6926-ef08-5901-b738-7e9e7e05ae90"
+						"mmt_emblem/emblem_ring": "mmt_emblem/emblem_ring/base_ring"
+						"mmt_emblem/emblem_ring/base_ring_material": "base_ring/iron"
+						"mmt_emblem/emblem_type": "mmt_emblem/emblem_type/warrior_emblem"
+						"mmt_emblem/emblem_type/blank_emblem_material": "blank_emblem/iron"
+						"mmt_emblem/emblem_type/warrior_emblem_material": "warrior_emblem/bone"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_emblem"
+			}
+			id: "64D7AAD13401AB7E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "29BFCEF134F19A15"
+				type: "checkmark"
+			}]
+			x: 59.75d
+			y: -31.4d
+		}
+		{
+			dependencies: ["2FEBC3A5262B1975"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "22faad65-d3ee-5dad-9edc-e8f76785aa1c"
+						"mmt_emblem/emblem_ring": "mmt_emblem/emblem_ring/base_ring"
+						"mmt_emblem/emblem_ring/base_ring_material": "base_ring/iron"
+						"mmt_emblem/emblem_type": "mmt_emblem/emblem_type/ranger_emblem"
+						"mmt_emblem/emblem_type/blank_emblem_material": "blank_emblem/iron"
+						"mmt_emblem/emblem_type/ranger_emblem_material": "ranger_emblem/bone"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_emblem"
+			}
+			id: "48C704FFC308A81A"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "7AD7F43296380D93"
+				type: "checkmark"
+			}]
+			x: 55.05d
+			y: -33.5d
+		}
+		{
+			dependencies: ["2FEBC3A5262B1975"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "92750809-ed3c-5be5-a7b3-f7e431dd4bfc"
+						"mmt_emblem/emblem_ring": "mmt_emblem/emblem_ring/base_ring"
+						"mmt_emblem/emblem_ring/base_ring_material": "base_ring/iron"
+						"mmt_emblem/emblem_type": "mmt_emblem/emblem_type/blank_emblem"
+						"mmt_emblem/emblem_type/blank_emblem_material": "blank_emblem/bone"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_emblem"
+			}
+			id: "79BFCE990659F97E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "32BF2AA83193CC75"
+				type: "checkmark"
+			}]
+			x: 57.4d
+			y: -33.5d
+		}
+		{
+			dependencies: ["2FEBC3A5262B1975"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "749e4837-7012-5e2f-9338-2e35b05baa05"
+						"mmt_emblem/emblem_ring": "mmt_emblem/emblem_ring/base_ring"
+						"mmt_emblem/emblem_ring/base_ring_material": "base_ring/iron"
+						"mmt_emblem/emblem_type": "mmt_emblem/emblem_type/knight_emblem"
+						"mmt_emblem/emblem_type/blank_emblem_material": "blank_emblem/iron"
+						"mmt_emblem/emblem_type/knight_emblem_material": "knight_emblem/bone"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_emblem"
+			}
+			id: "2F6B3E66505981EE"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "0C02648927D21CD9"
+				type: "checkmark"
+			}]
+			x: 59.75d
+			y: -33.5d
+		}
+		{
+			dependencies: ["439778E0ACC0CD94"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "c1519faa-e3ed-5141-939d-2fa47a559dbf"
+						"mmt_crown/crown_ring": "mmt_crown/crown_ring/starter_crown"
+						"mmt_crown/crown_ring/starter_crown_material": "starter_crown/iron"
+						"mmt_crown/top": "mmt_crown/top/gem"
+						"mmt_crown/top/gem_material": "gem/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_crown"
+			}
+			id: "59E0127E37C28DD6"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 2.5d
+			tasks: [{
+				id: "58C503313572EE7C"
+				type: "checkmark"
+			}]
+			x: 10.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["59E0127E37C28DD6"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "10efd289-c0a6-5ab1-adc9-0d29c7275895"
+						"mmt_crown/crown_ring": "mmt_crown/crown_ring/king_crown"
+						"mmt_crown/crown_ring/king_crown_material": "king_crown/bone"
+						"mmt_crown/crown_ring/starter_crown_material": "starter_crown/iron"
+						"mmt_crown/top": "mmt_crown/top/gem"
+						"mmt_crown/top/gem_material": "gem/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_crown"
+			}
+			id: "373DB4B0230573BB"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "71FBA18E86F7A473"
+				type: "checkmark"
+			}]
+			x: 6.25d
+			y: 9.0d
+		}
+		{
+			dependencies: ["373DB4B0230573BB"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "f9eeb88f-9cbe-5176-8884-3175cd9775b0"
+						"mmt_crown/crown_ring": "mmt_crown/crown_ring/king_crown"
+						"mmt_crown/crown_ring/king_crown_material": "king_crown/bone"
+						"mmt_crown/crown_ring/starter_crown_material": "starter_crown/iron"
+						"mmt_crown/top": "mmt_crown/top/gem"
+						"mmt_crown/top/gem_material": "gem/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_crown"
+			}
+			id: "4D2727E26E6B1D0E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "66CA57531DD67F6F"
+				type: "checkmark"
+			}]
+			x: 5.08d
+			y: 11.7d
+		}
+		{
+			dependencies: ["373DB4B0230573BB"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "e69be522-af53-543c-8b4b-639c13086dfc"
+						"mmt_crown/crown_ring": "mmt_crown/crown_ring/wizard_crown"
+						"mmt_crown/crown_ring/starter_crown_material": "starter_crown/iron"
+						"mmt_crown/crown_ring/wizard_crown_material": "wizard_crown/bone"
+						"mmt_crown/top": "mmt_crown/top/gem"
+						"mmt_crown/top/gem_material": "gem/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_crown"
+			}
+			id: "6974DE22C7CD87D7"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "38CF768EAB8A9524"
+				type: "checkmark"
+			}]
+			x: 7.42d
+			y: 11.7d
+		}
+		{
+			dependencies: ["59E0127E37C28DD6"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "2970c346-9b5f-55b2-92c0-7668379516a7"
+						"mmt_crown/crown_ring": "mmt_crown/crown_ring/starter_crown"
+						"mmt_crown/crown_ring/starter_crown_material": "starter_crown/iron"
+						"mmt_crown/top": "mmt_crown/top/gem"
+						"mmt_crown/top/gem_material": "gem/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_crown"
+			}
+			id: "092DDD0716C6511F"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "2C40ED2333B9EB3B"
+				type: "checkmark"
+			}]
+			x: 13.75d
+			y: 9.0d
+		}
+		{
+			dependencies: ["092DDD0716C6511F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "900c2721-92fa-5a14-84c9-7bd5a70bb4e9"
+						"mmt_crown/crown_ring": "mmt_crown/crown_ring/starter_crown"
+						"mmt_crown/crown_ring/starter_crown_material": "starter_crown/iron"
+						"mmt_crown/top": "mmt_crown/top/gem"
+						"mmt_crown/top/gem_material": "gem/amethyst"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_crown"
+			}
+			id: "18A006F18F458118"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "6EDFF48E5C3B8E3F"
+				type: "checkmark"
+			}]
+			x: 13.75d
+			y: 11.7d
+		}
+		{
+			dependencies: ["439778E0ACC0CD94"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "07e80482-17eb-5207-a811-622da3e62420"
+						"mmt_totem_of_undying/totem_core": "mmt_totem_of_undying/totem_core/base_totem_core"
+						"mmt_totem_of_undying/totem_core/base_totem_core_material": "base_totem_core/emerald"
+						"mmt_totem_of_undying/totem_shell": "mmt_totem_of_undying/totem_shell/starter_shell"
+						"mmt_totem_of_undying/totem_shell/starter_shell_material": "starter_shell/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_totem_of_undying"
+			}
+			id: "5739B18A47DD7A0C"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 2.5d
+			tasks: [{
+				id: "77BB927DAAB92E1F"
+				type: "checkmark"
+			}]
+			x: 27.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5739B18A47DD7A0C"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "d25d5b7d-6f92-5f37-89cb-1b03469ba643"
+						"mmt_totem_of_undying/totem_core": "mmt_totem_of_undying/totem_core/base_totem_core"
+						"mmt_totem_of_undying/totem_core/base_totem_core_material": "base_totem_core/amethyst"
+						"mmt_totem_of_undying/totem_shell": "mmt_totem_of_undying/totem_shell/starter_shell"
+						"mmt_totem_of_undying/totem_shell/starter_shell_material": "starter_shell/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_totem_of_undying"
+			}
+			id: "4E72820B03EDFB4D"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "422652D4C136862B"
+				type: "checkmark"
+			}]
+			x: 23.25d
+			y: 9.0d
+		}
+		{
+			dependencies: ["4E72820B03EDFB4D"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "68482382-b26b-5610-b521-145eb7a5a658"
+						"mmt_totem_of_undying/totem_core": "mmt_totem_of_undying/totem_core/base_totem_core"
+						"mmt_totem_of_undying/totem_core/base_totem_core_material": "base_totem_core/amethyst"
+						"mmt_totem_of_undying/totem_shell": "mmt_totem_of_undying/totem_shell/starter_shell"
+						"mmt_totem_of_undying/totem_shell/starter_shell_material": "starter_shell/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_totem_of_undying"
+			}
+			id: "09FD9388E32BCF5B"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "2D30EF1A2D993278"
+				type: "checkmark"
+			}]
+			x: 23.25d
+			y: 11.7d
+		}
+		{
+			dependencies: ["5739B18A47DD7A0C"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "d34f5f71-7284-5410-b897-bdeb12541f29"
+						"mmt_totem_of_undying/totem_core": "mmt_totem_of_undying/totem_core/base_totem_core"
+						"mmt_totem_of_undying/totem_core/base_totem_core_material": "base_totem_core/emerald"
+						"mmt_totem_of_undying/totem_shell": "mmt_totem_of_undying/totem_shell/base_totem_shell"
+						"mmt_totem_of_undying/totem_shell/base_totem_shell_material": "base_totem_shell/iron"
+						"mmt_totem_of_undying/totem_shell/starter_shell_material": "starter_shell/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_totem_of_undying"
+			}
+			id: "5E747AB62CCB655B"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "54B1F2272AA78DBF"
+				type: "checkmark"
+			}]
+			x: 30.75d
+			y: 9.0d
+		}
+		{
+			dependencies: ["5E747AB62CCB655B"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "5dbc0c66-3f42-57e0-89d1-3a23804f183f"
+						"mmt_totem_of_undying/totem_core": "mmt_totem_of_undying/totem_core/base_totem_core"
+						"mmt_totem_of_undying/totem_core/base_totem_core_material": "base_totem_core/emerald"
+						"mmt_totem_of_undying/totem_shell": "mmt_totem_of_undying/totem_shell/base_totem_shell"
+						"mmt_totem_of_undying/totem_shell/base_totem_shell_material": "base_totem_shell/iron"
+						"mmt_totem_of_undying/totem_shell/starter_shell_material": "starter_shell/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_totem_of_undying"
+			}
+			id: "7E455F4C7A1C0144"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "12040473B02645C1"
+				type: "checkmark"
+			}]
+			x: 30.75d
+			y: 11.7d
+		}
+		{
+			dependencies: ["439778E0ACC0CD94"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "dcb5669e-5d26-5dd7-b9e6-3682fd5740eb"
+						"mmt_amulet/envelope": "mmt_amulet/envelope/fabric_envelope"
+						"mmt_amulet/envelope/fabric_envelope_material": "fabric_envelope/leather"
+						"mmt_amulet/fill": "mmt_amulet/fill/fill_item"
+						"mmt_amulet/fill/fill_item_material": "fill_item/paper"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_amulet"
+			}
+			id: "5FAFAE913822EC8E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 2.5d
+			tasks: [{
+				id: "36A31FD13681C71D"
+				type: "checkmark"
+			}]
+			x: 44.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5FAFAE913822EC8E"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "eec1b47f-844c-520f-b3a4-42a17f01add2"
+						"mmt_amulet/dye": "mmt_amulet/dye/dye_item"
+						"mmt_amulet/dye/dye_item_material": "dye_item/dye_white"
+						"mmt_amulet/envelope": "mmt_amulet/envelope/fabric_envelope"
+						"mmt_amulet/envelope/fabric_envelope_material": "fabric_envelope/leather"
+						"mmt_amulet/fill": "mmt_amulet/fill/fill_item"
+						"mmt_amulet/fill/fill_item_material": "fill_item/paper"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_amulet"
+			}
+			id: "40E741F1CDA459B8"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "35E185CF765732A0"
+				type: "checkmark"
+			}]
+			x: 40.25d
+			y: 9.0d
+		}
+		{
+			dependencies: ["40E741F1CDA459B8"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "3b8d9271-7481-52af-93a6-a7ec3c81f165"
+						"mmt_amulet/dye": "mmt_amulet/dye/dye_item"
+						"mmt_amulet/dye/dye_item_material": "dye_item/dye_white"
+						"mmt_amulet/envelope": "mmt_amulet/envelope/fabric_envelope"
+						"mmt_amulet/envelope/fabric_envelope_material": "fabric_envelope/leather"
+						"mmt_amulet/fill": "mmt_amulet/fill/fill_item"
+						"mmt_amulet/fill/fill_item_material": "fill_item/paper"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_amulet"
+			}
+			id: "6015E9A4FC664B3C"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "3C5796CF07B9A23F"
+				type: "checkmark"
+			}]
+			x: 40.25d
+			y: 11.7d
+		}
+		{
+			dependencies: ["5FAFAE913822EC8E"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "b2fd401c-aeca-52f0-b2a8-460b6e181176"
+						"mmt_amulet/envelope": "mmt_amulet/envelope/fabric_envelope"
+						"mmt_amulet/envelope/fabric_envelope_material": "fabric_envelope/leather"
+						"mmt_amulet/fill": "mmt_amulet/fill/fill_item"
+						"mmt_amulet/fill/fill_item_material": "fill_item/paper"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_amulet"
+			}
+			id: "7E2ABC30EC5AFD34"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "52EF41EE7F22A52D"
+				type: "checkmark"
+			}]
+			x: 47.75d
+			y: 9.0d
+		}
+		{
+			dependencies: ["7E2ABC30EC5AFD34"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "ddd71488-4087-595c-8e76-85240364e71d"
+						"mmt_amulet/envelope": "mmt_amulet/envelope/fabric_envelope"
+						"mmt_amulet/envelope/fabric_envelope_material": "fabric_envelope/leather"
+						"mmt_amulet/fill": "mmt_amulet/fill/fill_item"
+						"mmt_amulet/fill/fill_item_material": "fill_item/paper"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_amulet"
+			}
+			id: "284BDE3647FD23FB"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "35F9DBD7827324FF"
+				type: "checkmark"
+			}]
+			x: 47.75d
+			y: 11.7d
+		}
+		{
+			dependencies: ["5FAFAE913822EC8E"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "03fbc88f-bb33-5bfb-b75e-ffaa5a3a4611"
+						"mmt_amulet/envelope": "mmt_amulet/envelope/fabric_envelope"
+						"mmt_amulet/envelope/fabric_envelope_material": "fabric_envelope/leather"
+						"mmt_amulet/fill": "mmt_amulet/fill/fill_item"
+						"mmt_amulet/fill/fill_item_material": "fill_item/wool"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_amulet"
+			}
+			id: "668F549F1B52DE43"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "7E01E1327A27D858"
+				type: "checkmark"
+			}]
+			x: 40.25d
+			y: 16.6d
+		}
+		{
+			dependencies: ["668F549F1B52DE43"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "03a753a2-dd6d-5ad4-893b-dcdfd3a64597"
+						"mmt_amulet/envelope": "mmt_amulet/envelope/fabric_envelope"
+						"mmt_amulet/envelope/fabric_envelope_material": "fabric_envelope/leather"
+						"mmt_amulet/fill": "mmt_amulet/fill/fill_item"
+						"mmt_amulet/fill/fill_item_material": "fill_item/wool"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_amulet"
+			}
+			id: "65EDD8F88B789204"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "06E875E331B60F5A"
+				type: "checkmark"
+			}]
+			x: 40.25d
+			y: 19.3d
+		}
+		{
+			dependencies: ["439778E0ACC0CD94"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "fc928c64-a0b7-5ac6-ae02-3ec7da62bfae"
+						"mmt_white_container/white": "mmt_white_container/white/starter_core"
+						"mmt_white_container/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_container"
+			}
+			id: "2562AD4FA6E8E1C4"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 2.5d
+			tasks: [{
+				id: "38990AE99EC919B8"
+				type: "checkmark"
+			}]
+			x: 62.15d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2562AD4FA6E8E1C4"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "a785a583-2a22-566c-a2ac-2a15aea3fb0b"
+						"mmt_white_container/cyan": "mmt_white_container/cyan/rainbow_of_cyan"
+						"mmt_white_container/cyan/rainbow_of_cyan_material": "rainbow_of_cyan/speed"
+						"mmt_white_container/white": "mmt_white_container/white/starter_core"
+						"mmt_white_container/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_container"
+			}
+			id: "3EB8421B0B4A570F"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "6DE6AF76AC89FCF3"
+				type: "checkmark"
+			}]
+			x: 58.4d
+			y: 9.0d
+		}
+		{
+			dependencies: ["3EB8421B0B4A570F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "14e77819-caf8-53ef-8d37-2d0f8a0b495c"
+						"mmt_white_container/cyan": "mmt_white_container/cyan/rainbow_of_cyan"
+						"mmt_white_container/cyan/rainbow_of_cyan_material": "rainbow_of_cyan/speed"
+						"mmt_white_container/white": "mmt_white_container/white/starter_core"
+						"mmt_white_container/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_container"
+			}
+			id: "057DBF35E533AF84"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "59BCAEA7F801582C"
+				type: "checkmark"
+			}]
+			x: 56.05d
+			y: 11.7d
+		}
+		{
+			dependencies: ["3EB8421B0B4A570F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "66b0821f-cb12-5ce2-94d7-0b21eaef0ccc"
+						"mmt_white_container/blue": "mmt_white_container/blue/rainbow_of_blue"
+						"mmt_white_container/blue/rainbow_of_blue_material": "rainbow_of_blue/speed"
+						"mmt_white_container/white": "mmt_white_container/white/starter_core"
+						"mmt_white_container/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_container"
+			}
+			id: "7F3C50CD4177D3CF"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "684F432F1E173C9A"
+				type: "checkmark"
+			}]
+			x: 58.4d
+			y: 11.7d
+		}
+		{
+			dependencies: ["3EB8421B0B4A570F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "73381d43-0022-5375-9808-590b18b760e6"
+						"mmt_white_container/orange": "mmt_white_container/orange/rainbow_of_orange"
+						"mmt_white_container/orange/rainbow_of_orange_material": "rainbow_of_orange/speed"
+						"mmt_white_container/white": "mmt_white_container/white/starter_core"
+						"mmt_white_container/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_container"
+			}
+			id: "788F712B532188F5"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "043C58AE4CF9BFE0"
+				type: "checkmark"
+			}]
+			x: 60.75d
+			y: 11.7d
+		}
+		{
+			dependencies: ["3EB8421B0B4A570F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "f8068ab4-1de3-55d0-a950-41eebc86d0ad"
+						"mmt_white_container/green": "mmt_white_container/green/rainbow_of_green"
+						"mmt_white_container/green/rainbow_of_green_material": "rainbow_of_green/speed"
+						"mmt_white_container/white": "mmt_white_container/white/starter_core"
+						"mmt_white_container/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_container"
+			}
+			id: "253AAFE7625E7A03"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "56198892CDCEF09F"
+				type: "checkmark"
+			}]
+			x: 56.05d
+			y: 13.8d
+		}
+		{
+			dependencies: ["3EB8421B0B4A570F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "0a34ad94-c427-53fe-b2f5-3e5ce66a5c5e"
+						"mmt_white_container/red": "mmt_white_container/red/rainbow_of_red"
+						"mmt_white_container/red/rainbow_of_red_material": "rainbow_of_red/speed"
+						"mmt_white_container/white": "mmt_white_container/white/starter_core"
+						"mmt_white_container/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_container"
+			}
+			id: "6C8E0194CE2BADFC"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "3F76C8C4ADBDA882"
+				type: "checkmark"
+			}]
+			x: 58.4d
+			y: 13.8d
+		}
+		{
+			dependencies: ["3EB8421B0B4A570F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "0b505402-ad17-5752-b3c5-bb6e7a3aeeb1"
+						"mmt_white_container/white": "mmt_white_container/white/starter_core"
+						"mmt_white_container/white/starter_core_material": "starter_core/iron"
+						"mmt_white_container/yellow": "mmt_white_container/yellow/rainbow_of_yellow"
+						"mmt_white_container/yellow/rainbow_of_yellow_material": "rainbow_of_yellow/speed"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_container"
+			}
+			id: "3D215F9A896561E4"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "776819F6EDF3C369"
+				type: "checkmark"
+			}]
+			x: 60.75d
+			y: 13.8d
+		}
+		{
+			dependencies: ["3EB8421B0B4A570F"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "20bf886d-31e6-5d85-ba32-92235ebcdd44"
+						"mmt_white_container/purple": "mmt_white_container/purple/rainbow_of_purple"
+						"mmt_white_container/purple/rainbow_of_purple_material": "rainbow_of_purple/speed"
+						"mmt_white_container/white": "mmt_white_container/white/starter_core"
+						"mmt_white_container/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_container"
+			}
+			id: "052FA84FB24BFE16"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "608E582E1F8A8339"
+				type: "checkmark"
+			}]
+			x: 56.05d
+			y: 15.9d
+		}
+		{
+			dependencies: ["2562AD4FA6E8E1C4"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "5cca3049-5049-559a-8044-bf2f45735bb5"
+						"mmt_white_container/white": "mmt_white_container/white/rainbow_of_white"
+						"mmt_white_container/white/rainbow_of_white_material": "rainbow_of_white/iron"
+						"mmt_white_container/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_container"
+			}
+			id: "2B1610516DEADDB3"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "670A72BF4C8DF3A7"
+				type: "checkmark"
+			}]
+			x: 67.05d
+			y: 9.0d
+		}
+		{
+			dependencies: ["2B1610516DEADDB3"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "4bec4821-2c02-5d64-9938-52a9f3b1d84a"
+						"mmt_white_container/white": "mmt_white_container/white/rainbow_of_white"
+						"mmt_white_container/white/rainbow_of_white_material": "rainbow_of_white/iron"
+						"mmt_white_container/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_container"
+			}
+			id: "7FFDA0AC9A40B229"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "21602C1B9DC75703"
+				type: "checkmark"
+			}]
+			x: 67.05d
+			y: 11.7d
+		}
+		{
+			dependencies: ["439778E0ACC0CD94"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "fed235b8-d614-5e7b-a170-eaaa27235eb5"
+						"mmt_white_scabbard/white": "mmt_white_scabbard/white/starter_core"
+						"mmt_white_scabbard/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_scabbard"
+			}
+			id: "46499A7A5C1E892A"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 2.5d
+			tasks: [{
+				id: "0AE124C956DFE421"
+				type: "checkmark"
+			}]
+			x: 17.35d
+			y: 30.2d
+		}
+		{
+			dependencies: ["46499A7A5C1E892A"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "5ead55a9-8139-5871-9ece-9071bc648848"
+						"mmt_white_scabbard/cyan": "mmt_white_scabbard/cyan/rainbow_of_cyan"
+						"mmt_white_scabbard/cyan/rainbow_of_cyan_material": "rainbow_of_cyan/minecraft_poison_attack"
+						"mmt_white_scabbard/white": "mmt_white_scabbard/white/starter_core"
+						"mmt_white_scabbard/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_scabbard"
+			}
+			id: "51501C62658DE33D"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "3F0C266A28BE3888"
+				type: "checkmark"
+			}]
+			x: 13.6d
+			y: 34.2d
+		}
+		{
+			dependencies: ["51501C62658DE33D"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "62c6f6a6-1b8e-53fc-b461-6fdfa90266e7"
+						"mmt_white_scabbard/cyan": "mmt_white_scabbard/cyan/rainbow_of_cyan"
+						"mmt_white_scabbard/cyan/rainbow_of_cyan_material": "rainbow_of_cyan/minecraft_poison_attack"
+						"mmt_white_scabbard/white": "mmt_white_scabbard/white/starter_core"
+						"mmt_white_scabbard/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_scabbard"
+			}
+			id: "5EEB1493635F73BC"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "028C57D07018351C"
+				type: "checkmark"
+			}]
+			x: 11.25d
+			y: 36.9d
+		}
+		{
+			dependencies: ["51501C62658DE33D"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "099202b6-239b-5c28-91d5-d79c65a639d3"
+						"mmt_white_scabbard/blue": "mmt_white_scabbard/blue/rainbow_of_blue"
+						"mmt_white_scabbard/blue/rainbow_of_blue_material": "rainbow_of_blue/minecraft_poison_attack"
+						"mmt_white_scabbard/white": "mmt_white_scabbard/white/starter_core"
+						"mmt_white_scabbard/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_scabbard"
+			}
+			id: "187D8F5BBACBADF7"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "51C9F9FF59794F8E"
+				type: "checkmark"
+			}]
+			x: 13.6d
+			y: 36.9d
+		}
+		{
+			dependencies: ["51501C62658DE33D"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "3afd8f24-d11b-5afc-96bf-f4ee273b603d"
+						"mmt_white_scabbard/orange": "mmt_white_scabbard/orange/rainbow_of_orange"
+						"mmt_white_scabbard/orange/rainbow_of_orange_material": "rainbow_of_orange/minecraft_poison_attack"
+						"mmt_white_scabbard/white": "mmt_white_scabbard/white/starter_core"
+						"mmt_white_scabbard/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_scabbard"
+			}
+			id: "2E24D80E50B1B0F4"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "7BA11BF79DED4C6A"
+				type: "checkmark"
+			}]
+			x: 15.95d
+			y: 36.9d
+		}
+		{
+			dependencies: ["51501C62658DE33D"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "74a87ab9-5b75-5a9b-a2a7-1d4b81b104c4"
+						"mmt_white_scabbard/green": "mmt_white_scabbard/green/rainbow_of_green"
+						"mmt_white_scabbard/green/rainbow_of_green_material": "rainbow_of_green/minecraft_poison_attack"
+						"mmt_white_scabbard/white": "mmt_white_scabbard/white/starter_core"
+						"mmt_white_scabbard/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_scabbard"
+			}
+			id: "62D3909BF37D6502"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "251B9B7EFE3F4681"
+				type: "checkmark"
+			}]
+			x: 11.25d
+			y: 39.0d
+		}
+		{
+			dependencies: ["51501C62658DE33D"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "f6bb6555-4765-514e-a7b7-0f0c7361d2df"
+						"mmt_white_scabbard/red": "mmt_white_scabbard/red/rainbow_of_red"
+						"mmt_white_scabbard/red/rainbow_of_red_material": "rainbow_of_red/minecraft_poison_attack"
+						"mmt_white_scabbard/white": "mmt_white_scabbard/white/starter_core"
+						"mmt_white_scabbard/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_scabbard"
+			}
+			id: "06E0105A4EF46291"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "434B47F5FD892CD8"
+				type: "checkmark"
+			}]
+			x: 13.6d
+			y: 39.0d
+		}
+		{
+			dependencies: ["51501C62658DE33D"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "e60318d7-2f00-5f5c-afa5-508a0da4c56f"
+						"mmt_white_scabbard/white": "mmt_white_scabbard/white/starter_core"
+						"mmt_white_scabbard/white/starter_core_material": "starter_core/iron"
+						"mmt_white_scabbard/yellow": "mmt_white_scabbard/yellow/rainbow_of_yellow"
+						"mmt_white_scabbard/yellow/rainbow_of_yellow_material": "rainbow_of_yellow/minecraft_poison_attack"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_scabbard"
+			}
+			id: "2E7350F02A027895"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "4B942709A01BB053"
+				type: "checkmark"
+			}]
+			x: 15.95d
+			y: 39.0d
+		}
+		{
+			dependencies: ["51501C62658DE33D"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "3afcb176-68ca-5f2c-a328-c623267777fd"
+						"mmt_white_scabbard/purple": "mmt_white_scabbard/purple/rainbow_of_purple"
+						"mmt_white_scabbard/purple/rainbow_of_purple_material": "rainbow_of_purple/minecraft_poison_attack"
+						"mmt_white_scabbard/white": "mmt_white_scabbard/white/starter_core"
+						"mmt_white_scabbard/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_scabbard"
+			}
+			id: "4CD7F21F532B5383"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "6D940B966E6C9126"
+				type: "checkmark"
+			}]
+			x: 11.25d
+			y: 41.1d
+		}
+		{
+			dependencies: ["46499A7A5C1E892A"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "c8b3aadb-11f4-574e-a8e8-c0f89f3add2b"
+						"mmt_white_scabbard/white": "mmt_white_scabbard/white/rainbow_of_white"
+						"mmt_white_scabbard/white/rainbow_of_white_material": "rainbow_of_white/bone"
+						"mmt_white_scabbard/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_scabbard"
+			}
+			id: "1CE41A471D5551FB"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "1B9D14F7E723411F"
+				type: "checkmark"
+			}]
+			x: 22.25d
+			y: 34.2d
+		}
+		{
+			dependencies: ["1CE41A471D5551FB"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "72c69f7d-9e3b-5263-b742-6e2583f20614"
+						"mmt_white_scabbard/white": "mmt_white_scabbard/white/rainbow_of_white"
+						"mmt_white_scabbard/white/rainbow_of_white_material": "rainbow_of_white/bone"
+						"mmt_white_scabbard/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_scabbard"
+			}
+			id: "1AC39FA116DC9F92"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "2C208460A435CBD5"
+				type: "checkmark"
+			}]
+			x: 22.25d
+			y: 36.9d
+		}
+		{
+			dependencies: ["439778E0ACC0CD94"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "04e5672c-bc3c-517d-b30c-1508fcde4720"
+						"mmt_white_quiver/white": "mmt_white_quiver/white/starter_core"
+						"mmt_white_quiver/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_quiver"
+			}
+			id: "2F1701F4FEC10C11"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 2.5d
+			tasks: [{
+				id: "70A0CD6EF37F2267"
+				type: "checkmark"
+			}]
+			x: 36.65d
+			y: 30.2d
+		}
+		{
+			dependencies: ["2F1701F4FEC10C11"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "ebcbc1aa-dbc9-5ddc-8266-6bbd836e2116"
+						"mmt_white_quiver/cyan": "mmt_white_quiver/cyan/rainbow_of_cyan"
+						"mmt_white_quiver/cyan/rainbow_of_cyan_material": "rainbow_of_cyan/minecraft_poison_attack"
+						"mmt_white_quiver/white": "mmt_white_quiver/white/starter_core"
+						"mmt_white_quiver/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_quiver"
+			}
+			id: "1EE5E61C2C7EA516"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "1A768D58374D5395"
+				type: "checkmark"
+			}]
+			x: 32.9d
+			y: 34.2d
+		}
+		{
+			dependencies: ["1EE5E61C2C7EA516"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "365695c5-3cbc-515a-b3ae-12c8d485a177"
+						"mmt_white_quiver/cyan": "mmt_white_quiver/cyan/rainbow_of_cyan"
+						"mmt_white_quiver/cyan/rainbow_of_cyan_material": "rainbow_of_cyan/minecraft_poison_attack"
+						"mmt_white_quiver/white": "mmt_white_quiver/white/starter_core"
+						"mmt_white_quiver/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_quiver"
+			}
+			id: "22C6F37A126C092D"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "6CA00F1EBB599EEF"
+				type: "checkmark"
+			}]
+			x: 30.55d
+			y: 36.9d
+		}
+		{
+			dependencies: ["1EE5E61C2C7EA516"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "7c6d0116-dbfc-58f4-8812-56e7d60fcc3b"
+						"mmt_white_quiver/blue": "mmt_white_quiver/blue/rainbow_of_blue"
+						"mmt_white_quiver/blue/rainbow_of_blue_material": "rainbow_of_blue/minecraft_poison_attack"
+						"mmt_white_quiver/white": "mmt_white_quiver/white/starter_core"
+						"mmt_white_quiver/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_quiver"
+			}
+			id: "5A6F612635B8D6F5"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "5861113E39158B1F"
+				type: "checkmark"
+			}]
+			x: 32.9d
+			y: 36.9d
+		}
+		{
+			dependencies: ["1EE5E61C2C7EA516"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "29b29be3-8989-5cab-9583-2a9e1532155c"
+						"mmt_white_quiver/orange": "mmt_white_quiver/orange/rainbow_of_orange"
+						"mmt_white_quiver/orange/rainbow_of_orange_material": "rainbow_of_orange/minecraft_poison_attack"
+						"mmt_white_quiver/white": "mmt_white_quiver/white/starter_core"
+						"mmt_white_quiver/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_quiver"
+			}
+			id: "428C7D4B71B7117A"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "60DCDBC908013675"
+				type: "checkmark"
+			}]
+			x: 35.25d
+			y: 36.9d
+		}
+		{
+			dependencies: ["1EE5E61C2C7EA516"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "86402cf4-d369-5f6d-984f-ca5a9528dfda"
+						"mmt_white_quiver/green": "mmt_white_quiver/green/rainbow_of_green"
+						"mmt_white_quiver/green/rainbow_of_green_material": "rainbow_of_green/minecraft_poison_attack"
+						"mmt_white_quiver/white": "mmt_white_quiver/white/starter_core"
+						"mmt_white_quiver/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_quiver"
+			}
+			id: "3D52E6FDBEF4EBC8"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "4A9D9A64084ABC62"
+				type: "checkmark"
+			}]
+			x: 30.55d
+			y: 39.0d
+		}
+		{
+			dependencies: ["1EE5E61C2C7EA516"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "ca1b5c93-aea0-586d-a08a-8485cb1bcc12"
+						"mmt_white_quiver/red": "mmt_white_quiver/red/rainbow_of_red"
+						"mmt_white_quiver/red/rainbow_of_red_material": "rainbow_of_red/minecraft_poison_attack"
+						"mmt_white_quiver/white": "mmt_white_quiver/white/starter_core"
+						"mmt_white_quiver/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_quiver"
+			}
+			id: "47DF8D2F2DA5595C"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "75FC2BC2BD515965"
+				type: "checkmark"
+			}]
+			x: 32.9d
+			y: 39.0d
+		}
+		{
+			dependencies: ["1EE5E61C2C7EA516"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "ac364e2f-2e43-5e6d-8224-f031a3dcbb72"
+						"mmt_white_quiver/white": "mmt_white_quiver/white/starter_core"
+						"mmt_white_quiver/white/starter_core_material": "starter_core/iron"
+						"mmt_white_quiver/yellow": "mmt_white_quiver/yellow/rainbow_of_yellow"
+						"mmt_white_quiver/yellow/rainbow_of_yellow_material": "rainbow_of_yellow/minecraft_poison_attack"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_quiver"
+			}
+			id: "5A8D15EEB3D7AABA"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "069C061155C300D2"
+				type: "checkmark"
+			}]
+			x: 35.25d
+			y: 39.0d
+		}
+		{
+			dependencies: ["1EE5E61C2C7EA516"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "1845bff8-bd9e-55b1-8eaf-f6a4fd0f12f5"
+						"mmt_white_quiver/purple": "mmt_white_quiver/purple/rainbow_of_purple"
+						"mmt_white_quiver/purple/rainbow_of_purple_material": "rainbow_of_purple/minecraft_poison_attack"
+						"mmt_white_quiver/white": "mmt_white_quiver/white/starter_core"
+						"mmt_white_quiver/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_quiver"
+			}
+			id: "3BBA8305E50EF55E"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "4FFE490452988FD2"
+				type: "checkmark"
+			}]
+			x: 30.55d
+			y: 41.1d
+		}
+		{
+			dependencies: ["2F1701F4FEC10C11"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "29164c57-a823-5e3a-9004-d4a30d335f86"
+						"mmt_white_quiver/white": "mmt_white_quiver/white/rainbow_of_white"
+						"mmt_white_quiver/white/rainbow_of_white_material": "rainbow_of_white/bone"
+						"mmt_white_quiver/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_quiver"
+			}
+			id: "130377D76FC461BF"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "2F95108B7B719946"
+				type: "checkmark"
+			}]
+			x: 41.55d
+			y: 34.2d
+		}
+		{
+			dependencies: ["130377D76FC461BF"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "583db464-197b-57a0-9bba-258ec6d7b61f"
+						"mmt_white_quiver/white": "mmt_white_quiver/white/rainbow_of_white"
+						"mmt_white_quiver/white/rainbow_of_white_material": "rainbow_of_white/bone"
+						"mmt_white_quiver/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_quiver"
+			}
+			id: "6E87F07499D56DCC"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "0BA534F76D27145C"
+				type: "checkmark"
+			}]
+			x: 41.55d
+			y: 36.9d
+		}
+		{
+			dependencies: ["439778E0ACC0CD94"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "bc87af8c-4c52-5925-b6b5-2e05e5bb8b84"
+						"mmt_white_bag/white": "mmt_white_bag/white/starter_core"
+						"mmt_white_bag/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_bag"
+			}
+			id: "7F96A3228791845A"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 2.5d
+			tasks: [{
+				id: "6023FFB2F4EE7D3A"
+				type: "checkmark"
+			}]
+			x: 55.95d
+			y: 30.2d
+		}
+		{
+			dependencies: ["7F96A3228791845A"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "61e26366-f242-51bf-b682-3537a42f6ed0"
+						"mmt_white_bag/cyan": "mmt_white_bag/cyan/rainbow_of_cyan"
+						"mmt_white_bag/cyan/rainbow_of_cyan_material": "rainbow_of_cyan/minecraft_poison_attack"
+						"mmt_white_bag/white": "mmt_white_bag/white/starter_core"
+						"mmt_white_bag/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_bag"
+			}
+			id: "612E8D83F3E608A2"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "22C48A5832CE54D8"
+				type: "checkmark"
+			}]
+			x: 52.2d
+			y: 34.2d
+		}
+		{
+			dependencies: ["612E8D83F3E608A2"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "ffb1e7e2-b41c-5161-9ac2-c4f7b36c053a"
+						"mmt_white_bag/cyan": "mmt_white_bag/cyan/rainbow_of_cyan"
+						"mmt_white_bag/cyan/rainbow_of_cyan_material": "rainbow_of_cyan/minecraft_poison_attack"
+						"mmt_white_bag/white": "mmt_white_bag/white/starter_core"
+						"mmt_white_bag/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_bag"
+			}
+			id: "4049CADF45E69ED9"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "3474411F29CD487F"
+				type: "checkmark"
+			}]
+			x: 49.85d
+			y: 36.9d
+		}
+		{
+			dependencies: ["612E8D83F3E608A2"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "4562cc0f-c513-5ab2-8697-d80b5b876496"
+						"mmt_white_bag/blue": "mmt_white_bag/blue/rainbow_of_blue"
+						"mmt_white_bag/blue/rainbow_of_blue_material": "rainbow_of_blue/minecraft_poison_attack"
+						"mmt_white_bag/white": "mmt_white_bag/white/starter_core"
+						"mmt_white_bag/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_bag"
+			}
+			id: "2EA28AAFD9E564DB"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "795B7C9F0DD34048"
+				type: "checkmark"
+			}]
+			x: 52.2d
+			y: 36.9d
+		}
+		{
+			dependencies: ["612E8D83F3E608A2"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "95dc4543-c441-5b9d-82bd-47a4ea8dc296"
+						"mmt_white_bag/orange": "mmt_white_bag/orange/rainbow_of_orange"
+						"mmt_white_bag/orange/rainbow_of_orange_material": "rainbow_of_orange/minecraft_poison_attack"
+						"mmt_white_bag/white": "mmt_white_bag/white/starter_core"
+						"mmt_white_bag/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_bag"
+			}
+			id: "7B8726FD783DE147"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "5B5314708BED1392"
+				type: "checkmark"
+			}]
+			x: 54.55d
+			y: 36.9d
+		}
+		{
+			dependencies: ["612E8D83F3E608A2"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "f8fc3484-2c92-5570-9cc9-7a11c33a7dc5"
+						"mmt_white_bag/green": "mmt_white_bag/green/rainbow_of_green"
+						"mmt_white_bag/green/rainbow_of_green_material": "rainbow_of_green/minecraft_poison_attack"
+						"mmt_white_bag/white": "mmt_white_bag/white/starter_core"
+						"mmt_white_bag/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_bag"
+			}
+			id: "4A3990CF8370E5AC"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "2C3DE574941A8D5D"
+				type: "checkmark"
+			}]
+			x: 49.85d
+			y: 39.0d
+		}
+		{
+			dependencies: ["612E8D83F3E608A2"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "77bb753c-09ef-5253-b735-35d7da32cd16"
+						"mmt_white_bag/red": "mmt_white_bag/red/rainbow_of_red"
+						"mmt_white_bag/red/rainbow_of_red_material": "rainbow_of_red/minecraft_poison_attack"
+						"mmt_white_bag/white": "mmt_white_bag/white/starter_core"
+						"mmt_white_bag/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_bag"
+			}
+			id: "6E375864D1D8D6D3"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "61C58FC861178A5E"
+				type: "checkmark"
+			}]
+			x: 52.2d
+			y: 39.0d
+		}
+		{
+			dependencies: ["612E8D83F3E608A2"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "d38be1b1-ff68-5bb8-8627-409dc4ebc1e7"
+						"mmt_white_bag/white": "mmt_white_bag/white/starter_core"
+						"mmt_white_bag/white/starter_core_material": "starter_core/iron"
+						"mmt_white_bag/yellow": "mmt_white_bag/yellow/rainbow_of_yellow"
+						"mmt_white_bag/yellow/rainbow_of_yellow_material": "rainbow_of_yellow/minecraft_poison_attack"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_bag"
+			}
+			id: "1C10A594BCC37090"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "030275C48D5E5AB9"
+				type: "checkmark"
+			}]
+			x: 54.55d
+			y: 39.0d
+		}
+		{
+			dependencies: ["612E8D83F3E608A2"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "8708eaeb-1d1b-5c80-895a-0e8907f25e82"
+						"mmt_white_bag/purple": "mmt_white_bag/purple/rainbow_of_purple"
+						"mmt_white_bag/purple/rainbow_of_purple_material": "rainbow_of_purple/minecraft_poison_attack"
+						"mmt_white_bag/white": "mmt_white_bag/white/starter_core"
+						"mmt_white_bag/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_bag"
+			}
+			id: "4D7C81A62B2FE36A"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "798E1A4F176ECB4D"
+				type: "checkmark"
+			}]
+			x: 49.85d
+			y: 41.1d
+		}
+		{
+			dependencies: ["7F96A3228791845A"]
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "1166ca91-ff26-56ba-92f4-3870e335c31d"
+						"mmt_white_bag/white": "mmt_white_bag/white/rainbow_of_white"
+						"mmt_white_bag/white/rainbow_of_white_material": "rainbow_of_white/bone"
+						"mmt_white_bag/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_bag"
+			}
+			id: "5EA156AA61DACC20"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			size: 2.0d
+			tasks: [{
+				id: "78BC83FEB58C86EE"
+				type: "checkmark"
+			}]
+			x: 60.85d
+			y: 34.2d
+		}
+		{
+			dependencies: ["5EA156AA61DACC20"]
+			hide_dependency_lines: true
+			icon: {
+				components: {
+					"minecraft:custom_data": {
+						Damage: 0
+						id: "39afa9ae-fd57-567b-9e57-065c6dac86cc"
+						"mmt_white_bag/white": "mmt_white_bag/white/rainbow_of_white"
+						"mmt_white_bag/white/rainbow_of_white_material": "rainbow_of_white/bone"
+						"mmt_white_bag/white/starter_core_material": "starter_core/iron"
+					}
+				}
+				id: "more_mod_tetra:modular_mmt_white_bag"
+			}
+			id: "1D75EDE4410CEFD7"
+			quest_enhance_disable_scroll_paging: false
+			shape: "circle"
+			size: 1.75d
+			tasks: [{
+				id: "46F16D628D131EBE"
+				type: "checkmark"
+			}]
+			x: 60.85d
+			y: 36.9d
+		}
+	]
+}

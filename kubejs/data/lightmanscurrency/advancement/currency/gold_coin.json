@@ -1,0 +1,38 @@
+{
+    "criteria":  {
+                     "gold_coin":  {
+                                       "trigger":  "minecraft:inventory_changed",
+                                       "conditions":  {
+                                                          "items":  [
+                                                                        {
+                                                                            "items":  [
+                                                                                          "createdelightcore:gold_coin"
+                                                                                      ]
+                                                                        }
+                                                                    ]
+                                                      }
+                                   }
+                 },
+    "parent":  "lightmanscurrency:currency/copper_coin",
+    "sends_telemetry_event":  true,
+    "display":  {
+                    "announce_to_chat":  true,
+                    "description":  {
+                                        "translate":  "advancements.lightmanscurrency.gold_coin.description"
+                                    },
+                    "icon":  {
+                                 "item":  "createdelightcore:gold_coin"
+                             },
+                    "show_toast":  true,
+                    "frame":  "task",
+                    "title":  {
+                                  "translate":  "advancements.lightmanscurrency.gold_coin.title"
+                              },
+                    "hidden":  false
+                },
+    "requirements":  [
+                         [
+                             "gold_coin"
+                         ]
+                     ]
+}

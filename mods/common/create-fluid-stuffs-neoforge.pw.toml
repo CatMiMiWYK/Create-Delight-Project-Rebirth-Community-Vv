@@ -1,0 +1,13 @@
+name = "Create:Fluid Stuffs [NeoForge]"
+filename = "createfluidstuffs-neoforge-1.2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "642ee6d7c911ccb3d986280cd37b37ebdfb671fe"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8053121
+project-id = 1535283
