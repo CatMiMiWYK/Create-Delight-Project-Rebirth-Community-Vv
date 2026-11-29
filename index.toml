@@ -29761,11 +29761,6 @@ hash = "55d819167766285b22147acee169bcb6dcd5003d6ba914da27cfaeae1f6fb0ce"
 metafile = true
 
 [[files]]
-file = "mods/common/create-big-cannons.pw.toml"
-hash = "24cc72c9037db177defabdbc212c1fef5477aa16d60524e30b3e28c4384a451e"
-metafile = true
-
-[[files]]
 file = "mods/common/create-bigger-storage-neofork.pw.toml"
 hash = "2e3ed3810e2e50ece5c1c43212649bc9ff791a020dbdf73c869450fb0f5880fe"
 metafile = true
@@ -29803,11 +29798,6 @@ metafile = true
 [[files]]
 file = "mods/common/create-deepfried.pw.toml"
 hash = "c4b1c64a9f48db90d37274d93e49c166c9f15950f8fbdff5396bf285b409d9a2"
-metafile = true
-
-[[files]]
-file = "mods/common/create-delight-core.pw.toml"
-hash = "e978ae1f393557956d795d515b15866dfdca26618eec08f4e6a21258729ed986"
 metafile = true
 
 [[files]]
@@ -29878,11 +29868,6 @@ metafile = true
 [[files]]
 file = "mods/common/create-metallurgy.pw.toml"
 hash = "858b90ff3cf78e80725b89f2eeb852843cc38911f5e5eb135268939fcb1ba04a"
-metafile = true
-
-[[files]]
-file = "mods/common/create-mobile-packages.pw.toml"
-hash = "a6497f3c9eff4f979b247551b2cca456b055493459ce8521e8b38e24b5bc3a22"
 metafile = true
 
 [[files]]
@@ -30876,11 +30861,6 @@ hash = "72f7b065f56bf290b15843bda1334115f602c5467b16ea6ee414f0cfc0a32eb8"
 metafile = true
 
 [[files]]
-file = "mods/common/ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.pw.toml"
-hash = "fb00f52bc83d094114467f3ad3a62ce9fad6ab603c457e9f3f01058165609b42"
-metafile = true
-
-[[files]]
 file = "mods/common/runiclib.pw.toml"
 hash = "50247b958259e240e9892ce22158f651f7b569c8ea51f345532451f07db810eb"
 metafile = true
@@ -31006,11 +30986,6 @@ hash = "a8e56886e359cbfc2d60953d3ebbc1ad79c73947822bd42a9968babe4680d7a7"
 metafile = true
 
 [[files]]
-file = "mods/common/spawn-mod.pw.toml"
-hash = "baccac358640c1b0bd196eb578186c71b56fa60da75e195fdb77105393fcd800"
-metafile = true
-
-[[files]]
 file = "mods/common/spice-of-life-lime-pie-edition.pw.toml"
 hash = "78ef7149cc7c55db14bd6a86139b200efc16b8394638d18a9a7b239b4d91290e"
 metafile = true
@@ -31038,11 +31013,6 @@ metafile = true
 [[files]]
 file = "mods/common/supplementaries.pw.toml"
 hash = "0f529c439ef17c3c846e840dc216b261c2f7611e7ebd7aded0bb1f9d1fd3e269"
-metafile = true
-
-[[files]]
-file = "mods/common/teallib.pw.toml"
-hash = "6c029f0f37d58bc8b83b6ee7fd3ca251d1d98303483f15a0dcc3df9c2fe7726c"
 metafile = true
 
 [[files]]
