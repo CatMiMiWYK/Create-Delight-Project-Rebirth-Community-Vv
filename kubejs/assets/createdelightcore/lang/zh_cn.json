@@ -246,5 +246,6 @@
   "item.createdelightcore.andesite_structure_component": "安山结构组件",
   "item.createdelightcore.silverfish_meat": "蠹虫肉",
   "message.createdelight.chained_casing": "按住§6Alt§r可启动§2连锁装壳",
-  "message.createdelight.chained_uncasing": "额外按住§6Alt§r可启动§2连锁拆壳"
+  "message.createdelight.chained_uncasing": "额外按住§6Alt§r可启动§2连锁拆壳",
+  "message.createdelight.pipe": "管道的接口至少需要保留两个"
 }

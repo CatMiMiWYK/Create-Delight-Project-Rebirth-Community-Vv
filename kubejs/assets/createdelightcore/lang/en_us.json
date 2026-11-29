@@ -238,5 +238,6 @@
   "createdelightcore.ponder.using_big_centrifuge.text_6": "等待一段时间后, 产出铁粉及其副产物",
   "message.createdelight.logIn": "§aWelcome back, %s!",
   "message.createdelight.chained_casing": "Hold §6Alt§r to chain-apply casings",
-  "message.createdelight.chained_uncasing": "Hold §6Alt§r too to chain-remove casings"
+  "message.createdelight.chained_uncasing": "Hold §6Alt§r too to chain-remove casings",
+  "message.createdelight.pipe": "A pipe must keep at least two open connections"
 }
