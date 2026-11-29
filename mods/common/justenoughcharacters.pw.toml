@@ -3,11 +3,7 @@ filename = "jecharacters-1.21.1-neoforge-4.5.30.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "1fcdebfe66b3477c1826948b7458a01bcf3d8930"
-mode = "metadata:modrinth"
-
-[update]
-[update.modrinth]
-mod-id = "I7k4B65h"
-version = "iNnJuUnx"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/jecharacters-1.21.1-neoforge-4.5.30.jar"
+hash-format = "sha256"
+hash = "1b8e41c97fe4bc3b569475c2adb1351a38547e25bfda322a6ab80e44efd992e1"
+mode = "url"

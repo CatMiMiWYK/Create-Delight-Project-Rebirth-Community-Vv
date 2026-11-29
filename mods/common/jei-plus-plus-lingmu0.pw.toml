@@ -3,11 +3,7 @@ filename = "jei_plus_plus-1.1.0-1.21.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "3be4b95f04424d9162cf11c4b3b582cc6f7a806d"
-mode = "metadata:modrinth"
-
-[update]
-[update.modrinth]
-mod-id = "rWvilYPW"
-version = "YFVi5Lls"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/jei_plus_plus-1.1.0-1.21.1.jar"
+hash-format = "sha256"
+hash = "45bfb4cdcfcc4f751ab9552ef3be9c878288a1edeb970fc6f193515b33df462d"
+mode = "url"

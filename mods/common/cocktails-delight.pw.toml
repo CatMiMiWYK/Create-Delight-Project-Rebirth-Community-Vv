@@ -3,11 +3,7 @@ filename = "Cocktails-Delight-1.21.1-NeoForge-1.1.12.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "82dac0277825f7224cd3f74fbad266766aac9249"
-mode = "metadata:modrinth"
-
-[update]
-[update.modrinth]
-mod-id = "hzcliQdE"
-version = "u5R5x47E"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/Cocktails-Delight-1.21.1-NeoForge-1.1.12.jar"
+hash-format = "sha256"
+hash = "8694aa56fc1cd41e768e3653d5aca26bccbe7078ad8bd369b595942f989e2061"
+mode = "url"

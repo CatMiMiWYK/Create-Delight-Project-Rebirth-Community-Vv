@@ -3,11 +3,7 @@ filename = "skinlayers3d-neoforge-1.11.4-mc1.21.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "d4864fac231ff3d360e08a82f06553c3f76de8a6"
-mode = "metadata:modrinth"
-
-[update]
-[update.modrinth]
-mod-id = "zV5r3pPn"
-version = "GJTnQGfe"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/skinlayers3d-neoforge-1.11.4-mc1.21.1.jar"
+hash-format = "sha256"
+hash = "0b6594418245efbe4ae2cf7fde133878d56a4c41eff06e231ba7e1a233e0b615"
+mode = "url"

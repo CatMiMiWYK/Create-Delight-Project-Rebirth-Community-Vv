@@ -3,11 +3,7 @@ filename = "coffee_delight-1.4.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "3a4bd8b50e71bc6818ebe73185c456f30aeac059"
-mode = "metadata:modrinth"
-
-[update]
-[update.modrinth]
-mod-id = "jn1HiMrY"
-version = "JalveSgT"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/coffee_delight-1.4.1.jar"
+hash-format = "sha256"
+hash = "86ff8637d157a723f4d790e2478fa50f87a2e7b7c4b4ed6a64fb3d69a0219082"
+mode = "url"

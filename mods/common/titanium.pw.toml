@@ -3,11 +3,7 @@ filename = "titanium-1.21-4.0.52.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "b46f625333c9c570eed9962a355f37687d39e731"
-mode = "metadata:modrinth"
-
-[update]
-[update.modrinth]
-mod-id = "1Ro7m06l"
-version = "ZrffET42"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/titanium-1.21-4.0.52.jar"
+hash-format = "sha256"
+hash = "404beac4211b11172cabb2bb0ff5cad28c10d1d6f4ebff79aeb2888a981c3a41"
+mode = "url"

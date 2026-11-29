@@ -3,11 +3,7 @@ filename = "ApothicAttributes-1.21.1-2.11.0.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "e8106e6af82ad4bb5265c5a4740328e34339b81d"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 8502288
-project-id = 898963
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/ApothicAttributes-1.21.1-2.11.0.jar"
+hash-format = "sha256"
+hash = "091ec4317de6593a2dbb85d930434952a91345351fcaabeb12cc835969086b14"
+mode = "url"

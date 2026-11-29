@@ -3,11 +3,7 @@ filename = "culturaldelights-1.21.1-0.18.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "0be069977520f620e9ff771399430e79b51c3640"
-mode = "metadata:modrinth"
-
-[update]
-[update.modrinth]
-mod-id = "YttyNOFA"
-version = "jL5hP1qm"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/culturaldelights-1.21.1-0.18.1.jar"
+hash-format = "sha256"
+hash = "705ecb585d6cb67755cc55fd9531493c3ff884dca0bdd6fb10c256ec11b6db72"
+mode = "url"

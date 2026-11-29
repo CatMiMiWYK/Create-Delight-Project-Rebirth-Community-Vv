@@ -3,11 +3,7 @@ filename = "0Pack2Reload-NeoForge-1.21.1-1.0.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "9654ef43899b5f1e18defdd1eaffc5062e48f39b"
-mode = "metadata:modrinth"
-
-[update]
-[update.modrinth]
-mod-id = "2hl2n0xu"
-version = "EK7eZaba"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/0Pack2Reload-NeoForge-1.21.1-1.0.1.jar"
+hash-format = "sha256"
+hash = "a0c5e1558db5c5bab7547cfe68f75b84ddaad3abcbe7b6a0eb72238e61ff610d"
+mode = "url"

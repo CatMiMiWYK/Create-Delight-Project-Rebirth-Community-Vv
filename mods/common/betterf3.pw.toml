@@ -3,11 +3,7 @@ filename = "BetterF3-11.0.3-NeoForge-1.21.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "8fa17df26d3650416bc124be7a264bc1566a3b26"
-mode = "metadata:modrinth"
-
-[update]
-[update.modrinth]
-mod-id = "8shC1gFX"
-version = "maXNB1dn"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/BetterF3-11.0.3-NeoForge-1.21.1.jar"
+hash-format = "sha256"
+hash = "1a97b6ca5c81b3b18d653f403929908e3b48bb1bdb6e8bd8559f89cf0294dc26"
+mode = "url"

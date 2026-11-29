@@ -3,11 +3,7 @@ filename = "integrated_cataclysm-1.0.6+1.21.1-neoforge.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "d9490abb8c6c66c61eabd836ffb016d385fd2b75"
-mode = "metadata:modrinth"
-
-[update]
-[update.modrinth]
-mod-id = "ONbfwGTw"
-version = "rpOm77o6"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/integrated_cataclysm-1.0.6+1.21.1-neoforge.jar"
+hash-format = "sha256"
+hash = "18b71fc9f2cc2541e1f63dcd5862519fc433c6d7270f397e7afd4e08c56c1f1c"
+mode = "url"

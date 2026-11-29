@@ -3,11 +3,7 @@ filename = "pineapple_delight-1.1.4-1.21.1-neoforge.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "24253d3d85daa925d2d3aaeea4aeb7cc9f39d3e7"
-mode = "metadata:modrinth"
-
-[update]
-[update.modrinth]
-mod-id = "8wXnuOvg"
-version = "XW0ePPxE"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/pineapple_delight-1.1.4-1.21.1-neoforge.jar"
+hash-format = "sha256"
+hash = "f78a220541620668c2502338f22c7f09fc4631146785e3950554c27eb255549c"
+mode = "url"

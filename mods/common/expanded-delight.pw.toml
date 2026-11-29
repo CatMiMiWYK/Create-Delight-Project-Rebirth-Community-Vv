@@ -3,11 +3,7 @@ filename = "expandeddelight-0.1.4.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "cf26fe18c3a9deec525fe0f0e7c2d3b9f4e9f484"
-mode = "metadata:modrinth"
-
-[update]
-[update.modrinth]
-mod-id = "e9V6wFcR"
-version = "RTRYPIJp"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/expandeddelight-0.1.4.jar"
+hash-format = "sha256"
+hash = "35e9f833432a7a7d25c24e85289a6f58e2cbe2e1cf43b9c0cfef7d5752d04394"
+mode = "url"

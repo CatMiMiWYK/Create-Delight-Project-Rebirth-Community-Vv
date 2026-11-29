@@ -3,11 +3,7 @@ filename = "exposure-neoforge-1.21.1-1.9.19.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "181d328a0328523fa99dd310937c40d917e91029"
-mode = "metadata:modrinth"
-
-[update]
-[update.modrinth]
-mod-id = "hB899VmG"
-version = "iBvaR6AK"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/exposure-neoforge-1.21.1-1.9.19.jar"
+hash-format = "sha256"
+hash = "c3579a314f77a9368c8312a1ace1dc8d510590869f7589b8ab3df24c42adca2f"
+mode = "url"

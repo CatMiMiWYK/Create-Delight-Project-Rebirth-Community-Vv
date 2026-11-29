@@ -3,11 +3,7 @@ filename = "better_modlist-21.1.5.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "f562b7e1a05deb3b8bb8e1bd7958fc1dbd99b626"
-mode = "metadata:modrinth"
-
-[update]
-[update.modrinth]
-mod-id = "sbpqhzIG"
-version = "QRL2q28j"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/better_modlist-21.1.5.jar"
+hash-format = "sha256"
+hash = "3fbb4149b2a819ee796d0fe3f7fc216bb98c3a85f928cc0d7f108ad3643e2594"
+mode = "url"

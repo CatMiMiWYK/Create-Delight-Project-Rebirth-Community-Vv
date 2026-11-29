@@ -3,11 +3,7 @@ filename = "functionalstorage-1.21.1-1.5.7.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "19ed7ed8edfddf26c5fc29fe66084b2c3b313981"
-mode = "metadata:modrinth"
-
-[update]
-[update.modrinth]
-mod-id = "cO40ZIg3"
-version = "FWnouoF2"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/functionalstorage-1.21.1-1.5.7.jar"
+hash-format = "sha256"
+hash = "407fef5c4869cc81341a03dd80dfd6c128e048c965e215eda4a9cfce4c360910"
+mode = "url"

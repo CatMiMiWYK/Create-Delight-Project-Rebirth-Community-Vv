@@ -3,11 +3,7 @@ filename = "IMBlocker-5.6.2.1-neoforge+1.20.6-1.21.8.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "259f0c47808ae0d9476733e9f51e8dcf12210e72"
-mode = "metadata:modrinth"
-
-[update]
-[update.modrinth]
-mod-id = "WMDesFsZ"
-version = "BKOiydts"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/IMBlocker-5.6.2.1-neoforge+1.20.6-1.21.8.jar"
+hash-format = "sha256"
+hash = "e41dc09209a527b839e79080b9103e138aafc850ae81c8274c306e639e9c623a"
+mode = "url"

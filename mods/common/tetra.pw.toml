@@ -3,7 +3,7 @@ filename = "tetra-1.21.1-7.0.0.jar"
 side = "both"
 
 [download]
-url = "https://logistics.aisaveworld.tech/d/share/maven/tetra-1.21.1-7.0.0.jar"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/tetra-1.21.1-7.0.0.jar"
 hash-format = "sha256"
-hash = "585f3583aaf972874e45ac7c042ff8d00fe6af64d3959fc6e4ec8f054f5ee90c"
+hash = "7ad6a2ac7dde61c19a378df2bac4f1ebe692effefb6fdcd351c0e594988a7d6a"
 mode = "url"

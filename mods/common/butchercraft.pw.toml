@@ -3,11 +3,7 @@ filename = "butchercraft-2.6.3.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "26bdda1c67b859d835bdf542e2708df9b243ad99"
-mode = "metadata:modrinth"
-
-[update]
-[update.modrinth]
-mod-id = "MT2Xm0ih"
-version = "ltfnxobU"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/butchercraft-2.6.3.jar"
+hash-format = "sha256"
+hash = "e5cf4f8673c376741e2531b9c44a715288cb06b094e56db80bd51218c7385b94"
+mode = "url"

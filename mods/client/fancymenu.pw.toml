@@ -3,11 +3,7 @@ filename = "fancymenu_neoforge_3.10.0_MC_1.21.1.jar"
 side = "client"
 
 [download]
-hash-format = "sha1"
-hash = "28e99ab7458e3782d29e6e85120a3d9de3c2f93c"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 8752297
-project-id = 367706
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/fancymenu_neoforge_3.10.0_MC_1.21.1.jar"
+hash-format = "sha256"
+hash = "a89df9c340ddf9d1873f1af914fa2bd71673bba87e7a357439588eebab6b74b9"
+mode = "url"

@@ -3,11 +3,7 @@ filename = "ae2cs-1.21.1-1.2.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "affe0184797cb4dc18eb31ef68ace9a98bfebb06"
-mode = "metadata:modrinth"
-
-[update]
-[update.modrinth]
-mod-id = "uJ9afomy"
-version = "taIhgdOA"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/ae2cs-1.21.1-1.2.1.jar"
+hash-format = "sha256"
+hash = "fb0d921c68d43e3ff76c9da16b6e3b8ba4944849064fd42aeb27e0f9ed099dde"
+mode = "url"
