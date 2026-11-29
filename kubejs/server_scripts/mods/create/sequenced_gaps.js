@@ -2,7 +2,10 @@
 //   Bakeries/recipe.js、Collectors Reap/recipes.js、Fruits Delight/recipes.js、
 //   Youkai's Homecoming/recipe.js、Farmer Delight/assembly_line.js
 // 1.21.1 适配：
-//   - 命名空间 createdelight → createdelightcore；forge: 标签保留（1.21.1 仍有该命名空间）
+//   - 命名空间 createdelight → createdelightcore
+//   - forge: 标签统一换成 c:（#forge:cream→c:creams、#forge:cheese→c:cheese、
+//     #forge:fruits/strawberry→c:foods/strawberry、#forge:crops/rice→c:crops/rice）；
+//     1.21.1 里 forge: 只剩少数模组为兼容附带的别名，不能当公共标签用
 //   - 牛奶流体标签只有 c:milk，改用 neoforge:tag；熟牛肉用 c:beef/cooked
 //   - adzuki_beans_seed 在目标不存在，替换为 neapolitan:adzuki_beans
 //   - #alexscaves:sweet_berries → #alexscavesup:sweet_berries
@@ -59,7 +62,7 @@ ServerEvents.recipes((event) => {
       'bakeries:croissant',
       [{ id: 'bakeries:dirty_choco_croissant' }],
       [
-        ['create:deploying', '#forge:cream'],
+        ['create:deploying', '#c:creams'],
         ['create:deploying', 'ratatouille:cocoa_powder'],
       ],
       1
@@ -115,7 +118,7 @@ ServerEvents.recipes((event) => {
       [{ id: 'bakeries:mould_basque_cake_paste' }],
       [
         ['create:filling', fluid('createdelightcore:cake_batter', 500)],
-        ['create:deploying', '#forge:cheese'],
+        ['create:deploying', '#c:cheese'],
       ],
       1
     );
@@ -128,7 +131,7 @@ ServerEvents.recipes((event) => {
       'minecraft:bowl',
       [{ id: 'collectorsreap:tropical_shaved_ice' }],
       [
-        ['create:deploying', '#forge:fruits/strawberry'],
+        ['create:deploying', '#c:foods/strawberry'],
         ['create:deploying', 'collectorsreap:pink_dragon_fruit'],
         ['create:deploying', 'youkaishomecoming:ice_cube'],
         ['create:filling', fluidTag('c:milk', 250)],
@@ -159,7 +162,7 @@ ServerEvents.recipes((event) => {
       'minecraft:glass_bottle',
       [{ id: 'youkaishomecoming:shaved_ice_over_rice' }],
       [
-        ['create:deploying', '#forge:crops/rice'],
+        ['create:deploying', '#c:crops/rice'],
         ['create:deploying', 'neapolitan:adzuki_beans'],
         ['create:deploying', 'farmersdelight:cod_roll'],
         ['create:deploying', 'youkaishomecoming:ice_cube'],
