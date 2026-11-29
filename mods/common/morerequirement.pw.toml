@@ -3,7 +3,7 @@ filename = "morerequirement-1.21-1.21.1-1.2.2.jar"
 side = "both"
 
 [download]
-url = "https://logistics.aisaveworld.tech/d/share/maven/morerequirement-1.21-1.21.1-1.2.2.jar"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/morerequirement-1.21-1.21.1-1.2.2.jar"
 hash-format = "sha256"
 hash = "3e9b3881dcad14552cc701bb3dd956a072d399a1bba4c81543315ac0195a0ff7"
 mode = "url"

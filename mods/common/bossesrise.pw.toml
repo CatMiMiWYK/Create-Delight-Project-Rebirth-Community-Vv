@@ -3,11 +3,7 @@ filename = "block_factorys_bosses-2.1.2-neo-1.21.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "249a5f2ba43fd341d4a2831691c154d92aa5a12d"
-mode = "metadata:modrinth"
-
-[update]
-[update.modrinth]
-mod-id = "q2bV1Tm1"
-version = "lE9PF6Wp"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/block_factorys_bosses-2.1.2-neo-1.21.1.jar"
+hash-format = "sha256"
+hash = "9e230bd509e7aeb3af4c08125db0340734c0179d83483649a16e45c0ea085e8c"
+mode = "url"

@@ -3,11 +3,7 @@ filename = "ecologics-1.21.1-2.3.8.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "da1cf8a442385b98246120485192cea595c39695"
-mode = "metadata:modrinth"
-
-[update]
-[update.modrinth]
-mod-id = "NCKpPR0Z"
-version = "62SFTuDx"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/ecologics-1.21.1-2.3.8.jar"
+hash-format = "sha256"
+hash = "84e72cd06e100bc73c7d2a812657068478628e8d6ea9e7fa135c1a93ee034c9c"
+mode = "url"

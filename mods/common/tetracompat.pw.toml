@@ -3,7 +3,7 @@ filename = "tetracompat-1.21-1.21.1-1.0.0.jar"
 side = "both"
 
 [download]
-url = "https://logistics.aisaveworld.tech/d/share/maven/tetracompat-1.21-1.21.1-1.0.0.jar"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/tetracompat-1.21-1.21.1-1.0.0.jar"
 hash-format = "sha256"
-hash = "8a035408d85123a99923e7772c954a03ae34c2fa2bfba3f73955fa582f228513"
+hash = "95c7751cad647866182df84c6155a22bcfe74603d1dbede0db2a481c3731b345"
 mode = "url"

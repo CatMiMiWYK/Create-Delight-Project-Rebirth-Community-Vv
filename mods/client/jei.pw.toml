@@ -3,11 +3,7 @@ filename = "jei-1.21.1-neoforge-19.70.0.469.jar"
 side = "client"
 
 [download]
-hash-format = "sha1"
-hash = "363f10ce1d8918381a125cc1e8d800caf1bcb40e"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 8929207
-project-id = 238222
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/jei-1.21.1-neoforge-19.70.0.469.jar"
+hash-format = "sha256"
+hash = "9ab82d9bdbc8d9a08b80bc2023e1d886f6335b92f937d3afac878c9ea995dc33"
+mode = "url"

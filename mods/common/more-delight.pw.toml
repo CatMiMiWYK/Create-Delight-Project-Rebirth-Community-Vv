@@ -3,11 +3,7 @@ filename = "moredelight-26.05.20a-1.21-neoforge.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "53ba48fc2dc3d96f0bc24cc0f85586ff8d740942"
-mode = "metadata:modrinth"
-
-[update]
-[update.modrinth]
-mod-id = "znHQQtuU"
-version = "DpW4EgJo"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/moredelight-26.05.20a-1.21-neoforge.jar"
+hash-format = "sha256"
+hash = "7b261107157f8fc3273bf75707dbf4b32e3f7d4c1ca116f4bad8b45984ccd83a"
+mode = "url"

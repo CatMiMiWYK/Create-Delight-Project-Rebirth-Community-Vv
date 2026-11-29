@@ -3,11 +3,7 @@ filename = "delightfulcreators-1.2.1.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "c9e15a764327fe199c05783197c19ddbd7b439d8"
-mode = "metadata:modrinth"
-
-[update]
-[update.modrinth]
-mod-id = "jmJ87gsb"
-version = "xde79BbO"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/delightfulcreators-1.2.1.jar"
+hash-format = "sha256"
+hash = "a639782d829bac212567b0bb07bbcc3f2d98f2a3d1e37d87111bcfccf1765aa8"
+mode = "url"

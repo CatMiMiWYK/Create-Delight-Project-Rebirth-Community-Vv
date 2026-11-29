@@ -1,15 +1,10 @@
 name = "Farmer's Delight"
 filename = "FarmersDelight-1.21.1-1.3.4.jar"
 side = "both"
-
 pin = true
 
 [download]
-hash-format = "sha1"
-hash = "49dd75aafc3581c7e1bbd4a3a2808811a2fbe051"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 8083481
-project-id = 398521
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/FarmersDelight-1.21.1-1.3.4.jar"
+hash-format = "sha256"
+hash = "6f5ab76f013784376381ca1eb9d1357ecab43667d62f936425bc50724fe57803"
+mode = "url"

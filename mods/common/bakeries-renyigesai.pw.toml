@@ -3,11 +3,7 @@ filename = "bakeries-1.21.1-NeoForge-1.0.5.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "86356f7495db5160a5aa858e90a003386b84335b"
-mode = "metadata:modrinth"
-
-[update]
-[update.modrinth]
-mod-id = "ZugnklTp"
-version = "5nomzI3M"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/bakeries-1.21.1-NeoForge-1.0.5.jar"
+hash-format = "sha256"
+hash = "eb04d09e982e4c4eba24b5dd5a277b6b452ff2fc0308a92fca70646784a50ed2"
+mode = "url"

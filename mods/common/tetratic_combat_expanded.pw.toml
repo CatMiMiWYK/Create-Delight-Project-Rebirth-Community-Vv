@@ -3,7 +3,7 @@ filename = "tetratic_combat_expanded-1.21-1.21.1-2.8.3.jar"
 side = "both"
 
 [download]
-url = "https://logistics.aisaveworld.tech/d/share/maven/tetratic_combat_expanded-1.21-1.21.1-2.8.3.jar"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/tetratic_combat_expanded-1.21-1.21.1-2.8.3.jar"
 hash-format = "sha256"
 hash = "7af34170d5ebbd3e7aab8bc1bc591f3c1778879910ad8580e9032314e4501d79"
 mode = "url"

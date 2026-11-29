@@ -3,11 +3,7 @@ filename = "ldlib2-neoforge-1.21.1-2.2.45-all.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "a26acbb03a1e640a9acf6c10abdb0774b86d6e9a"
-mode = "metadata:curseforge"
-
-[update]
-[update.curseforge]
-file-id = 8866144
-project-id = 626676
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/ldlib2-neoforge-1.21.1-2.2.45-all.jar"
+hash-format = "sha256"
+hash = "b19314a7c043fdd3b721536175257c3ee67ee19423939f06b215d20914d921f4"
+mode = "url"

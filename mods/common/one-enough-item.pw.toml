@@ -3,11 +3,7 @@ filename = "oneenoughitem-neoforge-1.21.1-1.0.8.jar"
 side = "both"
 
 [download]
-hash-format = "sha1"
-hash = "c1acb64060602f5a9c7397224832d1ef75f9146b"
-mode = "metadata:modrinth"
-
-[update]
-[update.modrinth]
-mod-id = "7pCNymxz"
-version = "1gXNmHrU"
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/oneenoughitem-neoforge-1.21.1-1.0.8.jar"
+hash-format = "sha256"
+hash = "f2bd5eeeefb7155f95d686a055d0c713da540c3ce6d2fd09fe18caea4f686583"
+mode = "url"
