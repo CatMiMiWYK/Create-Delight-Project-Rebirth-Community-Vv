@@ -11,8 +11,9 @@
 
 ## 硬性规则
 
-- 不提交 `mods/*.jar`、下载的资源包/光影 zip、NeoForge libraries、存档、日志或运行缓存。
+- 不提交 `mods/*.jar`、下载的资源包/光影 zip、NeoForge libraries、存档、日志或运行缓存；例外是 `packwiz-files/mods` 下按 CDR 模式托管、供 `url` 描述引用的无平台元数据 jar。
 - 模组描述放在 `mods/common/*.pw.toml` 与 `mods/client/*.pw.toml`；`mods/*.pw.toml` 根目录不再使用。
+- `packwiz-files/dlc1` 存放 `.disabled` 可选模组，不生成描述、不参与索引。
 - 修改后运行 `devtool.bat refresh` 或 `packwiz refresh` 重建 `index.toml`。
 - `pack/` 是分发模板（PCL 配置、图标、启动脚本），不要把它当作运行实例。
 - `docs/`、`scripts/`、`.agents/`、`.github/` 属于仓库工具链，不参与 packwiz 分发。
