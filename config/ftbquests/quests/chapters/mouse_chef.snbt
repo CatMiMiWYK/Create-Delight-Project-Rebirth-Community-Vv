@@ -3687,7 +3687,13 @@
 			size: 2.0d
 			tasks: [{
 				id: "2192C80624D7EB91"
-				item: { count: 1, id: "vintagedelight:vinegar_bottle" }
+				item: {
+					count: 1
+					id: "northeast_china_delight:vinegar"
+					tag: {
+						Damage: 0
+					}
+				}
 				type: "item"
 			}]
 			x: -9.0d

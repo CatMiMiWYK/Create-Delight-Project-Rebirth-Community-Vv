@@ -343,7 +343,7 @@
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
 				id: "78F7C7EDF77F3858"
-				item: { count: 1, id: "vintagedelight:ghost_pepper" }
+				item: { count: 1, id: "northeast_china_delight:red_chili" }
 				type: "item"
 			}]
 			x: -75.5d
