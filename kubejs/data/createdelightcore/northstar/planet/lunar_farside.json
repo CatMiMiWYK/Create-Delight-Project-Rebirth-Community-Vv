@@ -11,5 +11,6 @@
   },
   "required_science": 1.0,
   "rotation_period_days": -27.322,
+  "science_weight_exp": 1.0,
   "texture": "northstar:solar_system/earth/moon"
 }
