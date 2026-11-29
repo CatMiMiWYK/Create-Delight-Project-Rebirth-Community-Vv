@@ -73,9 +73,12 @@ function remove_recipes_type(event, types) {
  * @returns {object}
  */
 function fluid_tag_ingredient(tag, amount, nbt) {
+  // 1.21.1 NeoForge 的流体原料用 neoforge:tag / neoforge:single，
+  // 1.20.1 的 fluid_tag 已经不认（写成老格式配方会被静默丢弃）。
+  // 参考包里的 forge:xxx 标签在本包要换成 c:xxx，调用处自行传对命名空间。
   const ingredient = {
-    type: 'fluid_tag',
-    fluid_tag: String(tag).replace(/^#/, ''),
+    type: 'neoforge:tag',
+    tag: String(tag).replace(/^#/, ''),
     amount: Number(amount || 1000) | 0,
   };
 
@@ -84,6 +87,21 @@ function fluid_tag_ingredient(tag, amount, nbt) {
   }
 
   return ingredient;
+}
+
+/**
+ * 单个流体（非标签）的原料 JSON。
+ *
+ * @param {string} fluid
+ * @param {number} amount
+ * @returns {object}
+ */
+function fluidStack(fluid, amount) {
+  return {
+    type: 'neoforge:single',
+    fluid: String(fluid).replace(/^#/, ''),
+    amount: Number(amount || 1000) | 0,
+  };
 }
 
 // ---------------------------------------------------------------------------
