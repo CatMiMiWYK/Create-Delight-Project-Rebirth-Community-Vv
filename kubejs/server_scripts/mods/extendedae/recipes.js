@@ -79,8 +79,10 @@ if (global.hasAllMods(['ae2', 'extendedae', 'northstar'])) {
     const { kubejs } = event.recipes;
     const id = (path) => `createdelightcore:ae2/extendedae/northstar/${path}`;
 
-    event.remove({ id: 'extendedae:assembler/ex_pattern_provider' });
-    event.remove({ id: 'extendedae:ex_pattern_provider_upgrade' });
+    remove_recipes_id(event, [
+      'extendedae:assembler/ex_pattern_provider',
+      'extendedae:ex_pattern_provider_upgrade',
+    ]);
 
     kubejs
       .shaped('extendedae:ex_pattern_provider', ['ABA', 'CAC', 'DAD'], {
@@ -106,8 +108,10 @@ if (global.hasAllMods(['ae2', 'extendedae', 'createutilities'])) {
   ServerEvents.recipes((event) => {
     const { kubejs } = event.recipes;
 
-    event.remove({ id: 'extendedae:assembler/wireless_connector' });
-    event.remove({ id: 'extendedae:assembler/wireless_hub' });
+    remove_recipes_id(event, [
+      'extendedae:assembler/wireless_connector',
+      'extendedae:assembler/wireless_hub',
+    ]);
 
     kubejs
       .shaped('extendedae:wireless_connect', ['ABA', 'CDC', 'ABA'], {

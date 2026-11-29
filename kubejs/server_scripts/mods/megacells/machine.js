@@ -8,9 +8,12 @@ if (global.hasAllMods(['ae2', 'create', 'megacells'])) {
     const incompleteDecompressionModule = 'createdelightcore:incomplete_decompression_module';
     const incompleteMegaEnergyCell = 'createdelightcore:incomplete_mega_energy_cell';
 
-    event.remove({ id: 'ae2:network/blocks/spatial_anchor' });
-    event.remove({ id: 'megacells:crafting/decompression_module' });
-    event.remove({ id: 'megacells:network/cell_dock' });
+    // AE2 自己也在重写空间锚，配方可能已被前面的脚本处理掉；走带存在判断的包装避免 STRICT 报错
+    remove_recipes_id(event, [
+      'ae2:network/blocks/spatial_anchor',
+      'megacells:crafting/decompression_module',
+      'megacells:network/cell_dock',
+    ]);
 
     create
       .mechanical_crafting('ae2:spatial_anchor', ['AABAA', 'ACGEA', 'BDFDB', 'AEGCA', 'AABAA'], {

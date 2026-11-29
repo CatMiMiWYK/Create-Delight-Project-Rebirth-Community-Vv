@@ -5,8 +5,10 @@ if (global.hasAllMods(['ae2', 'create', 'createmetallurgy'])) {
     const incompleteEntropyManipulator = 'createdelightcore:incomplete_entropy_manipulator';
     const incompleteChargedStaff = 'createdelightcore:incomplete_charged_staff';
 
-    event.remove({ id: 'ae2:tools/misctools_entropy_manipulator' });
-    event.remove({ id: 'ae2:tools/misctools_charged_staff' });
+    remove_recipes_id(event, [
+      'ae2:tools/misctools_entropy_manipulator',
+      'ae2:tools/misctools_charged_staff',
+    ]);
 
     create
       .sequenced_assembly('ae2:entropy_manipulator', '#c:rods/iron', [

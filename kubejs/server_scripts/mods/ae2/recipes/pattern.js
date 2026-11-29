@@ -5,7 +5,8 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
     const cellHousingHead = 'createdelightcore:cell_housing_curving_head';
     const incompleteBlankPattern = 'createdelightcore:incomplete_blank_pattern';
 
-    event.remove({ id: 'ae2:network/crafting/patterns_blank' });
+    // 该配方可能已被更早的整体移除吃掉，走存在判断避免 STRICT 报错
+    remove_recipes_id(event, ['ae2:network/crafting/patterns_blank']);
 
     create
       .sequenced_assembly('4x ae2:blank_pattern', '#c:plates/iron', [
@@ -55,7 +56,7 @@ if (global.hasAllMods(['ae2', 'extendedae', 'create', 'vintageimprovements'])) {
     const id = (path) => `createdelightcore:ae2/extendedae/pattern/${path}`;
     const incompletePatternModifier = 'createdelightcore:incomplete_pattern_modifier';
 
-    event.remove({ id: 'extendedae:pattern_modifier' });
+    remove_recipes_id(event, ['extendedae:pattern_modifier']);
 
     create
       .sequenced_assembly('extendedae:pattern_modifier', 'ae2:blank_pattern', [

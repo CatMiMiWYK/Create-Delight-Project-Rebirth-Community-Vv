@@ -13,8 +13,10 @@ if (global.hasAllMods(['ae2', 'create', 'vintageimprovements'])) {
         .id(id(`filling/${path}`));
     }
 
-    event.remove({ id: 'create:milling/compat/ae2/sky_stone_block' });
-    event.remove({ id: 'create:mixing/compat/ae2/fluix_crystal' });
+    remove_recipes_id(event, [
+      'create:milling/compat/ae2/sky_stone_block',
+      'create:mixing/compat/ae2/fluix_crystal',
+    ]);
 
     create
       .crushing('ae2:singularity', 'create:crushing_wheel')
