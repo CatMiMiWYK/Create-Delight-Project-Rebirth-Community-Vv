@@ -2,9 +2,13 @@
 // 1.21.1 适配：
 //   - createdelight: -> createdelightcore:
 //   - #forge:cobblestone -> #c:cobblestone，#forge:slimeballs -> #c:slime_balls
-//   - cosmopolitan 未安装：4 条 molasses 压榨配方与对应移除项不写入
+//   - cosmopolitan 本包已安装，补回糖蜜相关条目
+//   - 参考包 3 条 `create.compacting(Fluid.of("cosmopolitan:molasses"), ...)` 未移植：
+//     Create 的 compacting 结果只接受物品（jar 内 schema 实证，流体只能出现在 ingredients），
+//     流体产物会被静默丢弃，属于参考包里的无效配方；糖蜜改由加压配方产出
+//   - create_new_age 未安装：晶洞催生与附魔金苹果的 energising 步骤已移除
 //   - make_growing_cluster 由参考包 AE2/processor&cellcasing.js 内联到此（原为跨文件函数）
-//   - vintageimprovements.pressurizing / createmetallurgy.casting_in_basin 在 1.21.1 存在，签名不变
+//   - vintageimprovements.pressurizing / createmetallurgy.casting_in_basin 在 1.21.1 存在
 ServerEvents.recipes((e) => {
   const { vintageimprovements, create, createmetallurgy } = e.recipes;
 
@@ -28,6 +32,9 @@ ServerEvents.recipes((e) => {
   };
 
   remove_recipes_output(e, ['minecraft:enchanted_golden_apple']);
+
+  // 糖蜜不再直接煮成糖（cosmopolitan 1.21.1 仍有该配方）
+  remove_recipes_id(e, ['cosmopolitan:farmersdelight/sugar_from_molasses_bottle']);
 
   vintageimprovements
     .pressurizing('minecraft:glowstone_dust', 'minecraft:glow_berries')
@@ -108,6 +115,19 @@ ServerEvents.recipes((e) => {
       'minecraft:stick',
     ])
     .id('createdelightcore:vacuumizing/blaze_rod');
+
+  // 基础糖浆 + 水加压出糖蜜（参考包用 secondaryFluidOutput，这里按 jar 内 schema 写原始 JSON）
+  e.custom({
+    type: 'vintageimprovements:pressurizing',
+    ingredients: [
+      { type: 'neoforge:single', fluid: 'createdelightcore:base_syrup', amount: 500 },
+      { type: 'neoforge:single', fluid: 'minecraft:water', amount: 500 },
+    ],
+    results: [],
+    secondary_fluid_output: { id: 'cosmopolitan:molasses', amount: 1000 },
+    processing_time: 100,
+    heat_requirement: 'heated',
+  }).id('createdelightcore:pressurizing/melted_sugar');
 
   e.replaceInput({ id: 'minecraft:sticky_piston' }, 'minecraft:slime_ball', '#c:slime_balls');
 });
