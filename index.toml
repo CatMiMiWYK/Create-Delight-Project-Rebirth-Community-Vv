@@ -28265,6 +28265,22 @@ file = "kubejs/server_scripts/mods/farmersdelight/tags.js"
 hash = "30cd897f6218908789d1955269dbb59fe30492900bdd2cee20b5fdcb6d7b5b93"
 
 [[files]]
+file = "kubejs/server_scripts/mods/farmersrespite/coffee.js"
+hash = "b85c0909cc72a83fbc21953d159596aedeb370f2307675342a29e77e48a5d568"
+
+[[files]]
+file = "kubejs/server_scripts/mods/farmersrespite/compat.js"
+hash = "0e8d1200871ec04e724c285d4ced86c67305470589beb06d305c0a962cb688c6"
+
+[[files]]
+file = "kubejs/server_scripts/mods/farmersrespite/milk_tea.js"
+hash = "e6d1e4d629691d2e699c16cf7b4830f38206c73e2fec66dbe3eaf9034169fa9a"
+
+[[files]]
+file = "kubejs/server_scripts/mods/farmersrespite/tea.js"
+hash = "0dd3bc40d222cc367788f48405d1a2394cbf2d9dd635bab94930afe7ea23425d"
+
+[[files]]
 file = "kubejs/server_scripts/mods/feywild/biome_tags.js"
 hash = "570bf46911d88f77869012de7db554a472e194787582546ee11664626c857b24"
 
@@ -28766,11 +28782,15 @@ hash = "8182cffd360fe8713b9f7487488709b0760e43ffafc0bd22e2cda0c3c8bc6d14"
 
 [[files]]
 file = "kubejs/server_scripts/util/recipes.js"
-hash = "e5b7943d4753e9f1d88d5ab71129bf0879aa14ade270f153e94e0315bf6d9048"
+hash = "aab1b1e5961865ccb95b3ecaa961a6e08710aeb9cdaae61f9814f6e168beff2a"
+
+[[files]]
+file = "kubejs/server_scripts/util/respite.js"
+hash = "2c4f77b87b71ed4b1d6e4cd4b6b91db8121810bfb99cc19f283e69ca7902ff0a"
 
 [[files]]
 file = "kubejs/startup_scripts/00_port_core.js"
-hash = "8d483cb381fc5bc00ade4ccc03ebc293693644ddbf8b5c8195442a5c24aa6a10"
+hash = "6b18c784366b7da1e3c0745c67f88231fa5d4e41858fd1bd76c092f3baa56da6"
 
 [[files]]
 file = "kubejs/startup_scripts/01_java_classes.js"
