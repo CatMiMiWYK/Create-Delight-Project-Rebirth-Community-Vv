@@ -40,8 +40,7 @@
   "difficulty.createdelight.tier.3": "Dangerous",
   "difficulty.createdelight.tier.4": "Severe",
   "difficulty.createdelight.tier.5": "Lethal",
-  "difficulty.createdelight.tier.6": "Doomed"
-,
+  "difficulty.createdelight.tier.6": "Doomed",
   "createdelightcore.ponder.tag.ae2_machine_non_cost_channel": "不消耗频道的物件",
   "createdelightcore.ponder.tag.ae2_machine_non_cost_channel.description": "它们处于频道中不会消耗频道",
   "createdelightcore.ponder.tag.ae2": "应用能源2",
@@ -237,5 +236,7 @@
   "createdelightcore.ponder.using_big_centrifuge.text_4": "输入你要离心的材料(这里用污浊铁粉做示范)",
   "createdelightcore.ponder.using_big_centrifuge.text_5": "输入污浊铁粉",
   "createdelightcore.ponder.using_big_centrifuge.text_6": "等待一段时间后, 产出铁粉及其副产物",
-  "message.createdelight.logIn": "§aWelcome back, %s!"
+  "message.createdelight.logIn": "§aWelcome back, %s!",
+  "message.createdelight.chained_casing": "Hold §6Alt§r to chain-apply casings",
+  "message.createdelight.chained_uncasing": "Hold §6Alt§r too to chain-remove casings"
 }

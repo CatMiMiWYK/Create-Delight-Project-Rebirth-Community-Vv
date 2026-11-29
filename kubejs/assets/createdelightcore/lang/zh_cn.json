@@ -41,8 +41,7 @@
   "difficulty.createdelight.tier.3": "危险",
   "difficulty.createdelight.tier.4": "严峻",
   "difficulty.createdelight.tier.5": "致命",
-  "difficulty.createdelight.tier.6": "绝境"
-,
+  "difficulty.createdelight.tier.6": "绝境",
   "createdelightcore.ponder.tag.ae2_machine_non_cost_channel": "不消耗频道的物件",
   "createdelightcore.ponder.tag.ae2_machine_non_cost_channel.description": "它们处于频道中不会消耗频道",
   "createdelightcore.ponder.tag.ae2": "应用能源2",
@@ -245,5 +244,7 @@
   "item.createdelightcore.kinetic_transmission_component": "传动组件",
   "item.createdelightcore.logic_component": "逻辑组件",
   "item.createdelightcore.andesite_structure_component": "安山结构组件",
-  "item.createdelightcore.silverfish_meat": "蠹虫肉"
+  "item.createdelightcore.silverfish_meat": "蠹虫肉",
+  "message.createdelight.chained_casing": "按住§6Alt§r可启动§2连锁装壳",
+  "message.createdelight.chained_uncasing": "额外按住§6Alt§r可启动§2连锁拆壳"
 }

@@ -27,6 +27,11 @@ cdLoadClass('$ModularItem', 'se.mickelus.tetra.items.modular.ModularItem')
 
 // Create
 cdLoadClass('$PackageItem', 'com.simibubi.create.content.logistics.box.PackageItem')
+// 传送带 / 传动杆连锁套拆壳（Custom/encase.js）
+cdLoadClass('$BeltBlock', 'com.simibubi.create.content.kinetics.belt.BeltBlock')
+cdLoadClass('$BeltBlockEntity', 'com.simibubi.create.content.kinetics.belt.BeltBlockEntity')
+cdLoadClass('$BeltCasingType', 'com.simibubi.create.content.kinetics.belt.BeltBlockEntity$CasingType')
+cdLoadClass('$ShaftBlock', 'com.simibubi.create.content.kinetics.simpleRelays.ShaftBlock')
 
 // Quality Food（1.21.1 中 QualityConfig 已改为 ServerConfig/ClientConfig）
 cdLoadClass('$QualityUtils', 'de.cadentem.quality_food.util.QualityUtils')
