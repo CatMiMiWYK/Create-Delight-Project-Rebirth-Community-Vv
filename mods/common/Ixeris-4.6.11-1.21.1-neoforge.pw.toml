@@ -1,0 +1,9 @@
+name = "Ixeris-4.6.11-1.21.1-neoforge"
+filename = "Ixeris-4.6.11-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/Ixeris-4.6.11-1.21.1-neoforge.jar"
+hash-format = "sha256"
+hash = "145c11cb7b0801a8111aea6eb645b8c1b36b1a44ca1d6f6df2bf1db37d082aa9"
+mode = "url"

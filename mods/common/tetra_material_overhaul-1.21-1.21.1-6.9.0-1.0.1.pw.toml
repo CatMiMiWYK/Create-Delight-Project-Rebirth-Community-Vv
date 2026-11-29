@@ -1,0 +1,9 @@
+name = "tetra_material_overhaul-1.21-1.21.1-6.9.0-1.0.1"
+filename = "tetra_material_overhaul-1.21-1.21.1-6.9.0-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/tetra_material_overhaul-1.21-1.21.1-6.9.0-1.0.1.jar"
+hash-format = "sha256"
+hash = "c3cb554c557417cb11f1a9e0fe5aebb52c765f1eed169a6d23cb5196b240ad5a"
+mode = "url"

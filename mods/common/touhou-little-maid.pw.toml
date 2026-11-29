@@ -1,0 +1,9 @@
+name = "Touhou Little Maid"
+filename = "touhoulittlemaid-1.5.3-neoforge+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8061/852/touhoulittlemaid-1.5.3-neoforge%2bmc1.21.1.jar"
+hash-format = "sha1"
+hash = "f96507810deaa2ffd8c3bd86a79d6ccbd56ca32e"
+mode = "url"

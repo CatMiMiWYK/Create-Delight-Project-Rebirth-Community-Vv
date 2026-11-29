@@ -1,0 +1,9 @@
+name = "ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge"
+filename = "ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar"
+hash-format = "sha256"
+hash = "cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24"
+mode = "url"

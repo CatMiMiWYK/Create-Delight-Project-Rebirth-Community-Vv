@@ -25,6 +25,8 @@
 !/.packwizignore
 !/pack/
 !/pack/**
+!/packwiz-files/
+!/packwiz-files/**
 !/pack.toml
 !/index.toml
 !/modpack.toml

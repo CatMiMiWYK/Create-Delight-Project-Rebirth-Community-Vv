@@ -1,0 +1,9 @@
+name = "tetra_over_honing-1.21-1.21.1-6.9.0-1.0.1-fix"
+filename = "tetra_over_honing-1.21-1.21.1-6.9.0-1.0.1-fix.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/tetra_over_honing-1.21-1.21.1-6.9.0-1.0.1-fix.jar"
+hash-format = "sha256"
+hash = "2fd3b33e1a023c0423f2fcefe27b6f4389227d3ac0b72346ee8fa1c0355cc1d1"
+mode = "url"

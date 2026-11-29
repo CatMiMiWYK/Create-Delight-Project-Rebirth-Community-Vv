@@ -1,0 +1,9 @@
+name = "copycats-3.0.11-mc.1.21.1-neoforge"
+filename = "copycats-3.0.11-mc.1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/copycats-3.0.11-mc.1.21.1-neoforge.jar"
+hash-format = "sha256"
+hash = "eab9c71e0cc133c38f1063fc9c892599207240a1f0559ce1e3ecddc4ad7aa759"
+mode = "url"

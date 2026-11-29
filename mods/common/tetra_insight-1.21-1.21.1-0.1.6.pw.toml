@@ -1,0 +1,9 @@
+name = "tetra_insight-1.21-1.21.1-0.1.6"
+filename = "tetra_insight-1.21-1.21.1-0.1.6.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/tetra_insight-1.21-1.21.1-0.1.6.jar"
+hash-format = "sha256"
+hash = "c7449e15650c13e98f5a53fb24505d1025874db3483dd595f89908d539be6a8f"
+mode = "url"

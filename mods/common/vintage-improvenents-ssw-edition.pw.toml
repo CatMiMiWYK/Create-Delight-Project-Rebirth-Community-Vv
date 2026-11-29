@@ -1,0 +1,13 @@
+name = "Vintage Improvenents - SSW Edition"
+filename = "vintageimprovements-1.21.1-0.0.0.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c3b4146c766ca7d096bc0a8b3278688c1dcd582b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8941692
+project-id = 1255448

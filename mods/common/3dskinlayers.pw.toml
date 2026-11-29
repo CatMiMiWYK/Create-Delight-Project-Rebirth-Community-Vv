@@ -1,0 +1,13 @@
+name = "3D Skin Layers"
+filename = "skinlayers3d-neoforge-1.11.4-mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d4864fac231ff3d360e08a82f06553c3f76de8a6"
+mode = "metadata:modrinth"
+
+[update]
+[update.modrinth]
+mod-id = "zV5r3pPn"
+version = "GJTnQGfe"

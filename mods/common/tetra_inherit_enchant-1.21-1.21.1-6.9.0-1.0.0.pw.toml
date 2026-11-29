@@ -1,0 +1,9 @@
+name = "tetra_inherit_enchant-1.21-1.21.1-6.9.0-1.0.0"
+filename = "tetra_inherit_enchant-1.21-1.21.1-6.9.0-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/tetra_inherit_enchant-1.21-1.21.1-6.9.0-1.0.0.jar"
+hash-format = "sha256"
+hash = "a9907f7a5fb575b3da65250ed7bae62cb0bf29a7580b881cd28846961026c18b"
+mode = "url"

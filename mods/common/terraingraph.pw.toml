@@ -1,0 +1,13 @@
+name = "TerrainGraph"
+filename = "terraingraph-1.21.1-neoforge-0.1.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a566cd3766117bbd65007b8ff3870f76dbb162b6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9044779
+project-id = 1723735

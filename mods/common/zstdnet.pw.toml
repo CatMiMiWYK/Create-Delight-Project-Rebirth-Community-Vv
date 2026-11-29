@@ -1,0 +1,13 @@
+name = "ZSTDNET"
+filename = "zstdnet-1.21.1-neoforge-1.5.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "aa0c4f644655af8fe7cc9562f3875715627e24c6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9044611
+project-id = 1506928

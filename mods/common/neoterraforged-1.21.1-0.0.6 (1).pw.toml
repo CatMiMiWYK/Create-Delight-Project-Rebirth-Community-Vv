@@ -1,0 +1,9 @@
+name = "neoterraforged-1.21.1-0.0.6 (1)"
+filename = "neoterraforged-1.21.1-0.0.6 (1).jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/neoterraforged-1.21.1-0.0.6%20%281%29.jar"
+hash-format = "sha256"
+hash = "e609e2cd9f4f1931b4a3c0433815e2c54796bf34b92a1384f97035cb7fdaac46"
+mode = "url"

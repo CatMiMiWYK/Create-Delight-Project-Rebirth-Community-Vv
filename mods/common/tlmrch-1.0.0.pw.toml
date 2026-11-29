@@ -1,0 +1,9 @@
+name = "tlmrch-1.0.0"
+filename = "tlmrch-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/tlmrch-1.0.0.jar"
+hash-format = "sha256"
+hash = "f8d2c4a59ecba826c89659d1857a1adcbf749964bb4239ce7b5cd87478101f25"
+mode = "url"

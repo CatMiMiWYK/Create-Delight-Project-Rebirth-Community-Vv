@@ -1,0 +1,9 @@
+name = "geotetraarmor-1.21-1.21.1-6.9.0-1.0.4-fix"
+filename = "geotetraarmor-1.21-1.21.1-6.9.0-1.0.4-fix.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/geotetraarmor-1.21-1.21.1-6.9.0-1.0.4-fix.jar"
+hash-format = "sha256"
+hash = "8d4c0d4985ecaabd750aacef09cc0ed64c26be5a1b8bb55838fd04e82f3c5332"
+mode = "url"

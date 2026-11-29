@@ -1,0 +1,9 @@
+name = "tetra_addition-1.21-1.21.1-6.9.0-1.1"
+filename = "tetra_addition-1.21-1.21.1-6.9.0-1.1.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/tetra_addition-1.21-1.21.1-6.9.0-1.1.jar"
+hash-format = "sha256"
+hash = "4aa229451980a5f5fee709202a67722d2e260aeb7f44450417364b0a9ef693eb"
+mode = "url"

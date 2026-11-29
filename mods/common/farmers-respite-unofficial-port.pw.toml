@@ -1,0 +1,13 @@
+name = "Farmer's Respite Unofficial Port"
+filename = "farmersrespite-1.21.1-3.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9da31eaa6ac8fcfae8d4d53323aa04ad11f054b0"
+mode = "metadata:modrinth"
+
+[update]
+[update.modrinth]
+mod-id = "AioQLjKj"
+version = "aChm7DAW"

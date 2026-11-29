@@ -1,0 +1,9 @@
+name = "Create: Tweaked Controllers"
+filename = "create_tweaked_controllers-1.21.1-1.2.7.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7958/165/create_tweaked_controllers-1.21.1-1.2.7.jar"
+hash-format = "sha1"
+hash = "6358da213d0eff982c3431a8d004a3e912f7957a"
+mode = "url"

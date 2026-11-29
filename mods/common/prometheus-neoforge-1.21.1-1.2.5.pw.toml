@@ -1,0 +1,9 @@
+name = "prometheus-neoforge-1.21.1-1.2.5"
+filename = "prometheus-neoforge-1.21.1-1.2.5.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/prometheus-neoforge-1.21.1-1.2.5.jar"
+hash-format = "sha256"
+hash = "59268e009c6649c0cadc4ef9f9256f8aca9fc03e221576739b896d07c053b280"
+mode = "url"

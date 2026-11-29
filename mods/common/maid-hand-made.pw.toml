@@ -1,0 +1,13 @@
+name = "Maid：Hand Made"
+filename = "maid_hand_made-1.0.4-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d69bfd257642e2b175f4741e5dcbe1987b96363c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9368517
+project-id = 1740702

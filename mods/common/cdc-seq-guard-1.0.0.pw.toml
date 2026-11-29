@@ -1,0 +1,9 @@
+name = "cdc-seq-guard-1.0.0"
+filename = "cdc-seq-guard-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/cdc-seq-guard-1.0.0.jar"
+hash-format = "sha256"
+hash = "0ce251512776ee3b549928b9afb02b912e5fa34a69a12b69dfef0aafe39a7ee1"
+mode = "url"

@@ -1,0 +1,9 @@
+name = "DangoMusic-1.7.2+1.21.1-neoforge"
+filename = "DangoMusic-1.7.2+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/DangoMusic-1.7.2%2B1.21.1-neoforge.jar"
+hash-format = "sha256"
+hash = "950eba6802f762f4b64dce0350889029d910e29867c027a45b7440c5c59b38a6"
+mode = "url"

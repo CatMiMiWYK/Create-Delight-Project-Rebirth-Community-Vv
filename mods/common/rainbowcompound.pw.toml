@@ -1,0 +1,9 @@
+name = "Create: Rainbow Compound"
+filename = "rainbowcompound-1.21.1-1.3.5.d.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8411/143/rainbowcompound-1.21.1-1.3.5.d.jar"
+hash-format = "sha1"
+hash = "30efbe36609943c7a5d926710a2f4fcaf91ecb1d"
+mode = "url"

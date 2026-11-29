@@ -1,0 +1,9 @@
+name = "[Let's Do] HerbalBrews"
+filename = "letsdo-herbalbrews-neoforge-1.1.4.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8918/21/letsdo-herbalbrews-neoforge-1.1.4.jar"
+hash-format = "sha1"
+hash = "22cddc92a7bca8d9816de608355a8329566e44cb"
+mode = "url"

@@ -19,6 +19,7 @@ mods/**/*.jar.disabled
 # Repository maintenance files.
 docs
 pack
+packwiz-files
 scripts
 .agents
 .github

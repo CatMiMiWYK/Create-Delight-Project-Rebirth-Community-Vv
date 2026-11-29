@@ -1,0 +1,9 @@
+name = "Bountiful Fares"
+filename = "bountifulfares-neoforge-1.21.1-3.0.13.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8916/141/bountifulfares-neoforge-1.21.1-3.0.13.jar"
+hash-format = "sha1"
+hash = "56cb8a97cb067cd7ef9c47c3f00b652a9281b0a9"
+mode = "url"

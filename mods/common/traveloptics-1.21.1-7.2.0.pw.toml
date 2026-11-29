@@ -1,0 +1,9 @@
+name = "traveloptics-1.21.1-7.2.0"
+filename = "traveloptics-1.21.1-7.2.0.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/traveloptics-1.21.1-7.2.0.jar"
+hash-format = "sha256"
+hash = "607608bc66e912dbab8c45c46b887f9aedaf312e2858c915f7a64ad070d4b0df"
+mode = "url"

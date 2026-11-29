@@ -1,0 +1,9 @@
+name = "MaidUseHandCrank"
+filename = "MaidUseHandCrank_1.6.2-neoforge_21.1.219-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8226/845/MaidUseHandCrank_1.6.2-neoforge_21.1.219-1.21.1.jar"
+hash-format = "sha1"
+hash = "b6105222645e2946bb93186d133e8e03baa61e88"
+mode = "url"

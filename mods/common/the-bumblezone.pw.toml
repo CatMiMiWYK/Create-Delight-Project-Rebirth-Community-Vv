@@ -1,0 +1,9 @@
+name = "The Bumblezone - NeoForge/Forge"
+filename = "the_bumblezone-7.17.3+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9339/264/the_bumblezone-7.17.3%2b1.21.1-neoforge.jar"
+hash-format = "sha1"
+hash = "7d79d1c61a1c90ee622773bfe4b2311c29519783"
+mode = "url"

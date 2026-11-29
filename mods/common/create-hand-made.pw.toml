@@ -1,0 +1,13 @@
+name = "Create: Hand Made"
+filename = "create_hand_made-0.7.0-beta.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "70edb6fb4fd512eeb2ad35d250bc5f869fbd9233"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9701606
+project-id = 1712724

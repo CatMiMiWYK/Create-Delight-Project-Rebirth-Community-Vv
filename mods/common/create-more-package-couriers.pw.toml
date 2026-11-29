@@ -1,0 +1,9 @@
+name = "Create More: Package Couriers"
+filename = "cmpackagecouriers-neoforge-2.3.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9358/758/cmpackagecouriers-neoforge-2.3.1.jar"
+hash-format = "sha1"
+hash = "a4629f9222bd4222d63388de62a46679896078a1"
+mode = "url"

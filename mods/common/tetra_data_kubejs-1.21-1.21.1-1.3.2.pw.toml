@@ -1,0 +1,9 @@
+name = "tetra_data_kubejs-1.21-1.21.1-1.3.2"
+filename = "tetra_data_kubejs-1.21-1.21.1-1.3.2.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/tetra_data_kubejs-1.21-1.21.1-1.3.2.jar"
+hash-format = "sha256"
+hash = "194342f3929ae898eda18275de5335541e30287239f3f57b3b1abe2cd857cf16"
+mode = "url"

@@ -1,0 +1,9 @@
+name = "Spawn"
+filename = "spawn-4.0.8-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8881/73/spawn-4.0.8-1.21.1.jar"
+hash-format = "sha1"
+hash = "3af0c476f36a3888f4686c181036a0a179a8b7b5"
+mode = "url"

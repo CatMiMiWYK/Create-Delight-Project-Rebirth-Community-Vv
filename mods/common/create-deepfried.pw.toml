@@ -1,0 +1,9 @@
+name = "Create: Deepfried"
+filename = "create_deepfried+1.21.1-0.1.4.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/9223/990/create_deepfried%2b1.21.1-0.1.4.jar"
+hash-format = "sha1"
+hash = "323ce4549d31fcd8aec1f409b0132305776c968e"
+mode = "url"

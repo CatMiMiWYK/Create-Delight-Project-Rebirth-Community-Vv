@@ -1,0 +1,9 @@
+name = "I18nUpdateMod"
+filename = "I18nUpdateMod-3.7.0-all.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/7173/159/I18nUpdateMod-3.7.0-all.jar"
+hash-format = "sha1"
+hash = "d9c217b569345ae30a5271baa5e9482080c2e41d"
+mode = "url"

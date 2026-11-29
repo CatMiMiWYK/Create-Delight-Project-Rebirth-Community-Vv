@@ -1,0 +1,13 @@
+name = "Sequenced Pattern Provider"
+filename = "sequenced_pattern_provider-1.21.1-0.3.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ef22bf810029aeaab6780c4095f7848de27c218e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8971288
+project-id = 1607551

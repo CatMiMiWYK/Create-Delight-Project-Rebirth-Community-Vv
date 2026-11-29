@@ -1,0 +1,13 @@
+name = "One Enough Item"
+filename = "oneenoughitem-neoforge-1.21.1-1.0.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c1acb64060602f5a9c7397224832d1ef75f9146b"
+mode = "metadata:modrinth"
+
+[update]
+[update.modrinth]
+mod-id = "7pCNymxz"
+version = "1gXNmHrU"

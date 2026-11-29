@@ -1,0 +1,9 @@
+name = "terrain-selector-1.21.1-1.0.0"
+filename = "terrain-selector-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/terrain-selector-1.21.1-1.0.0.jar"
+hash-format = "sha256"
+hash = "71d95e9bb6db17a37bb41b25987e7fe33fc8760380ee568a035ef91ed92f071b"
+mode = "url"

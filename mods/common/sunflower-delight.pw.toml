@@ -1,0 +1,9 @@
+name = "Sunflower Delight"
+filename = "sunflowerdelight-1.21.1-1.0.1n.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/8746/148/sunflowerdelight-1.21.1-1.0.1n.jar"
+hash-format = "sha1"
+hash = "c2e26a5c19db6da6c418e4ec2f8774e9642f972f"
+mode = "url"
