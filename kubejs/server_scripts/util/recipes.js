@@ -169,7 +169,7 @@ function cutting(event, input, outputs) {
       type: 'farmersdelight:cutting',
       ingredients: [port_ingredient(raw)],
       result: result,
-      tool: [{ tag: 'c:tools/knives' }],
+      tool: [{ tag: 'c:tools/knife' }],
     })
     .id(`createdelightcore:knives_cutting/${path}`);
 }

@@ -28782,7 +28782,7 @@ hash = "8182cffd360fe8713b9f7487488709b0760e43ffafc0bd22e2cda0c3c8bc6d14"
 
 [[files]]
 file = "kubejs/server_scripts/util/recipes.js"
-hash = "aab1b1e5961865ccb95b3ecaa961a6e08710aeb9cdaae61f9814f6e168beff2a"
+hash = "0e7b13a3adc28f39cfd1b25981365daf840014a2da534e59681783a631c4e894"
 
 [[files]]
 file = "kubejs/server_scripts/util/respite.js"
@@ -30096,11 +30096,6 @@ metafile = true
 [[files]]
 file = "mods/common/extraholopage-1.21-1.21.1-6.9.0-1.2.13.pw.toml"
 hash = "ffad48446821ff661f6c09db7f3f1cea4b1857635f9357dd13cc213734349672"
-metafile = true
-
-[[files]]
-file = "mods/common/farmers-delight-bf7e7ded.pw.toml"
-hash = "380f472a1804dbc4dc6247f6ad3cb9359a44b91221e9029afd53111f16b2b573"
 metafile = true
 
 [[files]]
