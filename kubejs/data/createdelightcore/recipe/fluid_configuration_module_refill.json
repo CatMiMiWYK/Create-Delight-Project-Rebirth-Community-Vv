@@ -1,23 +1,10 @@
 {
-    "module":  {
-                   "id":  "createdelightcore:fluid_configuration_module",
-                   "count":  1
-               },
-    "category":  "misc",
-    "ingredients":  [
-                        {
-                            "count":  1,
-                            "ingredient":  {
-                                               "item":  "createdelightcore:copper_fluid_component"
-                                           }
-                        },
-                        {
-                            "count":  1,
-                            "ingredient":  {
-                                               "item":  "createdelightcore:sealed_joint_component"
-                                           }
-                        }
-                    ],
-    "charge":  8,
-    "type":  "createdelightcore:configuration_module_refill"
+  "type": "createdelightcore:configuration_module_refill",
+  "category": "misc",
+  "module": { "item": "createdelightcore:fluid_configuration_module" },
+  "ingredients": [
+    { "ingredient": { "item": "createdelightcore:copper_fluid_component" }, "count": 1 },
+    { "ingredient": { "item": "createdelightcore:sealed_joint_component" }, "count": 1 }
+  ],
+  "charge": 8
 }
