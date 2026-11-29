@@ -1,0 +1,9 @@
+name = "QuarkOddities-1.21.1"
+filename = "QuarkOddities-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/QuarkOddities-1.21.1.jar"
+hash-format = "sha256"
+hash = "c8db22ff8f57d9b60201c8fe87497d2890030373f7abc91a5ffcf8fa9245039c"
+mode = "url"

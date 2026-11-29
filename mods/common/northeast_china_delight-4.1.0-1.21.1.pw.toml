@@ -1,0 +1,9 @@
+name = "northeast_china_delight-4.1.0-1.21.1"
+filename = "northeast_china_delight-4.1.0-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/northeast_china_delight-4.1.0-1.21.1.jar"
+hash-format = "sha256"
+hash = "918769f899212095a8cf0f61d7cf3310c01d68b6d84e4c853d2fa44340ce259c"
+mode = "url"

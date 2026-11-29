@@ -1,0 +1,9 @@
+name = "additional_attributes-1.21.1-1.2.3"
+filename = "additional_attributes-1.21.1-1.2.3.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/additional_attributes-1.21.1-1.2.3.jar"
+hash-format = "sha256"
+hash = "2d341a7949b7113804d42f867c7a8b5b29943ef61fc4f74fde21fbb79c8b3308"
+mode = "url"

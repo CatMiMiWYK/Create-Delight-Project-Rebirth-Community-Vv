@@ -29291,6 +29291,11 @@ hash = "9f8d2a74bea8ec944ff4591f89a57ff5b31f5f44f3cf4b6b0898d78b4343ad62"
 metafile = true
 
 [[files]]
+file = "mods/common/Apotheosis-1.21.1-8.9.0.pw.toml"
+hash = "6438b9a78e0c6c4808a90d46940ec193f2b73a68a945a4b6f00784bff926fe4b"
+metafile = true
+
+[[files]]
 file = "mods/common/CreativeCore_NEOFORGE_v2.13.54_mc1.21.1.pw.toml"
 hash = "ca05da047eb290cbd17c8b5d7e62a09a6ae3e35d62fb26239c900aa939e06092"
 metafile = true
@@ -29351,8 +29356,18 @@ hash = "09c3cd7951b22fc05e42dd4c177f158cfe83e4c5e1489769f67add5544f88223"
 metafile = true
 
 [[files]]
+file = "mods/common/Patchouli-1.21.1-93-NEOFORGE.pw.toml"
+hash = "505bb74b5c84b5b72a67a3d392fdd14251500dd99f2ef2c0be53984db060f35f"
+metafile = true
+
+[[files]]
 file = "mods/common/Placebo-1.21.1-9.9.4.pw.toml"
 hash = "2b94d00d9a07397682029a718e16171feb5554a063bf6331da65000128308e51"
+metafile = true
+
+[[files]]
+file = "mods/common/QuarkOddities-1.21.1.pw.toml"
+hash = "a897fc9a2faee1e5a1a54acb4d3fb88b6953b5078d62554a2756b1e3e1261ea8"
 metafile = true
 
 [[files]]
@@ -29406,6 +29421,11 @@ hash = "81709164b64626df6e5e9a537043ced1f50bc1d90db53c7882539a1b4368f755"
 metafile = true
 
 [[files]]
+file = "mods/common/additional_attributes-1.21.1-1.2.3.pw.toml"
+hash = "edc2ef5c5614908311506cf7952f9df2cb7275866cbb582c9091c48593c88289"
+metafile = true
+
+[[files]]
 file = "mods/common/advanced-loot-info.pw.toml"
 hash = "c6a176e267dd720ecd3cd40afa512663b0249145e81c199e2a726bb7a2fb9439"
 metafile = true
@@ -29453,6 +29473,11 @@ metafile = true
 [[files]]
 file = "mods/common/amendments-1.21-2.2.7-neoforge.pw.toml"
 hash = "d4098199586d4a934daba15acb86c69d09b61b5603519622ae99e3001353efe3"
+metafile = true
+
+[[files]]
+file = "mods/common/apokinetics-1.0.12.pw.toml"
+hash = "afb48df07bfc0fdc0d76e264424ab7ff24090739a5c614e0cdb5d54210e5faf1"
 metafile = true
 
 [[files]]
@@ -30131,6 +30156,11 @@ hash = "ffad48446821ff661f6c09db7f3f1cea4b1857635f9357dd13cc213734349672"
 metafile = true
 
 [[files]]
+file = "mods/common/fallen_gems_affixes-1.21.1-1.0.0.pw.toml"
+hash = "734531c8809c264f591f28e25553a34fd14a43bc0343e43df71faf6d85b407ea"
+metafile = true
+
+[[files]]
 file = "mods/common/farmers-delight.pw.toml"
 hash = "4e8f64ffbf90477de819438bc10b247d12420da12f02f9a00f2e6b4d3116af74"
 metafile = true
@@ -30138,6 +30168,11 @@ metafile = true
 [[files]]
 file = "mods/common/farmers-respite-unofficial-port.pw.toml"
 hash = "cca840ff141d2b3d46c9f44ff7abc542444afa7682a6b82b2ee17052e3b2b230"
+metafile = true
+
+[[files]]
+file = "mods/common/farmers-spell-n-spellbook-1.0.7.1-1.21.1.pw.toml"
+hash = "a1c0f60f408a309539460c0cfef1c1f935bd4b93e6cfe62de4bb339ec718798c"
 metafile = true
 
 [[files]]
@@ -30688,6 +30723,11 @@ metafile = true
 [[files]]
 file = "mods/common/no-chat-reports.pw.toml"
 hash = "26aca541ff9f149ef8bfdf69efb258d23339affd9fba4612bddd01e759fb0ffd"
+metafile = true
+
+[[files]]
+file = "mods/common/northeast_china_delight-4.1.0-1.21.1.pw.toml"
+hash = "aab14e822d4a7479a6c8677dfb27c6d67fb3a5f2ac4c1575847108c980787d50"
 metafile = true
 
 [[files]]

@@ -1,0 +1,9 @@
+name = "farmers-spell-n-spellbook-1.0.7.1-1.21.1"
+filename = "farmers-spell-n-spellbook-1.0.7.1-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/farmers-spell-n-spellbook-1.0.7.1-1.21.1.jar"
+hash-format = "sha256"
+hash = "eb27c2e0e884b09a976cea85b00ab765c84b32fead370619cf54a1c96c70497c"
+mode = "url"

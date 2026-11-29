@@ -1,0 +1,9 @@
+name = "fallen_gems_affixes-1.21.1-1.0.0"
+filename = "fallen_gems_affixes-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv/main/packwiz-files/mods/fallen_gems_affixes-1.21.1-1.0.0.jar"
+hash-format = "sha256"
+hash = "53aa6202f641ea9148da895b87e2e204d392c1413e3865d03ee737bd63b5304c"
+mode = "url"
