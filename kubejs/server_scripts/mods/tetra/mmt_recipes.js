@@ -58,8 +58,10 @@ if (global.hasMod('more_mod_tetra')) {
 
     // 灾变核心：参考包把这两条换成由首领掉落物合成的形状配方
     if (global.hasMod('cataclysm')) {
-      event.remove({ id: 'more_mod_tetra:cataclysm/abyssal_core' });
-      event.remove({ id: 'more_mod_tetra:cataclysm/storm_core' });
+      remove_recipes_id(event, [
+        'more_mod_tetra:cataclysm/abyssal_core',
+        'more_mod_tetra:cataclysm/storm_core',
+      ]);
 
       event
         .shaped('more_mod_tetra:abyssal_core', ['#', 'A', '#'], {

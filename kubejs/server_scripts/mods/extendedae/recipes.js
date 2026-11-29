@@ -140,7 +140,7 @@ if (global.hasAllMods(['ae2', 'extendedae', 'create', 'vintageimprovements'])) {
     const incompleteWirelessExPatternAccessTerminal =
       'createdelightcore:incomplete_wireless_ex_pat';
 
-    event.remove({ id: 'extendedae:wireless_ex_pat' });
+    remove_recipes_id(event, ['extendedae:wireless_ex_pat']);
 
     create
       .sequenced_assembly('extendedae:wireless_ex_pat', 'extendedae:ex_pattern_access_part', [

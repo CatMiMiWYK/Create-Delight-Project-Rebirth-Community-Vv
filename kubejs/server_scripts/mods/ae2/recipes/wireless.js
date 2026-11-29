@@ -6,9 +6,11 @@ if (global.hasAllMods(['ae2', 'create'])) {
     const incompleteWirelessCraftingTerminal =
       'createdelightcore:incomplete_wireless_crafting_terminal';
 
-    event.remove({ id: 'ae2:network/wireless_terminal' });
-    event.remove({ id: 'ae2:network/wireless_crafting_terminal' });
-    event.remove({ id: 'ae2:network/upgrade_wireless_crafting_terminal' });
+    remove_recipes_id(event, [
+      'ae2:network/wireless_terminal',
+      'ae2:network/wireless_crafting_terminal',
+      'ae2:network/upgrade_wireless_crafting_terminal',
+    ]);
 
     create
       .sequenced_assembly('ae2:wireless_terminal', 'ae2:terminal', [

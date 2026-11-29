@@ -4,7 +4,7 @@ if (global.hasAllMods(['ae2', 'ae2wtlib', 'create'])) {
     const id = (path) => `createdelightcore:ae2/ae2wtlib/machine/${path}`;
     const incompleteQuantumBridgeCard = 'createdelightcore:incomplete_quantum_bridge_card';
 
-    event.remove({ id: 'ae2wtlib:quantum_bridge_card' });
+    remove_recipes_id(event, ['ae2wtlib:quantum_bridge_card']);
 
     create
       .sequenced_assembly('ae2wtlib:quantum_bridge_card', 'ae2:advanced_card', [
@@ -44,8 +44,10 @@ if (global.hasAllMods(['ae2', 'ae2wtlib', 'create'])) {
     const incompleteWirelessPatternEncodingTerminal =
       'createdelightcore:incomplete_wireless_pattern_encoding_terminal';
 
-    event.remove({ id: 'ae2wtlib:pattern_access/wireless_pattern_access_terminal' });
-    event.remove({ id: 'ae2wtlib:pattern_encoding/wireless_pattern_encoding_terminal' });
+    remove_recipes_id(event, [
+      'ae2wtlib:pattern_access/wireless_pattern_access_terminal',
+      'ae2wtlib:pattern_encoding/wireless_pattern_encoding_terminal',
+    ]);
 
     create
       .sequenced_assembly(

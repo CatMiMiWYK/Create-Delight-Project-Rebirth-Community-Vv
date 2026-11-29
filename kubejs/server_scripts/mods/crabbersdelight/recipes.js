@@ -60,7 +60,7 @@ if (global.hasMod('crabbersdelight')) {
       '#crabbersdelight:crab'
     );
 
-    event.remove({ id: 'crabbersdelight:cooking/seafood_gumbo' });
+    remove_recipes_id(event, ['crabbersdelight:cooking/seafood_gumbo']);
     farmersdelight
       .cooking(
         'meals',

@@ -49,7 +49,7 @@ if (global.hasMod('ae2')) {
     const { kubejs } = event.recipes;
     const id = (path) => `createdelightcore:ae2/tool/${path}`;
 
-    event.remove({ id: 'ae2:decorative/quartz_fixture_from_anchors' });
+    remove_recipes_id(event, ['ae2:decorative/quartz_fixture_from_anchors']);
 
     kubejs
       .shapeless('ae2:meteorite_compass', [
