@@ -2,6 +2,8 @@ if (global.hasAllMods(['farmersdelight', 'create'])) {
   ServerEvents.recipes((event) => {
     remove_recipes_id(event, [
       'farmersdelight:cutting/tag_dough',
+      // 参考包 Farmer Delight/bug_fix.js 里要移除的甘蔗替代配方（1.21.1 jar 内已无此 id，留着不影响）
+      'farmersdelight:cutting/sugar_cane_alt',
       'farmersdelight:wheat_dough_from_egg',
       'farmersdelight:wheat_dough_from_water',
       'create:emptying/compat/neapolitan/milk_bottle',
@@ -9,12 +11,13 @@ if (global.hasAllMods(['farmersdelight', 'create'])) {
     ]);
     remove_recipes_type(event, ['farmersdelight:dough']);
 
-    event.recipes.farmersdelight
-      .cutting('minecraft:sugar_cane', '#c:tools/knife', [
-        'minecraft:sugar',
-        { id: 'minecraft:sugar', chance: 0.25 },
-      ])
-      .id('createdelightcore:farmersdelight/cutting/sugar_cane');
+    // 参考包 Farmer Delight/bug_fix.js：甘蔗改切成甘蔗段 + 半概率糖
+    if (global.hasMod('cosmopolitan') && global.itemExists('cosmopolitan:sugarcane_pieces')) {
+      cutting(event, 'minecraft:sugar_cane', [
+        '2x cosmopolitan:sugarcane_pieces',
+        Item.of('minecraft:sugar').withChance(0.5),
+      ]);
+    }
 
     event.recipes.create
       .filling('farmersdelight:milk_bottle', [
