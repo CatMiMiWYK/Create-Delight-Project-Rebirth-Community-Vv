@@ -5,16 +5,16 @@ file = ".options.txt"
 hash = "ea4c2b5655bceb806a9928a00daffb78a24e2436888082ebe98ed70fcc925bf4"
 
 [[files]]
+file = ".packwizignore"
+hash = "2e06de2f2c57807af5ae85761e3b0627163078f5cbfdfa69d72a8d583b6cd588"
+
+[[files]]
 file = ".prettierignore"
 hash = "45712cb0f18afb8bfd6cd9392bf8ba672a1c32b8949ceed8ed14954313186e2c"
 
 [[files]]
 file = ".prettierrc"
 hash = "1747d62702dce3ba9d96abbeff4762049b893472738f9b27c9b9c439396f498e"
-
-[[files]]
-file = ".pw/config.toml"
-hash = "b7ce7d56b458bcee06ce3cae6a1e2b2322b339f678260732dc23fb6b9c85ca5b"
 
 [[files]]
 file = "LICENSE"
@@ -1358,7 +1358,7 @@ hash = "104943bf4f585aa5da4231e94bdb3a18a89d25b0a1f8d5e3f91c79fb85b2a419"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "e544127c3781f3ff1485ee9831f1c69e47c9f388568b7a0a180b405499e8bb9d"
+hash = "2ef12f2fd9f7ddad98f62f2d469ffc423ffed4fecaeaa7bbdaa733e8fd6841f1"
 
 [[files]]
 file = "config/better-advanced-tooltips-client.toml"
@@ -1515,10 +1515,6 @@ hash = "c57f766ad020640d9f8ce4bceb50e14a283c7e4f4b2f6d19377554227632c3c3"
 [[files]]
 file = "config/bountiful/bounty_pools/scientist_rews.json"
 hash = "2825f239824f70195e13cdd78a9dc3b2f38b2dc3d8d7fa225f376eb1d05f747b"
-
-[[files]]
-file = "config/bountiful/errors.log"
-hash = "d2d572c355381b55fb5af7270cb6860c0f916f1704304cf48eb965491c720089"
 
 [[files]]
 file = "config/bountifulfares-client.toml"
@@ -3562,7 +3558,7 @@ hash = "91fa3da255b6c2b34d7257a92267ce79e6fe6a2291b9c4a280966c4f2e0410e7"
 
 [[files]]
 file = "config/fancymenu/assets/version.md"
-hash = "d3cde1e538c9baab4c4fc2a38389ff1910734f842fe9c79013b7e49c491a08c3"
+hash = "3a47b2c9d83c1f827968394c5eb14148a759a8cff363a5cc34bcbc6feba57bd4"
 
 [[files]]
 file = "config/fancymenu/assets/window_icon_16.png"
@@ -3650,7 +3646,7 @@ hash = "9dfa943b1306339bcea776147394c19db55f7cfc41ed3f3fb639f41a360baffe"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "accec4af9fc50b7463281df00972c5c1a3e83c4856e368bc16724565ab5b88c9"
+hash = "eb765995e2f6c347c254a491449284b380efd479eb5797fa771ea1ed8283c994"
 
 [[files]]
 file = "config/fancymenu/slideshows/create_delight/images/image_1.png"
@@ -3855,22 +3851,6 @@ hash = "1032e8651b80ddc5ddc712a56ae0d5a3408e9c28d5dcac2578705cce9ea4bcd0"
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
 hash = "4e08cdab692fb030f2275fb2848aafd4edf415d0dd4bbb5a67a373186cde6ab2"
-
-[[files]]
-file = "config/ftbquests/quests/chapters (2).zip"
-hash = "e8e3297b2b61314bf1c8fbb3161fdbbef50ded24fdf6d745a969ac0998ebdeaf"
-
-[[files]]
-file = "config/ftbquests/quests/chapters (3).zip"
-hash = "67dd2f82e84740aba9aa0f9a1f0f7e89a9125a286f0ebd69fb1affada7410bf9"
-
-[[files]]
-file = "config/ftbquests/quests/chapters (4).zip"
-hash = "0bc4029e2b632ef80574174b3cae6713afaf83eddd23c5d9b4bfe280439a986c"
-
-[[files]]
-file = "config/ftbquests/quests/chapters.zip"
-hash = "19ad3f190fbd5be60989c56166bd9937e5c8d2c944cfd729c8b395cf4fc69779"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/017290d6c1632677.snbt"
@@ -4701,10 +4681,6 @@ file = "config/jei/recipe-category-sort-order.ini"
 hash = "54646dd48d408e5c215c43dae8fdedfbb2981b5018e8f0e6b27b6b7516cc3115"
 
 [[files]]
-file = "config/jei/server/world/default/jei-server.ini"
-hash = "9114cba2f00af4cb002a9b198fe6c2f65a8cb267bda6c6bfc34ca6b5aa66164a"
-
-[[files]]
 file = "config/jei_plus_plus-client.toml"
 hash = "026be5a97bea7832625bab89e973ef08400d22be8255047776503778c014bcf9"
 
@@ -5362,7 +5338,7 @@ hash = "ba13df591be38d60b03008fae081c20c8e89e1d4cd299f1f4e27e1d364d65ac2"
 
 [[files]]
 file = "config/screenshot_viewer-client.toml"
-hash = "6794ff9f9999e56f382cf0f6aaf9043bf47a5192ea408f655beb034c6ba06f72"
+hash = "b649e50432ab0318f464f19af08f6cabb686f08f4aa1f33b608b62342e97d8a3"
 
 [[files]]
 file = "config/searchonmcmod-client.toml"
@@ -19197,14 +19173,6 @@ file = "kubejs/config/kubejs_editor/project.previous.json"
 hash = "d96e50dcd6f284f18bfc2f0f82c6711865d9be3c402a1b7fd3cee5008909179c"
 
 [[files]]
-file = "kubejs/config/probe-settings.json"
-hash = "735599ec2db216a8fd145d32b565d990936fbb9bcc1aa10225cc065280f5611b"
-
-[[files]]
-file = "kubejs/config/web_server.json"
-hash = "acda8b385363879e20c78861cc1bcc7657d04c9b1786427fbbe8bf4a1afbcf89"
-
-[[files]]
 file = "kubejs/data/alexscavesup/worldgen/biome/abyssal_chasm.json"
 hash = "44230338a32e2aebe3d4810e13d62fdd3d12aa0ac627fa04b092691d5ee74df1"
 
@@ -31295,6 +31263,10 @@ file = "resourcepacks/Squareful-Create_Delight_Remake.zip"
 hash = "d0fb51b1ce523c42b838ba235559461474b4950bd78f9c5830beca5a5dda7212"
 
 [[files]]
+file = "resourcepacks/Tetra生态汉化-1.21.1.zip"
+hash = "c2d4acfd190f70748046e1cb076ba00c5b302b12b3db9967c0e1eed030915866"
+
+[[files]]
 file = "resourcepacks/Torchmaster Remaster.zip"
 hash = "180074c38c3975e0a67093bb8c66d79a8a1585bb0eefe31e61a0397ee09b23af"
 
@@ -33885,14 +33857,6 @@ hash = "61db7b67af4f0cdd0528e161f71573ef1807a8ddd3761ab8a85c786d25c537fa"
 [[files]]
 file = "tacz/.export-state.json"
 hash = "8708f4fbe35fbe1adff7ba3451104be3140cf3baee5b0a554d2efce30bd77450"
-
-[[files]]
-file = "tacz/Applied Armorer-v1.1.4.1-for114+.zip"
-hash = "e52ddb8b6412951f9b79c9ed9a7521a849cef4192f19af4843a3392cdbcfc420"
-
-[[files]]
-file = "tacz/Create Armorer-v1.1.4-for114+.zip"
-hash = "ee126f32daeca2d5b1baa48579c05d6bb5fc0cd7e0db06e43df118c0bb7bf4f8"
 
 [[files]]
 file = "tacz/tacz_default_gun/README.txt"

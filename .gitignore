@@ -90,8 +90,6 @@ docs/generated/
 scripts/bin/*
 mods/*.jar
 mods/*.jar.disabled
-resourcepacks/*.zip
-shaderpacks/*.zip
 logs/
 crash-reports/
 saves/
@@ -130,3 +128,7 @@ kubejs/package.json
 artifacts/
 *.zip
 !pack/**/*.zip
+
+# 资源包与光影属于整合包内容，需要纳入备份。
+!resourcepacks/*.zip
+!shaderpacks/*.zip

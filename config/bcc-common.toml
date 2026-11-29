@@ -5,9 +5,9 @@
 	# Range: > 0
 	modpackProjectID = 0
 	#The name of the modpack
-	modpackName = "Create-Delight-Remake"
+	modpackName = "Create-Delight-Project-Rebirth-Community-Vv"
 	#The version of the modpack
-	modpackVersion = "Dev"
+	modpackVersion = "v0.5.1.0"
 	#Use the metadata.json to determine the modpack version
 	#ONLY ENABLE THIS IF YOU KNOW WHAT YOU ARE DOING
 	useMetadata = false

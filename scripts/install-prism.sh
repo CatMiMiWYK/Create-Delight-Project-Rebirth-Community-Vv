@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-repo_url="https://github.com/Jasons-impart/Create-Delight-Project-Rebirth.git"
+repo_url="https://github.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv.git"
 skip_install_files=0
 input_path=""
 
 expected_mc="1.21.1"
-expected_neoforge="21.1.251"
+expected_neoforge="21.1.266"
 
 if [[ -t 1 ]]; then
   c_title=$'\033[35m'

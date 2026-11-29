@@ -156,6 +156,15 @@ function getSpawnInvocation(executable, args) {
   return { spawnExecutable, spawnArgs };
 }
 
+function usesVerbatimCommandLine(spawnExecutable) {
+  // 只有走 cmd.exe /c 的 npm、bkmpw 包装层才需要保留手写引号；
+  // 其他可执行文件交给 Node 正常转义。
+  return (
+    process.platform === 'win32' &&
+    spawnExecutable === (process.env.ComSpec || 'cmd.exe')
+  );
+}
+
 function run(executable, args, { stdio = 'inherit', check = true, timeout } = {}) {
   const { spawnExecutable, spawnArgs } = getSpawnInvocation(executable, args);
 
@@ -164,6 +173,8 @@ function run(executable, args, { stdio = 'inherit', check = true, timeout } = {}
     stdio,
     encoding: 'utf8',
     timeout,
+    // cmd.exe 版本已经由 quoteWindowsArg 处理过引号；再让 Node 二次转义会把带空格参数打散。
+    windowsVerbatimArguments: usesVerbatimCommandLine(spawnExecutable),
   });
 
   if (result.error) {
@@ -189,6 +200,7 @@ function runAsync(executable, args, { timeout } = {}) {
       cwd: repoRoot,
       stdio: ['ignore', 'pipe', 'pipe'],
       windowsHide: true,
+      windowsVerbatimArguments: usesVerbatimCommandLine(spawnExecutable),
     });
 
     const timer =
@@ -637,6 +649,11 @@ function testPackStructure() {
         errors.push(
           `CurseForge metadata is missing update.curseforge project-id/file-id: ${metadataPath}`
         );
+      }
+    } else if (download.mode === 'metadata:modrinth') {
+      const modrinth = metadata.update?.modrinth ?? {};
+      if (`${modrinth['mod-id'] ?? ''}`.trim() === '' || `${modrinth.version ?? ''}`.trim() === '') {
+        errors.push(`Modrinth metadata is missing update.modrinth mod-id/version: ${metadataPath}`);
       }
     } else if (!hasDownloadUrl) {
       warnings.push(`metadata has no usable download source: ${metadataPath}`);

@@ -1,14 +1,14 @@
 param(
   [string]$InstanceDir = "",
-  [string]$RepoUrl = "https://github.com/Jasons-impart/Create-Delight-Project-Rebirth.git",
+  [string]$RepoUrl = "https://github.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv.git",
   [switch]$SkipInstallFiles
 )
 
 $ErrorActionPreference = "Stop"
 
-$ExpectedVersionName = "Create-Delight-Project-Rebirth"
+$ExpectedVersionName = "Create-Delight-Project-Rebirth-Community-Vv"
 $ExpectedMinecraftVersion = "1.21.1"
-$ExpectedNeoForgeVersion = "21.1.251"
+$ExpectedNeoForgeVersion = "21.1.266"
 
 function Write-Title {
   param([string]$Message)
@@ -152,12 +152,12 @@ Write-Step "克隆仓库到 tmp"
 Invoke-Checked -FilePath "git" -ArgumentList @("clone", "--depth", "1", $RepoUrl, $tmpDir) -WorkingDirectory $InstanceDir
 
 $tmpGit = Join-Path $tmpDir ".git"
-$tmpJson = Join-Path $tmpDir "$ExpectedVersionName.json"
+$tmpDevtool = Join-Path $tmpDir "devtool.bat"
 if (-not (Test-Path -LiteralPath $tmpGit -PathType Container)) {
   Fail "克隆结果缺少 .git：$tmpGit"
 }
-if (-not (Test-Path -LiteralPath $tmpJson -PathType Leaf)) {
-  Fail "克隆结果缺少版本 JSON：$tmpJson"
+if (-not (Test-Path -LiteralPath $tmpDevtool -PathType Leaf)) {
+  Fail "克隆结果缺少 devtool.bat：$tmpDevtool"
 }
 
 Write-Step "覆盖版本目录"
