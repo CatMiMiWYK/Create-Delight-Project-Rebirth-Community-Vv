@@ -22613,12 +22613,20 @@ file = "kubejs/data/northstar/dimension/europa_orbit.json"
 hash = "81d3c91ef3f184a24b38a23720a042b17a67868a1fd537e28bcca6393f7c7fae"
 
 [[files]]
+file = "kubejs/data/northstar/dimension/jupiter_orbit.json"
+hash = "81d3c91ef3f184a24b38a23720a042b17a67868a1fd537e28bcca6393f7c7fae"
+
+[[files]]
 file = "kubejs/data/northstar/dimension/mercury.json"
 hash = "cfa88ba78b78fc704dac94d286745a22d93470206308910dd15ea983c02877c1"
 
 [[files]]
+file = "kubejs/data/northstar/dimension/moon.json"
+hash = "25d85d81141718447d57334e90051e6d058571a8dc35875b92c48df5a63c6fcf"
+
+[[files]]
 file = "kubejs/data/northstar/dimension/venus.json"
-hash = "e5f3953e1cc006210498445f69243fb0339231b775d4b17dd966fb37b48b1c8b"
+hash = "5f6c6b3d90f3dd8ad8a24d155cfc0f76ec2b742b60ffc5c5f9d6b85698a0c47d"
 
 [[files]]
 file = "kubejs/data/northstar/dimension_physics/europa.json"
@@ -22633,8 +22641,24 @@ file = "kubejs/data/northstar/dimension_type/europa.json"
 hash = "3937fdfd400e4d9bfda75c334e12a4b5dedf5e0db10c2aed8e7fa356e3acd461"
 
 [[files]]
+file = "kubejs/data/northstar/dimension_type/moon.json"
+hash = "5699b2d243d02522ab4f785b060a58a88e0a43d6e87771700e8c4c4bae9d63d8"
+
+[[files]]
+file = "kubejs/data/northstar/northstar/planet/earth.json"
+hash = "befdcd785cc71fb60a2585e025223b6217b05e8f72cff28cbf73f79fa72fb61c"
+
+[[files]]
 file = "kubejs/data/northstar/northstar/planet/europa.json"
 hash = "38a7aaa752631c11c8adaaf019abd79ce9ee251d21026bef8015c985b9342f06"
+
+[[files]]
+file = "kubejs/data/northstar/northstar/planet/jupiter.json"
+hash = "3d8d7df3ec6b290962f7aa02851bb1d01492f7160ae1216d0cb692e8c60f89d5"
+
+[[files]]
+file = "kubejs/data/northstar/northstar/planet/the_moon.json"
+hash = "a81a4c11f75e6396e83fcd36b2b870cd52181d8a5bfd0c5e9bd083a3689d3878"
 
 [[files]]
 file = "kubejs/data/northstar/northstar/planet_dimension/europa.json"
@@ -22643,6 +22667,10 @@ hash = "b7250a6ea169047dd965c5906f6e29e33535aa32e4ec4ec649b86eb531268e9e"
 [[files]]
 file = "kubejs/data/northstar/northstar/planet_dimension/europa_orbit.json"
 hash = "886607a4739ccea9284fd6eab73f28b471263273ca87bb66f6bfdab7242a4433"
+
+[[files]]
+file = "kubejs/data/northstar/northstar/planet_dimension/jupiter_orbit.json"
+hash = "eadcfdaaaff13b118a31442c3eca0fa088779373cfe27d0fa550806a868d923e"
 
 [[files]]
 file = "kubejs/data/northstar/recipe/electrolysis/brine.json"
@@ -22679,6 +22707,14 @@ hash = "3888423e399b342dce836a48895f07b2cc987dc2d2ad915b98de82f75bb11303"
 [[files]]
 file = "kubejs/data/northstar/worldgen/noise_settings/europa.json"
 hash = "32ce7f823278989aea4358e51ce5a63168bd50a8027090ad27f191a20fba9da4"
+
+[[files]]
+file = "kubejs/data/northstar/worldgen/noise_settings/moon.json"
+hash = "fdc12f128c7b4fa7124213bfc6dc00ad75cdb623d2e250d12be06966a44de55d"
+
+[[files]]
+file = "kubejs/data/northstar/worldgen/noise_settings/venus.json"
+hash = "24fad1360acf9f6ae59820b8f214c140890ce7c4d65b7eb2cef88c2bd14b5a2d"
 
 [[files]]
 file = "kubejs/data/northstar/worldgen/placed_feature/blue_ice_cluster.json"
