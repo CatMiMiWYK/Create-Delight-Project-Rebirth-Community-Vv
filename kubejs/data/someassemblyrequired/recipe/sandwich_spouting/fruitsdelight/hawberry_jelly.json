@@ -1,20 +1,17 @@
 {
-    "fluid":  {
-                  "amount":  125,
-                  "id":  "fruitsdelight:hawberry_jam",
-                  "nbt":  {
-
-                          }
-              },
-    "result":  {
-                   "id":  "fruitsdelight:hawberry_jelly",
-                   "count":  1
-               },
-    "neoforge:conditions":  [
-                                {
-                                    "modid":  "fruitsdelight",
-                                    "type":  "neoforge:mod_loaded"
-                                }
-                            ],
-    "type":  "someassemblyrequired:sandwich_spouting"
+  "fluid": {
+    "amount": 125,
+    "fluid": "fruitsdelight:hawberry_jam"
+  },
+  "result": {
+    "id": "fruitsdelight:hawberry_jelly",
+    "count": 1
+  },
+  "neoforge:conditions": [
+    {
+      "modid": "fruitsdelight",
+      "type": "neoforge:mod_loaded"
+    }
+  ],
+  "type": "someassemblyrequired:sandwich_spouting"
 }

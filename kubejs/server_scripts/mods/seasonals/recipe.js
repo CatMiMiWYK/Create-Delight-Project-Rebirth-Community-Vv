@@ -22,11 +22,17 @@ if (global.hasAllMods(['seasonals', 'create', 'neapolitan'])) {
     make_cake(event, 'seasonals:pumpkin_puree', 'seasonals:pumpkin_cake');
     make_cake(event, 'seasonals:roasted_beetroot', 'seasonals:beetroot_cake');
 
-    event.recipes.create
-      .deploying('seasonals:sweet_berry_cake', [
-        'neapolitan:chocolate_cake',
-        '#alexscavesup:sweet_berries',
-      ])
+    // 1.21.1 的 KubeJS create 集成会把 deploying 的 "#tag" 字符串判成流体，
+    // 导致 DeployerApplicationRecipe 校验失败，这里改用 event.custom 注册原生 JSON。
+    event
+      .custom({
+        type: 'create:deploying',
+        ingredients: [
+          { item: 'neapolitan:chocolate_cake' },
+          { tag: 'alexscavesup:sweet_berries' },
+        ],
+        results: [{ id: 'seasonals:sweet_berry_cake' }],
+      })
       .id('createdelightcore:deploying/sweet_berry_cake');
 
     event.recipes.create

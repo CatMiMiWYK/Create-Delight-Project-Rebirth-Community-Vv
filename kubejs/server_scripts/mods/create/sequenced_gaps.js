@@ -106,7 +106,8 @@ ServerEvents.recipes((event) => {
       'bakeries:pineapple_bun',
       [{ id: 'bakeries:pineapple_oil' }],
       [
-        ['create:cutting', 'bakeries:pineapple_bun'],
+        // Create 6 的 cutting 只接受 1 个输入，不能再补第二项
+        ['create:cutting'],
         ['create:deploying', 'createdelightcore:butter'],
       ],
       1
