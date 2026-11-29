@@ -34,7 +34,7 @@ hash = "a4bd4e2fae5c1cfab6a61f1c34ace6d8d2ecfad3c0e5d54df35287c0acfb6ed0"
 
 [[files]]
 file = "README.md"
-hash = "61bbb9cbf95672964771dc9b64a653d3b3bc043fc9aa64c8cb9fe1e651260baa"
+hash = "7193db746ee8a66e1313e8fc915495ef63296c586e7b904583e234b34f915cde"
 
 [[files]]
 file = "client_jvm_args.example.txt"
