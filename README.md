@@ -4,7 +4,8 @@ Minecraft 1.21.1 / NeoForge 21.1.266 的 Create Delight 社区整合包源码仓
 
 ## 仓库定位
 
-- 本地仓库，不配置远程，不包含启动器运行产物。
+- GitHub：https://github.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv
+- 源码与 packwiz 数据仓库，不包含启动器运行产物。
 - Packwiz 元数据：`pack.toml`、`index.toml`、`mods/client/*.pw.toml`、`mods/common/*.pw.toml`。
 - 实际模组 jar 与下载来的资源包放在本地，不纳入 Git 跟踪。
 - KubeJS、config、defaultconfigs、hotai、tacz、schematics、resourcepacks、shaderpacks 为整合包内容。

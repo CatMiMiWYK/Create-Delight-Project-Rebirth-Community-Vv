@@ -7,7 +7,7 @@
 - Minecraft `1.21.1`，NeoForge `21.1.266`，Java `21`。
 - 版本号只写在 `pack.toml` 与 `pack/pack.toml`，两者保持一致。
 - PCL 实例独立位于 `E:\整合包任务书\启动器文件\versions\Create-Delight-Project-Rebirth-Community-Vv`，不是本仓库的 Junction。
-- 本仓库没有 Git remote，不需要 push/pull。
+- GitHub 远程为 `origin`：`https://github.com/CatMiMiWYK/Create-Delight-Project-Rebirth-Community-Vv.git`，默认分支 `main`。
 
 ## 硬性规则
 
