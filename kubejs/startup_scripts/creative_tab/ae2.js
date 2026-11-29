@@ -22,20 +22,22 @@ StartupEvents.modifyCreativeTab("ae2:main", e => {
   ])
 })
 
-StartupEvents.modifyCreativeTab("extendedae_plus:main", e => {
+// 源：CDR 1.20.1 kubejs/startup_scripts/creative_tab/ae2.js
+// 与参考包一致：extendedae_plus:main 隐藏无限核心、无限大整数元件、4 个装配矩阵核心、
+// 湮灭奇点，以及基础/存储/空间核心。
+// 1.21.1 的 extendedae_plus 1.6.4.1 不再注册 entity_speed_ticker 与 entity_speed_card，
+// 这 5 项在目标版本无物品可隐藏，故不列出。
+StartupEvents.modifyCreativeTab('extendedae_plus:main', (e) => {
   e.remove([
-    'extendedae_plus:infinity_core', 
-    'extendedae_plus:infinity_biginteger_cell', 
-    'extendedae_plus:assembler_matrix_upload_core', 
-    'extendedae_plus:assembler_matrix_speed_plus', 
-    'extendedae_plus:assembler_matrix_crafter_plus', 
-    'extendedae_plus:assembler_matrix_pattern_plus', 
-    Item.of('extendedae_plus:entity_speed_card', '{"EAS:mult":2}'), 
-    Item.of('extendedae_plus:entity_speed_card', '{"EAS:mult":4}'), 
-    Item.of('extendedae_plus:entity_speed_card', '{"EAS:mult":8}'), 
-    Item.of('extendedae_plus:entity_speed_card', '{"EAS:mult":16}'), 
-    'extendedae_plus:oblivion_singularity', 
-    'extendedae_plus:basic_core', 
-    'extendedae_plus:storage_core', 
-    'extendedae_plus:spatial_core'])
-})
+    'extendedae_plus:infinity_core',
+    'extendedae_plus:infinity_biginteger_cell',
+    'extendedae_plus:assembler_matrix_upload_core',
+    'extendedae_plus:assembler_matrix_speed_plus',
+    'extendedae_plus:assembler_matrix_crafter_plus',
+    'extendedae_plus:assembler_matrix_pattern_plus',
+    'extendedae_plus:oblivion_singularity',
+    'extendedae_plus:basic_core',
+    'extendedae_plus:storage_core',
+    'extendedae_plus:spatial_core',
+  ]);
+});

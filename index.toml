@@ -28253,6 +28253,10 @@ file = "kubejs/server_scripts/mods/extendedae/recipes.js"
 hash = "e0b87de47b41dc5a83c8518ac2c5e3bbafe525766cbb0593c1c36e665aa9ad4d"
 
 [[files]]
+file = "kubejs/server_scripts/mods/extendedae_plus/recipe.js"
+hash = "570548933325a5fc5688ac37223a987d21f25e2ed3357773307dddc316d93298"
+
+[[files]]
 file = "kubejs/server_scripts/mods/farmersdelight/pie.js"
 hash = "f8e417fd4b7da0296abbd15397ab3b2fcd296ba8a69f53b70076805b3dae2f3f"
 
@@ -28822,7 +28826,7 @@ hash = "3f09cb71bba2ca34f831510dd263c1a44ed1a442844682d176f32f55067701f7"
 
 [[files]]
 file = "kubejs/startup_scripts/creative_tab/ae2.js"
-hash = "0b8135b2639645f66f12911e2ed6757a6b0486fccf4188de994020ed267fc22a"
+hash = "e992144c0c29c5c78af67a1c41ac5dcebee0a0603587a057388ba853a2bf6077"
 
 [[files]]
 file = "kubejs/startup_scripts/creative_tab/ae2omnicells.js"
