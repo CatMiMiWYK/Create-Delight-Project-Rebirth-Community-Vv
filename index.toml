@@ -21681,40 +21681,16 @@ file = "kubejs/data/iceandfire/tags/worldgen/biome/entity_gen/amphithere.json"
 hash = "fd8f86e0cdfa51a36d17b68495e59aba6150a715d041c7d7a226a6ee70390593"
 
 [[files]]
+file = "kubejs/data/iceandfire/tags/worldgen/biome/entity_gen/cockatrice.json"
+hash = "b5e0ef07429651b80f3ac35a2b2543ca2dd3553603f6c84852cf4a8db6641d57"
+
+[[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/entity_gen/deathworm.json"
-hash = "c6728cd736cc479140ab48b111c6cd22335f1ce00d62b7eb1a0065ea09ee262e"
-
-[[files]]
-file = "kubejs/data/iceandfire/tags/worldgen/biome/entity_gen/hippogryph_black.json"
-hash = "99c8e5ffbf183d4944bc33b3ebd527d06d39a7a364222d5ca5afc948ad0d3664"
-
-[[files]]
-file = "kubejs/data/iceandfire/tags/worldgen/biome/entity_gen/hippogryph_brown.json"
-hash = "0c615d27d6e7932dab70603593b0d4b2098f06e605c17c7e8549a677ec84ef94"
-
-[[files]]
-file = "kubejs/data/iceandfire/tags/worldgen/biome/entity_gen/hippogryph_chestnut.json"
-hash = "3dc544431336a8612a9b75a774ae5f383578f7b2c55c57a1da7436cf0a5a7763"
-
-[[files]]
-file = "kubejs/data/iceandfire/tags/worldgen/biome/entity_gen/hippogryph_creamy.json"
-hash = "58fd1acbca23fa1c7a65401b27b4a797cecfd8f53c6020b1d2c343efd9fd8d93"
-
-[[files]]
-file = "kubejs/data/iceandfire/tags/worldgen/biome/entity_gen/hippogryph_dark_brown.json"
-hash = "39168bd74ddc63ee2e6b9438cc394b22b4c5e6a1a194c2b9ca06bc719e5ca73e"
-
-[[files]]
-file = "kubejs/data/iceandfire/tags/worldgen/biome/entity_gen/hippogryph_gray.json"
-hash = "98e05af0c14d6685bd0ba0cbf40f3e4978557cc6fd777cbeb428eb77debda819"
-
-[[files]]
-file = "kubejs/data/iceandfire/tags/worldgen/biome/entity_gen/hippogryph_white.json"
-hash = "b41fab1d9517ac77017208a7fd90c724ca4c7f9ddda74cbb689f9c748c8bfd1a"
+hash = "ad317f684b92acb82b73de4ddabbb95bd430ddb2d866018dc077459010be29d0"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/entity_gen/sea_serpent.json"
-hash = "771d8be8550f23c6bf9097344052451bfb42b87db54814d79b5e42e8b717595a"
+hash = "704c2f24111432cbfac699acb49f338912f7ce0392db1060cf62ef22c21eb41b"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/entity_gen/stymphalian_bird.json"
@@ -21722,35 +21698,31 @@ hash = "2532725e0eb4644d3064c7ef143f89121fa645a99feb2b8cd6497287d2ee003a"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/entity_gen/wandering_cyclops.json"
-hash = "b5a2cda3b009ddc1494112768f101195e2fd3e363b180b7d3ce4e394567cfa16"
-
-[[files]]
-file = "kubejs/data/iceandfire/tags/worldgen/biome/ore_gen/sapphire.json"
-hash = "ec39c0a46b40105495ef204614504ea0bf8d31b1f60e52f81bf1e08485efa202"
+hash = "bef4d172fc1bfb34d342e79090726c4a0c272dd404783c3ea022b992e0e0415e"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/structure_gen/cyclops_cave.json"
-hash = "b50e67d0476d19dfeaefbed78fe326fa6d3e974a8f6a2d18655db8e827992748"
+hash = "7416261e424b8c92b367c5f1fb9f37504bf892b2009d23efb85d35ca5e623760"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/structure_gen/fire.json"
-hash = "ba8ecd08227b94b149005c80db19b7f75061f554f6f3a31a0d7629e7da690a59"
+hash = "39a0b378abb6e84c864463c86654891a5f7abc9b33c7ebb3d1964bb3ee1c64d8"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/structure_gen/gorgon_temple.json"
-hash = "b50e67d0476d19dfeaefbed78fe326fa6d3e974a8f6a2d18655db8e827992748"
+hash = "7416261e424b8c92b367c5f1fb9f37504bf892b2009d23efb85d35ca5e623760"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/structure_gen/hydra_cave.json"
-hash = "625042cf9f673ce80a971bd42934258bfb4325fdd7fab75c0aa980c06356cea2"
+hash = "9c300a4dd07ff551a8091716602c85b0ab7c1c2e8f2bf2ea640d2032c185f9fc"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/structure_gen/ice.json"
-hash = "1ccf2217841885260431d22ab69b3235c602c6ea517217ef51e824f338ac8116"
+hash = "a7bb712128a1906882e246e03519202c9e0c1ec55c83ff6c58432a32412a88e4"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/structure_gen/ice_skeleton.json"
-hash = "578b4b282b0c523349bd23246012e5493705a2860b8447d3822ae19911ed0659"
+hash = "ac61ea0095a35d7611d15af8cd0d4c002939bb96ee56869f3ab2742542ee2f04"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/structure_gen/lightning.json"
@@ -21758,23 +21730,43 @@ hash = "05f09530d03bcdb7788a6578774f7322bfe6696acfc6eaf32d891e785fd45f7e"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/structure_gen/mausoleum.json"
-hash = "9728ef42e644e5537a38a995069e3c04729173c28907e6235a060c9999418431"
-
-[[files]]
-file = "kubejs/data/iceandfire/tags/worldgen/biome/structure_gen/pixie_village.json"
-hash = "175fb906cd2804687d535cc70d5b29e0fb58303b9ad3ea0ff5be407c64cd545e"
+hash = "b31d3d56feb6a08e4b9d7d0add9ec43550cf1374e0460a8241c5b23136893a11"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/structure_gen/siren_island.json"
-hash = "771d8be8550f23c6bf9097344052451bfb42b87db54814d79b5e42e8b717595a"
+hash = "704c2f24111432cbfac699acb49f338912f7ce0392db1060cf62ef22c21eb41b"
 
 [[files]]
 file = "kubejs/data/iceandfire/worldgen/structure_set/dragon_cave.json"
-hash = "608d2aaaa8b741c65336248705e5ad709da8b93fa3be36abd94d44c62dafcc44"
+hash = "4481a0329232d4142d36adbeb65cf47b3045ef006a48175140bc3c9b0450d7e9"
 
 [[files]]
 file = "kubejs/data/iceandfire/worldgen/structure_set/dragon_roost.json"
-hash = "d52d1e39cbd976f4b9be1c5de9b577cdd5dfbe477453760ae4663f8bbd54a4a4"
+hash = "9ee2711fd02af503b0cbfc418fc3ad83c90d7ab1cf7fd530a555dab2df7dbce7"
+
+[[files]]
+file = "kubejs/data/iceandfire/worldgen/structure_set/fire_dragon_caves.json"
+hash = "41f72c3b18a25c1b74614642abe1c2a48985299dee97d75a9744312ebf24177f"
+
+[[files]]
+file = "kubejs/data/iceandfire/worldgen/structure_set/fire_dragon_roosts.json"
+hash = "8ad63f21fa2d91a9ec2e32db12a655ba15db2e676dac0f13486e0d06e9c72eff"
+
+[[files]]
+file = "kubejs/data/iceandfire/worldgen/structure_set/ice_dragon_caves.json"
+hash = "c06507bbaf60b95474727267b3c382eba3620fcdacd34bf37003f6b172a40498"
+
+[[files]]
+file = "kubejs/data/iceandfire/worldgen/structure_set/ice_dragon_roosts.json"
+hash = "93b6bf145cd10f9c27f1ec7fbfea53b78255417c8e7b8e0c5eed1cecc70b4feb"
+
+[[files]]
+file = "kubejs/data/iceandfire/worldgen/structure_set/lightning_dragon_caves.json"
+hash = "72b6db9208482569a37a1e86891828518249f9991c2bb6cf2d729414aa8b1829"
+
+[[files]]
+file = "kubejs/data/iceandfire/worldgen/structure_set/lightning_dragon_roosts.json"
+hash = "871e0287e27f009d16a22e39a834dca339e6ff08fda11ff8b877a04e51816e32"
 
 [[files]]
 file = "kubejs/data/idas/integrated_structure_spawners/archmages_tower.json"
@@ -22646,7 +22638,7 @@ hash = "38a7aaa752631c11c8adaaf019abd79ce9ee251d21026bef8015c985b9342f06"
 
 [[files]]
 file = "kubejs/data/northstar/northstar/planet_dimension/europa.json"
-hash = "da8c67e7fe9dd50a6f14ec11ed580a7fb7cfe951c535f9d40e80b5c1e7620fd5"
+hash = "b7250a6ea169047dd965c5906f6e29e33535aa32e4ec4ec649b86eb531268e9e"
 
 [[files]]
 file = "kubejs/data/northstar/northstar/planet_dimension/europa_orbit.json"

@@ -1,6 +1,6 @@
 {
-    "replace":  false,
-    "values":  [
-                   "#northstar:moon_biomes"
-               ]
+  "replace": true,
+  "values": [
+    "#northstar:moon_biomes"
+  ]
 }

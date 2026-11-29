@@ -1,7 +1,8 @@
 {
-  "replace": false,
+  "replace": true,
   "values": [
-    "#iceandfire:structure_gen/ice",
+    "northstar:martian_peaks",
+    "northstar:martian_highlands",
     "northstar:martian_dunes"
   ]
 }

@@ -23,6 +23,23 @@
     "b": 0.55,
     "mode": "mul"
   },
-  "temperature": -170.0,
+  "temperature": {
+    "type": "northstar:biome",
+    "entries": [
+      {
+        "key": "minecraft:fallback",
+        "value": {
+          "type": "northstar:block",
+          "entries": [
+            { "key": "minecraft:fallback", "value": -170.0 },
+            { "key": "minecraft:water", "value": 2.0 },
+            { "key": "minecraft:bubble_column", "value": 2.0 }
+          ]
+        }
+      },
+      { "key": "northstar:europan_subsurface_ocean", "value": 2.0 },
+      { "key": "alexscavesup:abyssal_chasm", "value": 2.0 }
+    ]
+  },
   "wind_multiplier": 0.0
 }

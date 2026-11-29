@@ -1,6 +1,6 @@
 {
-    "replace":  false,
-    "values":  [
-                   "northstar:venusian_plains"
-               ]
+  "replace": true,
+  "values": [
+    "northstar:venusian_plains"
+  ]
 }

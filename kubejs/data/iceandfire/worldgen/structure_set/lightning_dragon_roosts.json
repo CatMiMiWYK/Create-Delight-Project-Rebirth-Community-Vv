@@ -1,0 +1,13 @@
+{
+  "structures": [
+    { "structure": "iceandfire:lightning_dragon_roost", "weight": 1 }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 12,
+    "separation": 4,
+    "salt": 372918566,
+    "frequency": 0.6,
+    "frequency_reduction_method": "default"
+  }
+}
