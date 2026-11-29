@@ -111,6 +111,9 @@ if (global.hasAllMods(['lightmanscurrency', 'createdelightcore'])) {
       .id(
         'createdelightcore:lightmanscurrency/wallet/upgrade_wallet_netherite_to_wallet_ender_dragon'
       );
+
+    // 核心币种向下兑换（铜→铁→金→绿宝石→下界合金），由 LC 的 core chain 自动生成
+    if (global.MoneyUtil) global.MoneyUtil.addCoreCoinDownExchangeRecipes(event);
   });
 }
 

@@ -45,6 +45,11 @@ cdLoadClass('CoinAPI', 'io.github.lightman314.lightmanscurrency.api.money.coins.
 // 1.21.1 无 ForgeRegistries，改用原版注册表
 cdLoadClass('BuiltInRegistries', 'net.minecraft.core.registries.BuiltInRegistries')
 
+// 实体（怪物掉落金币用）
+cdLoadClass('$Mob', 'net.minecraft.world.entity.Mob')
+cdLoadClass('$Monster', 'net.minecraft.world.entity.monster.Monster')
+cdLoadClass('$MobSpawnType', 'net.minecraft.world.entity.MobSpawnType')
+
 // FTB Quests（交易终端白名单解锁用）
 cdLoadClass('$ServerQuestFile', 'dev.ftb.mods.ftbquests.quest.ServerQuestFile')
 
